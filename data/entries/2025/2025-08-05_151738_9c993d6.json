@@ -1,0 +1,99 @@
+{
+ "upstream_commit": "9c993d6446d3b906a1b0f4fbe0570ab45d071b33",
+ "upstream_date": "2025-08-05T15:17:38Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-05 15:17:38 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/9c993d6446d3b906a1b0f4fbe0570ab45d071b33",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "added the required property `items/items/counts/skipped` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "added the required property `counts/skipped` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "added the required property `items/items/counts/skipped` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "added the required property `counts/skipped` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/jobs/devices/callDeviceSettings/{jobId}",
+     "text": "added the required property `counts/skipped` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/jobs/numbers/manageNumbers",
+     "text": "added the required property `items/items/counts/skipped` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "POST /telephony/config/jobs/numbers/manageNumbers",
+     "text": "added the required property `counts/skipped` to the response with the `201` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/jobs/numbers/manageNumbers/{jobId}",
+     "text": "added the required property `counts/skipped` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation",
+     "text": "added the required property `items/items/counts/skipped` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation",
+     "text": "added the required property `response/counts/skipped` to the response with the `201` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}",
+     "text": "added the required property `counts/skipped` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/config/jobs/person/moveLocation`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "This API allows \u2026 attribute value: * ~~BATCH-400~~ **400** - Attribute 'User \u2026 is required. * ~~BATCH-400~~ **400** - Users list \u2026 be empty. * ~~BATCH-400~~ **400** - Users should \u2026 be empty. * ~~1026006~~ **400** - Attribute 'Validate' \u2026 users only. * ~~102602`~~ **1026023** - Extension and \u2026 calling users only.*** 2150012 - User was not found** <br/> When the \u2026 `spark-admin:people_write`, and `i \u2026"
+    },
+    {
+     "where": "schema `CountObject`",
+     "location": "field `skipped` description",
+     "kind": "added",
+     "snippet": "Total number of user moves that were skipped."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "upstream_commit": "81a4c566cefb0078c0bd56650ce1757bda4e1a69",
+ "upstream_date": "2025-09-20T07:10:29Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-20 07:10:29 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/81a4c566cefb0078c0bd56650ce1757bda4e1a69",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/numbers`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Adds a specified \u2026 for an organization.**Phone numbers must follow the E.164 format.** Each location has \u2026 workspaces, or features.~~Phone numbers must follow the E.164 format.~~ Active phone numbers \u2026 scope of `spark-admin:telephony_config_write`.**Phone numbers included in the request that already exist in the location will simply be ignored.** <br/> <div><Callout type=\"warning\">This \u2026 per reque \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

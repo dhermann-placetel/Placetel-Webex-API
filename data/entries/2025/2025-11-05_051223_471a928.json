@@ -1,0 +1,24 @@
+{
+ "upstream_commit": "471a928f412c06c5a467f3fca3b2025cbea6c724",
+ "upstream_date": "2025-11-05T05:12:23Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-11-05 05:12:23 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/471a928f412c06c5a467f3fca3b2025cbea6c724",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /resourceGroup/memberships/v2",
+     "summary": "List Resource Group Memberships V2"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  }
+ ]
+}

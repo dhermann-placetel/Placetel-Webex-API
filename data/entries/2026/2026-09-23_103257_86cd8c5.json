@@ -1,0 +1,84 @@
+{
+ "upstream_commit": "86cd8c5134956e2aec8860c751232202627df43f",
+ "upstream_date": "2026-09-23T10:32:57Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-23 10:32:57 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/86cd8c5134956e2aec8860c751232202627df43f",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `DeviceLayout`",
+     "location": "field `lineKeys` description",
+     "kind": "changed",
+     "snippet": "Contains a mapping \u2026 their corresponding actions.**This field is required when `layoutMode` is CUSTOM. When `layoutMode` is DEFAULT, this field is not returned in GET responses and should not be included in PUT requests, as the system uses the default line-key assignments.**",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/layout",
+     "text": "the response property `lineKeys` became optional for the status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/layout",
+     "text": "the request property `lineKeys` became optional",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/devices/{deviceId}/layout`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get layout information \u2026 user\u2019s monitoring list. ****Note:** When `layoutMode` is DEFAULT, the response includes only `layoutMode` and `userReorderEnabled`. The `lineKeys` field is omitted as the device uses system-assigned default line-key assignments. When `layoutMode` is CUSTOM, the response includes the `lineKeys` array with the custom line-key configuration.** This API requires \u2026 scope of `sp \u2026",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "where": "`PUT /telephony/config/devices/{deviceId}/layout`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify the layout \u2026 user\u2019s monitoring list. ****Note:** When setting `layoutMode` to DEFAULT, do not include the `lineKeys` field in the request body. The device will use system-assigned default line-key assignments. When setting `layoutMode` to CUSTOM, you must include the `lineKeys` array to specify the custom line-key configuration.** This API requires \u2026 scope of `spark-admin:telephony_config_w \u2026",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

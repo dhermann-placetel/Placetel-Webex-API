@@ -1,0 +1,213 @@
+{
+ "upstream_commit": "65fd29ffce7ed686dff71338cacc9f8b615d2cf7",
+ "upstream_date": "2026-01-27T06:31:44Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-27 06:31:44 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/65fd29ffce7ed686dff71338cacc9f8b615d2cf7",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `DataCenterMetrics`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `LiveMetricsByCountry`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added the new optional request property `siteUrl`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added the optional property `locations` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added the optional property `siteUrls` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added the optional property `totalBadQualityMeetingCount` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added the optional property `totalBadQualityParticipantCount` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added the optional property `totalGoodQualityLiveMeetingCount` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added the optional property `totalGoodQualityLiveParticipantCount` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added the optional property `totalLiveMeetingCount` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added the optional property `totalLiveParticipantCount` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "removed the optional property `items` from the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /livemonitoring/liveMeetingsByCountry`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve live meeting \u2026 to each customer ~~organization.~~ **organization**"
+    },
+    {
+     "where": "`POST /livemonitoring/liveMeetingsByCountry`",
+     "location": "request body \u203a field `siteIds` description",
+     "kind": "removed",
+     "snippet": "A list of meeting site Ids."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `items` description",
+     "kind": "removed",
+     "snippet": "A list of live meeting metrics categorized by country."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations` description",
+     "kind": "added",
+     "snippet": "Location breakdown of live meetings."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations[].badQualityLiveMeetingCount` description",
+     "kind": "added",
+     "snippet": "Bad quality live meeting count."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations[].badQualityLiveParticipantCount` description",
+     "kind": "added",
+     "snippet": "Bad quality live participant count."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations[].country` description",
+     "kind": "added",
+     "snippet": "Country name."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations[].countryLatitude` description",
+     "kind": "added",
+     "snippet": "Country latitude."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations[].countryLongitude` description",
+     "kind": "added",
+     "snippet": "Country longitude."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations[].goodQualityLiveMeetingCount` description",
+     "kind": "added",
+     "snippet": "Good quality live meeting count."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations[].goodQualityLiveParticipantCount` description",
+     "kind": "added",
+     "snippet": "Good quality live participant count."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations[].liveMeetingCount` description",
+     "kind": "added",
+     "snippet": "Live meeting count."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `locations[].liveParticipantCount` description",
+     "kind": "added",
+     "snippet": "Live participant count."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `siteUrls` description",
+     "kind": "added",
+     "snippet": "A list of site URLs."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `totalBadQualityMeetingCount` description",
+     "kind": "added",
+     "snippet": "Total number of bad quality meetings."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `totalBadQualityParticipantCount` description",
+     "kind": "added",
+     "snippet": "Total number of bad quality participants."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `totalGoodQualityLiveMeetingCount` description",
+     "kind": "added",
+     "snippet": "Total number of good quality live meetings."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `totalGoodQualityLiveParticipantCount` description",
+     "kind": "added",
+     "snippet": "Total number of good quality live participants."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `totalLiveMeetingCount` description",
+     "kind": "added",
+     "snippet": "Total number of live meetings."
+    },
+    {
+     "where": "schema `LivemeetingByCountryResponse`",
+     "location": "field `totalLiveParticipantCount` description",
+     "kind": "added",
+     "snippet": "Total number of live participants."
+    }
+   ],
+   "descriptions_total": 20,
+   "file": "webex-admin.json"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "upstream_commit": "58d406dd0bfa92898e95b1e34dc636ae8302376e",
+ "upstream_date": "2025-09-10T04:51:22Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-10 04:51:22 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/58d406dd0bfa92898e95b1e34dc636ae8302376e",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /partner/reports",
+     "text": "added the new optional `query` request parameter `onBehalfOfSubPartnerOrgId`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "POST /partner/reports",
+     "text": "added the new optional `query` request parameter `onBehalfOfSubPartnerOrgId`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /partner/reports/templates",
+     "text": "added the new optional `query` request parameter `onBehalfOfSubPartnerOrgId`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "DELETE /partner/reports/{reportId}",
+     "text": "added the new optional `query` request parameter `onBehalfOfSubPartnerOrgId`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /partner/reports/{reportId}",
+     "text": "added the new optional `query` request parameter `onBehalfOfSubPartnerOrgId`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /partner/reports/{reportId}`",
+     "location": "parameter `onBehalfOfSubPartnerOrgId` (query) description",
+     "kind": "added",
+     "snippet": "The encoded organization ID for the sub partner.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "`GET /partner/reports/templates`",
+     "location": "parameter `onBehalfOfSubPartnerOrgId` (query) description",
+     "kind": "added",
+     "snippet": "The encoded organization ID for the sub partner.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "`GET /partner/reports/{reportId}`",
+     "location": "parameter `onBehalfOfSubPartnerOrgId` (query) description",
+     "kind": "added",
+     "snippet": "The encoded organization ID for the sub partner.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "`GET /partner/reports`",
+     "location": "parameter `onBehalfOfSubPartnerOrgId` (query) description",
+     "kind": "added",
+     "snippet": "The encoded organization ID for the sub partner.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "`POST /partner/reports`",
+     "location": "parameter `onBehalfOfSubPartnerOrgId` (query) description",
+     "kind": "added",
+     "snippet": "The encoded organization ID for the sub partner.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-admin.json"
+  }
+ ]
+}

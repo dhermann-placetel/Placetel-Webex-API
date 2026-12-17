@@ -1,0 +1,75 @@
+{
+ "upstream_commit": "ba92339c02c2230d27c9f06a2da8e6d00263fee8",
+ "upstream_date": "2025-09-11T14:42:39Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-11 14:42:39 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ba92339c02c2230d27c9f06a2da8e6d00263fee8",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/callPickupGroup",
+     "text": "added the optional property `memberList/items/directNumber` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/callPickupGroup",
+     "text": "added the optional property `memberList/items/extension` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/callPickupGroup",
+     "text": "added the required property `memberList/items/email` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callPickupGroup",
+     "text": "added the optional property `memberList/items/directNumber` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callPickupGroup",
+     "text": "added the optional property `memberList/items/extension` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callPickupGroup",
+     "text": "added the required property `memberList/items/email` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `CallPickupGroupMember`",
+     "location": "field `directNumber` description",
+     "kind": "added",
+     "snippet": "Direct number of the member."
+    },
+    {
+     "where": "schema `CallPickupGroupMember`",
+     "location": "field `email` description",
+     "kind": "added",
+     "snippet": "Email address of the member."
+    },
+    {
+     "where": "schema `CallPickupGroupMember`",
+     "location": "field `extension` description",
+     "kind": "added",
+     "snippet": "Extension of the member."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

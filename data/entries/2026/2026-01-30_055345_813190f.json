@@ -1,0 +1,476 @@
+{
+ "upstream_commit": "813190f36003c2981ed9314eecc620efcb667071",
+ "upstream_date": "2026-01-30T05:53:45Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-30 05:53:45 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/813190f36003c2981ed9314eecc620efcb667071",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 their features via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `anonymousCallRejection` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 rejection` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `bargeIn` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 In` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `blockCallerId` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 ID` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `callForwarding` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 forwarding` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `callNotify` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 notify` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `callWaiting` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 waiting` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `connectedLineIdentity` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 identity` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `executive` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 assistant` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `generateActivationCode` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 Phones` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `hoteling` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 `Hoteling` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `priorityAlert` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 alert` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `selectivelyAcceptCalls` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 calls` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `selectivelyForwardCalls` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 calls` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `selectivelyRejectCalls` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 calls` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `sendCallsToVoicemail` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 voicemail` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `sequentialRing` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 ring` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `simultaneousRing` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 ring` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `singleNumberReach` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 reach` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `voicemail` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 feature` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `voicemailDownload` description",
+     "kind": "added",
+     "snippet": "Set whether end users have access to download voicemail via User Hub, or other clients (Webex, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `voicemailEmailCopy` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 message` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `voicemailFaxMessaging` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 messaging` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `voicemailMessageStorage` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 storage` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `voicemailNotifications` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 `Notifications` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `voicemailTransferNumber` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 number.` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `anonymousCallRejection` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 rejection` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `bargeIn` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 In` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `blockCallerId` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 ID` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `callForwarding` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 forwarding` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `callNotify` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 notify` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `callWaiting` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 waiting` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `connectedLineIdentity` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 identity` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `executive` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 assistant` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `generateActivationCode` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 Phones` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `hoteling` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 `Hoteling` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `priorityAlert` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 alert` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `selectivelyAcceptCalls` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 calls` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `selectivelyForwardCalls` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 calls` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `selectivelyRejectCalls` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 calls` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `sendCallsToVoicemail` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 voicemail` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `sequentialRing` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 ring` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `simultaneousRing` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 ring` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `singleNumberReach` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 reach` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `voicemail` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 feature` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `voicemailDownload` description",
+     "kind": "added",
+     "snippet": "Set whether end users have access to download voicemail via User Hub, or other clients (Webex, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `voicemailEmailCopy` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 message` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `voicemailFaxMessaging` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 messaging` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `voicemailMessageStorage` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 storage` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `voicemailNotifications` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 `Notifications` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `voicemailTransferNumber` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 number.` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `anonymousCallRejection` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 rejection` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `bargeIn` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 In` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `blockCallerId` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 ID` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `callForwarding` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 forwarding` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `callNotify` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 notify` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `callWaiting` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 waiting` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `connectedLineIdentity` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 identity` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `executive` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 assistant` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `generateActivationCode` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 Phones` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `hoteling` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 `Hoteling` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `priorityAlert` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 alert` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `selectivelyAcceptCalls` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 calls` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `selectivelyForwardCalls` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 calls` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `selectivelyRejectCalls` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 calls` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `sendCallsToVoicemail` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 voicemail` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `sequentialRing` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 ring` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `simultaneousRing` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 ring` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `singleNumberReach` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 reach` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `voicemail` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 feature` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `voicemailDownload` description",
+     "kind": "added",
+     "snippet": "Set whether end users have access to download voicemail via User Hub, or other clients (Webex, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `voicemailEmailCopy` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 message` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `voicemailFaxMessaging` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 messaging` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `voicemailMessageStorage` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 storage` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `voicemailNotifications` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 `Notifications` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `voicemailTransferNumber` description",
+     "kind": "changed",
+     "snippet": "Set whether end \u2026 number.` feature via ~~UserHub,~~ **User Hub,** or other clients (Webex, IP phone, etc.)."
+    }
+   ],
+   "descriptions_total": 76,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

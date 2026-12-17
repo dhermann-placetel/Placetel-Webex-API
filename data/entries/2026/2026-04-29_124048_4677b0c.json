@@ -1,0 +1,50 @@
+{
+ "upstream_commit": "4677b0c6767de46dfb465848fbcc9f5120cf2caa",
+ "upstream_date": "2026-04-29T12:40:48Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-29 12:40:48 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/4677b0c6767de46dfb465848fbcc9f5120cf2caa",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `AddManagedBy`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Schema for adding an admin.**Either 'id' or 'email' must be provided.**"
+    },
+    {
+     "where": "schema `AddManagedBy`",
+     "location": "field `email` description",
+     "kind": "added",
+     "snippet": "Email of the user."
+    },
+    {
+     "where": "schema `DeleteManagedBy`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Schema for deleting an admin.**Either 'id' or 'email' must be provided.**"
+    },
+    {
+     "where": "schema `DeleteManagedBy`",
+     "location": "field `email` description",
+     "kind": "added",
+     "snippet": "Email of the user."
+    },
+    {
+     "where": "schema `ManagedBy`",
+     "location": "field `email` description",
+     "kind": "added",
+     "snippet": "Email of the user. Either Email or id is required in managedBy field"
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-admin.json"
+  }
+ ]
+}

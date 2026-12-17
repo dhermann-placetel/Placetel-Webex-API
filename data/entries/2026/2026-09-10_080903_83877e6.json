@@ -1,0 +1,28 @@
+{
+ "upstream_commit": "83877e640ba470272e4da661e38ad1272d1face5",
+ "upstream_date": "2026-09-10T08:09:03Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-10 08:09:03 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/83877e640ba470272e4da661e38ad1272d1face5",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/pstn/locations/{locationId}/numbers",
+     "summary": "Perform Numbers Action"
+    },
+    {
+     "endpoint": "GET /telephony/pstn/locations/{locationId}/numbers/availableNumbers",
+     "summary": "Get Modifiable Numbers"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

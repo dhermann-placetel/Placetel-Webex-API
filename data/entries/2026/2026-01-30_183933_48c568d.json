@@ -1,0 +1,68 @@
+{
+ "upstream_commit": "48c568d50f3b576b3debac55f5a47318d24f9a29",
+ "upstream_date": "2026-01-30T18:39:33Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-30 18:39:33 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/48c568d50f3b576b3debac55f5a47318d24f9a29",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "summary": "Retrieve details for a specific HDS node"
+    },
+    {
+     "endpoint": "GET /hds/organizations/{organizationId}",
+     "summary": "Retrieve details for an HDS organization"
+    },
+    {
+     "endpoint": "GET /hds/organizations/{organizationId}/database/details",
+     "summary": "Retrieve details of Database information for an HDS organization"
+    },
+    {
+     "endpoint": "GET /hds/organizations/{organizationId}/multiTenant",
+     "summary": "Retrieve details of Multi-Tenant HDS organization"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "API operation id `getHdsClusterDetails` removed and replaced with `getHDSClusterDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /hds/testResults/nodes/{nodeId}/networkTest",
+     "text": "API operation id `getNetworkTestResultsForHdsNode` removed and replaced with `getNetworkTestResultsForHDSNode`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /hds/clusters/{clusterId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details for a specific HDS ~~cluster~~ **cluster,** such as**the** cluster name, cluster status, upgrade ~~schedule~~ **schedule,** and HDS nodes in the cluster"
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}`",
+     "location": "response 429 description",
+     "kind": "changed",
+     "snippet": "Too Many Requests: \u2026 in a given ~~amount~~ **period** of time and \u2026 can be made."
+    },
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "response 429 description",
+     "kind": "changed",
+     "snippet": "Too Many Requests: \u2026 in a given ~~amount~~ **period** of time and \u2026 can be made."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

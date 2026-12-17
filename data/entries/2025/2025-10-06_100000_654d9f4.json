@@ -1,0 +1,225 @@
+{
+ "upstream_commit": "654d9f4aaaf53ad54d9ca4da46d46d2908e08e03",
+ "upstream_date": "2025-10-06T10:00:00Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-10-06 10:00:00 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/654d9f4aaaf53ad54d9ca4da46d46d2908e08e03",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /convergedRecordings/{recordingId}",
+     "text": "added the new `callQueue` enum value to the `ownerType` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /convergedRecordings/{recordingId}",
+     "text": "added the new `customerAssist` enum value to the `serviceType` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /convergedRecordings/{recordingId}",
+     "text": "added the new `purged` enum value to the `status` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /admin/convergedRecordings",
+     "text": "API operation id `List Recordings for Admin or Compliance officer` removed and replaced with `list_recordings_for_admin_or_compliance_officer`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-enum-value-added",
+     "endpoint": "GET /admin/convergedRecordings",
+     "text": "added the new enum value `purged` to the `query` request parameter `status`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /convergedRecordings",
+     "text": "API operation id `List Recordings` removed and replaced with `list_recordings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /convergedRecordings/purge",
+     "text": "API operation id `Purge Recordings from Recycle Bin` removed and replaced with `purge_recordings_from_recycle_bin`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /convergedRecordings/reassign",
+     "text": "API operation id `Reassign Recordings` removed and replaced with `reassign_recordings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /convergedRecordings/restore",
+     "text": "API operation id `Restore Recordings from Recycle Bin` removed and replaced with `restore_recordings_from_recycle_bin`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /convergedRecordings/softDelete",
+     "text": "API operation id `Move Recordings into the Recycle Bin` removed and replaced with `move_recordings_into_the_recycle_bin`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /convergedRecordings/{recordingId}",
+     "text": "API operation id `Delete a Recording` removed and replaced with `delete_a_recording`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /convergedRecordings/{recordingId}",
+     "text": "API operation id `Get Recording Details` removed and replaced with `get_recording_details`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /convergedRecordings/{recordingId}/metadata",
+     "text": "API operation id `Get Recording metadata` removed and replaced with `get_recording_metadata`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /convergedRecordings/{recordingId}/metadata",
+     "text": "for the `query` request parameter `showAllTypes`, default value was changed from `false` to `false`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /convergedRecordings/{recordingId}`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**"
+    },
+    {
+     "where": "`GET /admin/convergedRecordings`",
+     "location": "parameter `status` (query) description",
+     "kind": "changed",
+     "snippet": "Recording's status. If \u2026 that are available.**if specified as `purged`, retrieves recordings those are deleted but available to a compliance officer.** Otherwise, if specified \u2026 the recycle bin."
+    },
+    {
+     "where": "`GET /convergedRecordings/{recordingId}/metadata`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**"
+    },
+    {
+     "where": "`POST /convergedRecordings/purge`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**"
+    },
+    {
+     "where": "`POST /convergedRecordings/purge`",
+     "location": "response 409 description",
+     "kind": "changed",
+     "snippet": "~~Conflict~~ **Conflict: The request could not be processed because it conflicts with some established rule of the system. For example, a person may not be added to a room more than once.**"
+    },
+    {
+     "where": "`POST /convergedRecordings/reassign`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**"
+    },
+    {
+     "where": "`POST /convergedRecordings/restore`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**"
+    },
+    {
+     "where": "`POST /convergedRecordings/restore`",
+     "location": "response 409 description",
+     "kind": "changed",
+     "snippet": "~~Conflict~~ **Conflict: The request could not be processed because it conflicts with some established rule of the system. For example, a person may not be added to a room more than once.**"
+    },
+    {
+     "where": "`POST /convergedRecordings/softDelete`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**"
+    },
+    {
+     "where": "`POST /convergedRecordings/softDelete`",
+     "location": "response 409 description",
+     "kind": "changed",
+     "snippet": "~~Conflict~~ **Conflict: The request could not be processed because it conflicts with some established rule of the system. For example, a person may not be added to a room more than once.**"
+    },
+    {
+     "where": "schema `BulkPurgeRecordingObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Bulk Purge Recording details"
+    },
+    {
+     "where": "schema `BulkRestoreRecordingObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Bulk Restore Recording details"
+    },
+    {
+     "where": "schema `BulkSoftDeleteRecordingObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Bulk Soft Delete Recording details"
+    },
+    {
+     "where": "schema `DeleteRecordingObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Delete Recording details"
+    },
+    {
+     "where": "schema `ReassignRecordingObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Reassign Recording details"
+    },
+    {
+     "where": "schema `RecordingObjectWithDirectDownloadLinks`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Recording details by ID"
+    },
+    {
+     "where": "schema `RecordingObjectWithDirectDownloadLinks`",
+     "location": "field `serviceType` description",
+     "kind": "changed",
+     "snippet": "* `calling` - Recording service-type is calling.*** `customerAssist` - Call Recordings of a Customer Assist Queue.**"
+    },
+    {
+     "where": "schema `RecordingObjectWithDirectDownloadLinks`",
+     "location": "field `status` description",
+     "kind": "changed",
+     "snippet": "* `available` - \u2026 the recycle bin.*** `purged` - Recording has been purged from the recycle bin. Please note that only a compliance officer can access recordings with a `purged` status.**"
+    },
+    {
+     "where": "schema `RecordingObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Recording details"
+    },
+    {
+     "where": "schema `RecordingObject`",
+     "location": "field `serviceType` description",
+     "kind": "changed",
+     "snippet": "* `calling` - \u2026 is Webex Call.*** `customerAssist` - Call Recordings of a Customer Assist Queue.**"
+    }
+   ],
+   "descriptions_total": 20,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

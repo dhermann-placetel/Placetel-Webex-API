@@ -1,0 +1,204 @@
+{
+ "upstream_commit": "10ceed4977d1a085c2e9f772cc0e5c279a191df3",
+ "upstream_date": "2026-04-17T15:06:41Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-17 15:06:41 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/10ceed4977d1a085c2e9f772cc0e5c279a191df3",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/hoteling/availableHosts",
+     "summary": "Get Available Hoteling Hosts"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/hoteling/guest",
+     "summary": "Get Hoteling Guest Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/hoteling/guest",
+     "summary": "Update Hoteling Guest Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/voicemail/pin",
+     "summary": "Update Voicemail PIN"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/voicemail/rules",
+     "summary": "Get Person's Voicemail Rules"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "the response property `alertMeFirstNumberOfRings` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "the response property `alerting` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "the response property `presence` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "the response property `transferEnabled` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-body-became-required",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "request body became required"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-became-required",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "the request property `enabled` became required"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "removed the enum value `NONE` of the request property `presence`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-max-set",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "the `alertMeFirstNumberOfRings` request property's max was set to `20.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-min-set",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "the `alertMeFirstNumberOfRings` request property's min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-type-changed",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "the `alertMeFirstNumberOfRings` request property `type` changed from `number` to `integer`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-type-changed",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "the `untilDateTime` request property `format` changed from `none` to `date-time`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "API operation id `getMyPersonalAssistant` removed and replaced with `getPersonalAssistantSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "API tag `Call Settings For Me Phase 5` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "API tag `Call Settings For Me` removed"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "removed the `NONE` enum value from the `presence` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-max-set",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "the `alertMeFirstNumberOfRings` response property's max was set to `20.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "the `alertMeFirstNumberOfRings` response property's min was set to `0.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "the `alertMeFirstNumberOfRings` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "the `untilDateTime` response's property `format` was narrowed from `none` to `date-time` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "API operation id `modifyMyPersonalAssistant` removed and replaced with `updatePersonalAssistantSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "API tag `Call Settings For Me Phase 5` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "API tag `Call Settings For Me` removed"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/people/me/settings/personalAssistant`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve ~~user's~~ **personal** ~~own~~ **assistant** ~~Personal~~ **settings** ~~Assistant~~ **for** ~~details.~~ **a** ~~Personal~~ **person.** ~~Assistant~~ **The** ~~is~~ **personal** ~~used~~ **assistant feature allows users** to ~~manage~~ **configure** ~~a~~ **an** ~~user's~~ **automated attendant that can handle** incoming calls when they are ~~away.~~ **unavailable,** ~~Retrieving~~ **in** \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/personalAssistant`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get~~My~~ Personal Assistant**Settings**"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/personalAssistant`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update ~~user's~~ **personal** ~~own~~ **assistant** ~~Personal~~ **settings** ~~Assistant~~ **for** ~~details.~~ **a person. Allows configuring the personal assistant feature including enabling/disabling it, setting presence status, configuring call transfer options, and alerting preferences.** Personal Assistant is ~~used~~ **a** ~~to~~ **feature of Webex Calling that helps** manage~~a user's~~ \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/personalAssistant`",
+     "location": "response 204 description",
+     "kind": "changed",
+     "snippet": "No ~~Content~~ **Content: Personal assistant settings successfully updated.**"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/personalAssistant`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Modify My~~ **Update** Personal Assistant**Settings**"
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

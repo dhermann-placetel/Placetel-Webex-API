@@ -1,0 +1,152 @@
+{
+ "upstream_commit": "f2930771bb0324c5a1f8242229e17956765b055b",
+ "upstream_date": "2025-06-28T16:33:56Z",
+ "upstream_message": "add decription to the api specs",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/f2930771bb0324c5a1f8242229e17956765b055b",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "API overview",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**The** Webex Admin ~~API~~ **APIs** ~~Specification~~ **provide comprehensive programmatic access to administrative functions for managing Webex organizations, users, licenses, and settings. These APIs enable automation of user provisioning, license assignment, compliance management, and audit event retrieval. Administrators can integrate with enterprise identity systems, enforce security policie** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Broadworks Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "API overview",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**The** Webex ~~Broadworks~~ **BroadWorks** Calling ~~API~~ **APIs** ~~Specification~~ **provide access to advanced calling features and user management for BroadWorks-powered Webex Calling deployments. These APIs support provisioning of users and devices, call control, feature management, device inventory, and detailed reporting. Service providers and enterprises can automate onboarding, integrat** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-broadworks.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "API overview",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**The** Webex Cloud Calling ~~API~~ **APIs** ~~Specification~~ **enable comprehensive management of cloud-based calling services, including user provisioning, device assignment, call routing, feature configuration, and number management. These APIs facilitate integration with enterprise directories, automation of telephony workflows, and centralized management of global calling infrastructure. Use** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  },
+  {
+   "area": "Webex Device",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "API overview",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**The** Webex Device ~~API~~ **APIs** ~~Specification~~ **provide endpoints for managing and monitoring Webex devices, including registration, configuration, status retrieval, workspace assignment, and firmware management. These APIs support automation of device onboarding, health monitoring, remote troubleshooting, and bulk configuration updates. Integration scenarios include custom device dashbo** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-device.json"
+  },
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "API overview",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**The** Webex Meetings ~~API~~ **APIs** ~~Specification~~ **enable developers to schedule, manage, and retrieve information about Webex meetings, webinars, and events. They provide endpoints for meeting creation, participant management, recordings, transcripts, in-meeting features such as chat and closed captions, and post-meeting analytics. Common use cases include integrating meeting scheduling** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-meeting.json"
+  },
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "API overview",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**The** Webex Messaging ~~API~~ **APIs** ~~Specification~~ **offer robust programmatic access to messaging features within Webex, including sending and receiving messages, managing spaces, memberships, attachments, and moderating content. These APIs enable integration with bots, workflow automation, notification systems, and custom messaging solutions to enhance team collaboration and productivity** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-messaging.json"
+  },
+  {
+   "area": "Webex for UCM",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "API overview",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**The** Webex for UCM ~~API~~ **APIs** ~~Specification~~ **provide integration points for Cisco Unified Communications Manager (UCM) environments, enabling hybrid calling, user management, device provisioning, and migration to the Webex cloud. These APIs support seamless connectivity between on-premises UCM and Webex cloud services, allowing organizations to extend calling capabilities, automate p** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-ucm.json"
+  },
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "API overview",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**The** Webex Wholesale ~~API~~ **APIs** ~~Specification~~ **are designed for service providers to manage wholesale Webex offerings, including customer onboarding, provisioning, billing, reporting, and lifecycle management. These APIs enable automation and integration with provider systems to deliver scalable, multi-tenant collaboration solutions. Use cases include automated partner onboarding, re** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

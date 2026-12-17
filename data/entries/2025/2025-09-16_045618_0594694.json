@@ -1,0 +1,93 @@
+{
+ "upstream_commit": "05946944cab1e8a72394c40f52b1570da1648128",
+ "upstream_date": "2025-09-16T04:56:18Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-16 04:56:17 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/05946944cab1e8a72394c40f52b1570da1648128",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "warning",
+     "id": "request-parameter-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/availablePreferredAnswerEndpoints",
+     "text": "deleted the `query` request parameter `orgId`"
+    },
+    {
+     "level": "warning",
+     "id": "request-parameter-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/preferredAnswerEndpoint",
+     "text": "deleted the `query` request parameter `orgId`"
+    },
+    {
+     "level": "warning",
+     "id": "request-parameter-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/preferredAnswerEndpoint",
+     "text": "deleted the `query` request parameter `orgId`"
+    },
+    {
+     "level": "warning",
+     "id": "request-parameter-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/availablePreferredAnswerEndpoints",
+     "text": "deleted the `query` request parameter `orgId`"
+    },
+    {
+     "level": "warning",
+     "id": "request-parameter-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/preferredAnswerEndpoint",
+     "text": "deleted the `query` request parameter `orgId`"
+    },
+    {
+     "level": "warning",
+     "id": "request-parameter-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/preferredAnswerEndpoint",
+     "text": "deleted the `query` request parameter `orgId`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/people/me/settings/availablePreferredAnswerEndpoints`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "removed",
+     "snippet": "ID of the organization in which the person resides. Only admin users of another organization (such as partners) may use this parameter as the default is the same organization as the token used to access API."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/preferredAnswerEndpoint`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "removed",
+     "snippet": "ID of the organization in which the person resides. Only admin users of another organization (such as partners) may use this parameter as the default is the same organization as the token used to access API."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/availablePreferredAnswerEndpoints`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "removed",
+     "snippet": "ID of the organization in which the person resides. Only admin users of another organization (such as partners) may use this parameter as the default is the same organization as the token used to access API."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/preferredAnswerEndpoint`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "removed",
+     "snippet": "ID of the organization in which the person resides. Only admin users of another organization (such as partners) may use this parameter as the default is the same organization as the token used to access API."
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/preferredAnswerEndpoint`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "removed",
+     "snippet": "ID of the organization in which the person resides. Only admin users of another organization (such as partners) may use this parameter as the default is the same organization as the token used to access API."
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/preferredAnswerEndpoint`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "removed",
+     "snippet": "ID of the organization in which the person resides. Only admin users of another organization (such as partners) may use this parameter as the default is the same organization as the token used to access API."
+    }
+   ],
+   "descriptions_total": 6,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "upstream_commit": "eed6851688251bc2307e32951e8c2eb4e0c52400",
+ "upstream_date": "2026-01-27T11:57:50Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-27 11:57:50 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/eed6851688251bc2307e32951e8c2eb4e0c52400",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledAnnotate` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledChatHost` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 host in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledChatOtherParticipants` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 participants in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledChatPresenter` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 presenter in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledContactOperatorPrivately` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 the operator privately.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledPrintDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledRemoteControl` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 or desktops remotely.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledSaveDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledViewAnyDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledViewAnyPage` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `CreateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledViewThumbnails` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledAnnotate` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledChatHost` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 host in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledChatOtherParticipants` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 participants in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledChatPresenter` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 presenter in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledContactOperatorPrivately` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 the operator privately.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledPrintDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledRemoteControl` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 or desktops remotely.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledSaveDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledViewAnyDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledViewAnyPage` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObjectWithAdhoc`",
+     "location": "field `attendeePrivileges.enabledViewThumbnails` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledAnnotate` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledChatHost` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 host in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledChatOtherParticipants` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 participants in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledChatPresenter` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 presenter in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledContactOperatorPrivately` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 the operator privately.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledPrintDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledRemoteControl` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 or desktops remotely.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledSaveDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledViewAnyDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledViewAnyPage` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `MeetingSeriesObject`",
+     "location": "field `attendeePrivileges.enabledViewThumbnails` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledAnnotate` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledChatHost` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 host in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledChatOtherParticipants` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 participants in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledChatPresenter` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 presenter in private.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledContactOperatorPrivately` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 the operator privately.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledPrintDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledRemoteControl` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 or desktops remotely.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledSaveDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledViewAnyDocument` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledViewAnyPage` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    },
+    {
+     "where": "schema `UpdateMeetingObject`",
+     "location": "field `attendeePrivileges.enabledViewThumbnails` description",
+     "kind": "changed",
+     "snippet": "Whether or not \u2026 window or application.**This option is no longer supported for meetings on a site which has been migrated to the Webex Suite Meeting Platform (WSMP).**"
+    }
+   ],
+   "descriptions_total": 44,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

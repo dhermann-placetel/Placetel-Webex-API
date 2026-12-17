@@ -1,0 +1,44 @@
+{
+ "upstream_commit": "223c51f28279d999b37a4116c33b24b5c1b7d0e5",
+ "upstream_date": "2026-11-12T02:20:41Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-11-12 02:20:41 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/223c51f28279d999b37a4116c33b24b5c1b7d0e5",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /groups/{groupId}",
+     "text": "for the `query` request parameter `includeMembers`, default value was changed from `false` to `false`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "DELETE /meetingInvitees/{meetingInviteeId}",
+     "text": "for the `query` request parameter `sendEmail`, default value was changed from `true` to `true`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

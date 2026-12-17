@@ -1,0 +1,75 @@
+{
+ "upstream_commit": "4f6572b9b411684c5b9da607c4753da63fcb61c3",
+ "upstream_date": "2025-12-02T06:38:24Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-02 06:38:24 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/4f6572b9b411684c5b9da607c4753da63fcb61c3",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /cdr_feed",
+     "text": "added the optional property `items/items/Caller Reputation Score` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /cdr_feed",
+     "text": "added the optional property `items/items/Caller Reputation Score Reason` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /cdr_feed",
+     "text": "added the optional property `items/items/Caller Reputation Service Result` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /cdr_stream",
+     "text": "added the optional property `items/items/Caller Reputation Score` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /cdr_stream",
+     "text": "added the optional property `items/items/Caller Reputation Score Reason` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /cdr_stream",
+     "text": "added the optional property `items/items/Caller Reputation Service Result` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `CDR`",
+     "location": "field `Caller Reputation Score` description",
+     "kind": "added",
+     "snippet": "This field contains the score received from the caller reputation provider. The score ranges from 0.0 to 5.0. If the provider doesn\u2019t send a score, the system omits this field."
+    },
+    {
+     "where": "schema `CDR`",
+     "location": "field `Caller Reputation Score Reason` description",
+     "kind": "added",
+     "snippet": "This field indicates the reason for the reputation score is assigned for a call. This field contains the reason value provided by the caller reputation provider in the call analysis request. If the score couldn\u2019t be obtained from the provider due to error conditions, then the score reason specifies the particular error."
+    },
+    {
+     "where": "schema `CDR`",
+     "location": "field `Caller Reputation Service Result` description",
+     "kind": "added",
+     "snippet": "This field records the outcome of the Caller Reputation Service and appears only in terminating CDRs. The field can contain the following values: allow\u2014Set when the caller\u2019s reputation score meets or exceeds the higher threshold, or if an error occurs while obtaining the reputation score from the provider. captcha-allow\u2014Set when the caller\u2019s reputation score falls between the lower and higher thre \u2026"
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

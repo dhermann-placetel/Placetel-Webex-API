@@ -1,0 +1,44 @@
+{
+ "upstream_commit": "bb1e32a3edd728689c57a3ed53de3b494056ea72",
+ "upstream_date": "2025-07-30T05:37:31Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-07-30 05:37:31 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/bb1e32a3edd728689c57a3ed53de3b494056ea72",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /admin/convergedRecordings",
+     "text": "added the new `callQueue` enum value to the `items/items/ownerType` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /admin/convergedRecordings",
+     "text": "added the new `customerAssist` enum value to the `items/items/serviceType` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /convergedRecordings",
+     "text": "added the new `callQueue` enum value to the `items/items/ownerType` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /convergedRecordings",
+     "text": "added the new `customerAssist` enum value to the `items/items/serviceType` response property for the response status `200`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

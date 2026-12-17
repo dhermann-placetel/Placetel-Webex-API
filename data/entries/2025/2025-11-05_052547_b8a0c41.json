@@ -1,0 +1,668 @@
+{
+ "upstream_commit": "b8a0c41c6e849b2d937697697af3e9cc146291c9",
+ "upstream_date": "2025-11-05T05:25:47Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-11-05 05:25:47 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b8a0c41c6e849b2d937697697af3e9cc146291c9",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the required property `items/items/recall/type` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the required property `items/items/redirections/items/redirectingParty/callType` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the required property `items/items/redirections/items/redirectingParty/privacyEnabled` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the required property `items/items/remoteParty/callType` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the required property `items/items/remoteParty/privacyEnabled` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "removed the required property `parkedAgainst/callType` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "removed the required property `parkedAgainst/privacyEnabled` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "POST /telephony/calls/reject",
+     "text": "added `#/components/schemas/RejectActionEnum` to the `action` request property `allOf` list"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/calls",
+     "text": "the `items/items/personality` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/calls",
+     "text": "the `items/items/recall` response's property `type` changed from `object` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/calls",
+     "text": "the `items/items/recordingState` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/calls",
+     "text": "the `items/items/redirections/items/reason` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/calls",
+     "text": "the `items/items/redirections/items/redirectingParty` response's property `type` changed from `object` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/calls",
+     "text": "the `items/items/remoteParty` response's property `type` changed from `object` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/calls",
+     "text": "the `items/items/state` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/calls/history",
+     "text": "the `items/items/type` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "the `parkedAgainst` response's property `type` changed from `object` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "POST /telephony/calls/reject",
+     "text": "removed the enum value `busy` of the request property `action`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "POST /telephony/calls/reject",
+     "text": "removed the enum value `ignore` of the request property `action`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "POST /telephony/calls/reject",
+     "text": "removed the enum value `temporarilyUnavailable` of the request property `action`"
+    },
+    {
+     "level": "warning",
+     "id": "response-body-type-changed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "the response's body `type` changed from `object` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the required property `callSessionId` from the response with the `200` status"
+    },
+    {
+     "level": "warning",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the required property `created` from the response with the `200` status"
+    },
+    {
+     "level": "warning",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the required property `id` from the response with the `200` status"
+    },
+    {
+     "level": "warning",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the required property `muteCapable` from the response with the `200` status"
+    },
+    {
+     "level": "warning",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the required property `muted` from the response with the `200` status"
+    },
+    {
+     "level": "warning",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the required property `personality` from the response with the `200` status"
+    },
+    {
+     "level": "warning",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the required property `remoteParty` from the response with the `200` status"
+    },
+    {
+     "level": "warning",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the required property `state` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "API operation id `List Calls` removed and replaced with `listcalls`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the optional property `items/items/recall/party` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the optional property `items/items/redirections/items/redirectingParty/name` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the optional property `items/items/redirections/items/redirectingParty/number` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the optional property `items/items/redirections/items/redirectingParty/personId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the optional property `items/items/redirections/items/redirectingParty/placeId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the optional property `items/items/remoteParty/name` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the optional property `items/items/remoteParty/number` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the optional property `items/items/remoteParty/personId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the optional property `items/items/remoteParty/placeId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/calls",
+     "text": "added `#/components/schemas/CallPersonalityEnum` to the `items/items/personality` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/calls",
+     "text": "added `#/components/schemas/CallStateEnum` to the `items/items/state` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/calls",
+     "text": "added `#/components/schemas/PartyInformation` to the `items/items/redirections/items/redirectingParty` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/calls",
+     "text": "added `#/components/schemas/PartyInformation` to the `items/items/remoteParty` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/calls",
+     "text": "added `#/components/schemas/RecallInformation` to the `items/items/recall` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/calls",
+     "text": "added `#/components/schemas/RecordingStateEnum` to the `items/items/recordingState` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/calls",
+     "text": "added `#/components/schemas/RedirectionReasonEnum` to the `items/items/redirections/items/reason` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `alerting` enum value from the `items/items/state` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `busy` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `callQueue` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `clickToDial` enum value from the `items/items/personality` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `connected` enum value from the `items/items/state` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `connecting` enum value from the `items/items/state` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `disconnected` enum value from the `items/items/state` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `divert` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `failed` enum value from the `items/items/recordingState` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `followMe` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `held` enum value from the `items/items/state` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `huntGroup` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `noAnswer` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `originator` enum value from the `items/items/personality` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `paused` enum value from the `items/items/recordingState` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `pending` enum value from the `items/items/recordingState` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `remoteHeld` enum value from the `items/items/state` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `started` enum value from the `items/items/recordingState` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `stopped` enum value from the `items/items/recordingState` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `terminator` enum value from the `items/items/personality` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `timeOfDay` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `unavailable` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `unconditional` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls",
+     "text": "removed the `unknown` enum value from the `items/items/redirections/items/reason` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/answer",
+     "text": "API operation id `Answer` removed and replaced with `answer`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/bargeIn",
+     "text": "API operation id `Barge In` removed and replaced with `bargein`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/dial",
+     "text": "API operation id `Dial` removed and replaced with `dial`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/divert",
+     "text": "API operation id `Divert` removed and replaced with `divert`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/hangup",
+     "text": "API operation id `Hangup` removed and replaced with `hangup`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/calls/history",
+     "text": "API operation id `List Call History` removed and replaced with `listcallhistory`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/calls/history",
+     "text": "added `#/components/schemas/CallHistoryRecordTypeEnum` to the `items/items/type` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls/history",
+     "text": "removed the `missed` enum value from the `items/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls/history",
+     "text": "removed the `placed` enum value from the `items/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/calls/history",
+     "text": "removed the `received` enum value from the `items/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/hold",
+     "text": "API operation id `Hold` removed and replaced with `hold`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/mute",
+     "text": "API operation id `Mute` removed and replaced with `mute`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "API operation id `Park` removed and replaced with `park`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "removed the optional property `parkedAgainst/name` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "removed the optional property `parkedAgainst/number` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "removed the optional property `parkedAgainst/personId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "removed the optional property `parkedAgainst/placeId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "added `#/components/schemas/PartyInformation` to the `parkedAgainst` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/pauseRecording",
+     "text": "API operation id `Pause Recording` removed and replaced with `pauserecording`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/pickup",
+     "text": "API operation id `Pickup` removed and replaced with `pickup`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/push",
+     "text": "API operation id `Push` removed and replaced with `push`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/reject",
+     "text": "API operation id `Reject` removed and replaced with `reject`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-type-generalized",
+     "endpoint": "POST /telephony/calls/reject",
+     "text": "the `action` request property `type` was widened from `string` to `any`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/resume",
+     "text": "API operation id `Resume` removed and replaced with `resume`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/resumeRecording",
+     "text": "API operation id `Resume Recording` removed and replaced with `resumerecording`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/retrieve",
+     "text": "API operation id `Retrieve` removed and replaced with `retrieve`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/startRecording",
+     "text": "API operation id `Start Recording` removed and replaced with `startrecording`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/stopRecording",
+     "text": "API operation id `Stop Recording` removed and replaced with `stoprecording`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/transfer",
+     "text": "API operation id `Transfer` removed and replaced with `transfer`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/transmitDtmf",
+     "text": "API operation id `Transmit DTMF` removed and replaced with `transmitdtmf`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/calls/unmute",
+     "text": "API operation id `Unmute` removed and replaced with `unmute`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "API operation id `Get Call Details` removed and replaced with `getcalldetails`"
+    },
+    {
+     "level": "info",
+     "id": "response-body-all-of-added",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "added `#/components/schemas/Call` to the response body `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the optional property `answered` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the optional property `appearance` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the optional property `recall` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the optional property `recordingState` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "removed the optional property `redirections` from the response with the `200` status"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

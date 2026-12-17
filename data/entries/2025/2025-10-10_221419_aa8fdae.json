@@ -1,0 +1,42 @@
+{
+ "upstream_commit": "aa8fdaee728a6bd84b0021dc904df2ec04a55e48",
+ "upstream_date": "2025-10-10T22:14:19Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-10-10 22:14:19 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/aa8fdaee728a6bd84b0021dc904df2ec04a55e48",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /people`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a new \u2026 were newly configured.*** When assigning multiple licenses in a single request, the system will assign all valid and available licenses. If any requested licenses cannot be assigned, the operation will continue with the remaining licenses. As a result, it is possible that not all requested licenses are assigned to the user.**",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    },
+    {
+     "where": "`PUT /people/{personId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update details for \u2026 of the resource.*** Some licenses are implicitly assigned by the system and cannot be admin controlled. They are necessary for the baseline function of the Webex system. If you get an error about implicitly assigned licensed that cannot be removed, please ensure you have the corresponding license in your PUT request. * When assigning multiple licenses in a single request, the** \u2026",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  }
+ ]
+}

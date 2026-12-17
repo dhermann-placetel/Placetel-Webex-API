@@ -1,0 +1,63 @@
+{
+ "upstream_commit": "5604e676a055f8d5861c50aead43f0350bf6092a",
+ "upstream_date": "2026-08-05T17:29:40Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-08-05 17:29:40 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/5604e676a055f8d5861c50aead43f0350bf6092a",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/config/textToSpeech/voices",
+     "text": "added the new optional `query` request parameter `languageCode`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/textToSpeech/voices",
+     "text": "added the required property `voices/items/languageCode` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/textToSpeech/voices`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Fetch a list \u2026 returned voice ID**and language code** in the generation \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/textToSpeech/voices`",
+     "location": "parameter `languageCode` (query) description",
+     "kind": "added",
+     "snippet": "Language code used to filter the available text-to-speech voices. Use the Read the List of Announcement Languages API to retrieve supported language codes. If not specified, the default language code is `en_us`."
+    },
+    {
+     "where": "`POST /telephony/config/textToSpeech/actions/generate/invoke`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The ~~request~~ **specified** ~~was~~ **voice** ~~invalid~~ **and** ~~or~~ **language** ~~cannot~~ **code** ~~be~~ **do** ~~otherwise~~ **not** ~~served. An accompanying error message will explain further.~~ **match.**"
+    },
+    {
+     "where": "schema `GenerateTtsRequest`",
+     "location": "field `languageCode` description",
+     "kind": "changed",
+     "snippet": "The language code \u2026 prompt. Use the ~~Read the~~ List ~~of~~ **Text-to-Speech** ~~Announcement Languages~~ **Voices** API to retrieve ~~supported~~ **the** language ~~codes.~~ **code supported by the selected voice.**"
+    },
+    {
+     "where": "schema `TtsVoice`",
+     "location": "field `languageCode` description",
+     "kind": "added",
+     "snippet": "The language code supported by the voice."
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

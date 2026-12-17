@@ -1,0 +1,80 @@
+{
+ "upstream_commit": "f34e8ad9f4343603de64ce6e3f8db253356bb667",
+ "upstream_date": "2026-04-17T14:39:45Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-17 14:39:45 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/f34e8ad9f4343603de64ce6e3f8db253356bb667",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `deviceList`",
+     "location": "field `maxOwnedDeviceCount` description",
+     "kind": "added",
+     "snippet": "Maximum number of devices a person can own.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `placeDeviceList`",
+     "location": "field `maxOwnedDeviceCount` description",
+     "kind": "added",
+     "snippet": "Maximum number of devices a workspace can own.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/people/{personId}/devices",
+     "text": "added the required property `maxOwnedDeviceCount` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/devices",
+     "text": "added the required property `maxOwnedDeviceCount` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

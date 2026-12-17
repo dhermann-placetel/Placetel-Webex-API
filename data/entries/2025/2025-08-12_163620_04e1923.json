@@ -1,0 +1,1098 @@
+{
+ "upstream_commit": "04e1923a2181998e0eff471984558f1d83bbfa20",
+ "upstream_date": "2025-08-12T16:36:20Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-12 16:36:19 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/04e1923a2181998e0eff471984558f1d83bbfa20",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `additionalSecondaryLineAppearancesEnabled` description",
+     "kind": "removed",
+     "snippet": "Enables / disables the additional shared line appearances.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `deviceSettingsConfiguration` description",
+     "kind": "removed",
+     "snippet": "Device settings configuration.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `familyDisplayName` description",
+     "kind": "added",
+     "snippet": "The display name of the device family.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `kemSupportEnabled` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates** ~~`true`,~~ **whether** ~~KEM~~ **Kem support** is ~~supported.~~ **enabled or not.**",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `managedBy` description",
+     "kind": "removed",
+     "snippet": "Users who manage the device.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `manufacturer` description",
+     "kind": "removed",
+     "snippet": "Manufacturer of the device.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `supportsHotDeskOnly` description",
+     "kind": "removed",
+     "snippet": "Supports hot desk only.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `supportsLogCollection` description",
+     "kind": "removed",
+     "snippet": "Device log collection configuration.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `type` description",
+     "kind": "removed",
+     "snippet": "Type of the device.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceSettingsConfigurationObject`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `WEBEX_CALLING_DEVICE_CONFIGURATION` - \u2026 Settings Configuration. * **`WEBEX_CALLING_DYNAMIC_DEVICE_CONFIGURATION` - Devices which supports Webex Calling dynamic Settings Configuration. *** `NONE` - Devices \u2026 support any configuration.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `ErrorMessageObject`",
+     "location": "field `locationId` description",
+     "kind": "changed",
+     "snippet": "Error messages describing the location ~~id~~ **ID** in which the error occurs.~~For a move operation this is the target location ID.~~",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `ErrorObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Error details object containing error information.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `ErrorResponseObject`",
+     "location": "field `items` description",
+     "kind": "added",
+     "snippet": "Array of error items for failed operations.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `ItemObject`",
+     "location": "field `item` description",
+     "kind": "removed",
+     "snippet": "Phone number",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `mppObjectDevice`",
+     "location": "field `background` description",
+     "kind": "removed",
+     "snippet": "Holds the background object of MPP Object.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `mppObject`",
+     "location": "field `background` description",
+     "kind": "removed",
+     "snippet": "Holds the background object of MPP Object.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 16,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/devices/dynamicSettings/settingsGroups",
+     "summary": "Get Settings Groups",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /telephony/config/devices/dynamicSettings/validationSchema",
+     "summary": "Get Validation Schema",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/dynamicSettings",
+     "summary": "Update specified settings for the device.",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/devices/dynamicDeviceSettings",
+     "summary": "List dynamic device Settings Jobs",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "POST /telephony/config/jobs/devices/dynamicDeviceSettings",
+     "summary": "Updates dynamic Device Settings Across Organization Or Location",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/devices/dynamicDeviceSettings/{jobId}",
+     "summary": "Get Device Dynamic Settings Job Status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/devices/dynamicDeviceSettings/{jobId}/errors",
+     "summary": "List Dynamic Device Settings Job Errors",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "POST /telephony/config/lists/devices/dynamicSettings/actions/getSettings/invoke",
+     "summary": "Get Customer Device Dynamic Settings",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "POST /telephony/config/lists/devices/{deviceId}/dynamicSettings/actions/getSettings/invoke",
+     "summary": "Get Device Dynamic Settings",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "POST /telephony/config/lists/locations/{locationId}/devices/dynamicSettings/actions/getSettings/invoke",
+     "summary": "Get Location Device Dynamic Settings",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-not-enum",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "removed the enum constraint from the `customizations/mpp/background` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "the `customizations/mpp/background` response's property `type` changed from `string` to `object` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-not-enum",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "removed the enum constraint from the `customizations/mpp/background` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "the `customizations/mpp/background` response's property `type` changed from `string` to `object` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-type-changed",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "the `customizations/mpp/background` request property `type` changed from `string` to `object`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/devices/applyLineKeyTemplate",
+     "text": "the `items/items/advisoryCount` response's property `type` changed from `string` to `integer` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/devices/applyLineKeyTemplate",
+     "text": "the `items/items/percentageComplete` response's property `type` changed from `string` to `integer` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/devices/applyLineKeyTemplate",
+     "text": "the `items/items/updatedCount` response's property `type` changed from `string` to `integer` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "POST /telephony/config/jobs/devices/applyLineKeyTemplate",
+     "text": "the `advisoryCount` response's property `type` changed from `string` to `integer` for status `202`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "POST /telephony/config/jobs/devices/applyLineKeyTemplate",
+     "text": "the `percentageComplete` response's property `type` changed from `string` to `integer` for status `202`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "POST /telephony/config/jobs/devices/applyLineKeyTemplate",
+     "text": "the `updatedCount` response's property `type` changed from `string` to `integer` for status `202`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/devices/applyLineKeyTemplate/{jobId}",
+     "text": "the `advisoryCount` response's property `type` changed from `string` to `integer` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/devices/applyLineKeyTemplate/{jobId}",
+     "text": "the `percentageComplete` response's property `type` changed from `string` to `integer` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/devices/applyLineKeyTemplate/{jobId}",
+     "text": "the `updatedCount` response's property `type` changed from `string` to `integer` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-type-changed",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "the `customizations/mpp/background` request property `type` changed from `string` to `object`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/devices/rebuildPhones",
+     "text": "the `items/items/percentageComplete` response's property `type` changed from `string` to `integer` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "POST /telephony/config/jobs/devices/rebuildPhones",
+     "text": "the `percentageComplete` response's property `type` changed from `string` to `integer` for status `202`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/devices/rebuildPhones/{jobId}",
+     "text": "the `percentageComplete` response's property `type` changed from `string` to `integer` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-not-enum",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "removed the enum constraint from the `customizations/mpp/background` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "the `customizations/mpp/background` response's property `type` changed from `string` to `object` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/devices/actions/previewApplyLineKeyTemplate/invoke",
+     "text": "API operation id `Preview Apply Line Key Template` removed and replaced with `previewApplyLineKeyTemplate`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/devices/actions/validateMacs/invoke",
+     "text": "API operation id `Validate a list of MAC address` removed and replaced with `validateAListOfMACAddress`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/devices/backgroundImages",
+     "text": "API operation id `Delete Device Background Images` removed and replaced with `deleteDeviceBackgroundImages`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/backgroundImages",
+     "text": "API operation id `Read the List of Background Images` removed and replaced with `readTheListOfBackgroundImages`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/dectNetworks/supportedDevices",
+     "text": "API operation id `Read the DECT device type list` removed and replaced with `readTheDectDeviceTypeList`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/dects/supportedDevices",
+     "text": "API operation id `Read the DECT device type list - Deprecated` removed and replaced with `readTheDectDeviceTypeListDeprecated`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/lineKeyTemplates",
+     "text": "API operation id `Read the list of Line Key Templates` removed and replaced with `readListOfLineKeyTemplates`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/devices/lineKeyTemplates",
+     "text": "API operation id `Create a Line Key Template` removed and replaced with `createLineKeyTemplate`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/devices/lineKeyTemplates/{templateId}",
+     "text": "API operation id `Delete a Line Key Template` removed and replaced with `deleteLineKeyTemplate`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/lineKeyTemplates/{templateId}",
+     "text": "API operation id `Get details of a Line Key Template` removed and replaced with `getDetailsOfLineKeyTemplate`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/devices/lineKeyTemplates/{templateId}",
+     "text": "API operation id `Modify a Line Key Template` removed and replaced with `modifyLineKeyTemplate`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "API operation id `Read the device override settings for a organization` removed and replaced with `readDeviceOverrideSettingsForOrganization`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "added the optional property `customizations/mpp/background/customUrl` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "added the optional property `customizations/mpp/background/image` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}",
+     "text": "API operation id `Get Webex Calling Device Details` removed and replaced with `getWebexCallingDeviceDetails`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}",
+     "text": "API operation id `Update Third Party Device` removed and replaced with `updateThirdPartyDevice`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/devices/{deviceId}/actions/applyChanges/invoke",
+     "text": "API operation id `Apply Changes for a specific device` removed and replaced with `applyChangesForASpecificDevice`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/devices/{deviceId}/actions/backgroundImageUpload/invoke",
+     "text": "API operation id `Upload a Device Background Image` removed and replaced with `uploadADeviceBackgroundImage`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/availableMembers",
+     "text": "API operation id `Search Members` removed and replaced with `searchMembers`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/layout",
+     "text": "API operation id `Get Device Layout by Device ID` removed and replaced with `getDeviceLayoutByDeviceId`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/layout",
+     "text": "API operation id `Modify Device Layout by Device ID` removed and replaced with `modifyDeviceLayoutByDeviceId`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/members",
+     "text": "API operation id `Get Device Members` removed and replaced with `getDeviceMembers`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/members",
+     "text": "API operation id `Update Members on the device` removed and replaced with `updateMembersOnDevice`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "API operation id `Get Device Settings` removed and replaced with `getDeviceSettings`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "added the optional property `customizations/mpp/background/customUrl` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "added the optional property `customizations/mpp/background/image` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "API operation id `Update device settings` removed and replaced with `updateDeviceSettings`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "added the new optional request property `customizations/mpp/background/customUrl`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "added the new optional request property `customizations/mpp/background/image`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-not-enum",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "removed the enum constraint from the request property `customizations/mpp/background`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/applyLineKeyTemplate",
+     "text": "API operation id `Get List of Apply Line Key Template jobs` removed and replaced with `getListOfApplyLineKeyTemplatesJobs`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/jobs/devices/applyLineKeyTemplate",
+     "text": "API operation id `Apply a Line Key Template` removed and replaced with `applyLineKeyTemplate`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/applyLineKeyTemplate/{jobId}",
+     "text": "API operation id `Get the job status of an Apply Line Key Template job` removed and replaced with `getTheJobStatusOfAnApplyLineKeyTemplateJob`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/applyLineKeyTemplate/{jobId}/errors",
+     "text": "API operation id `Get job errors for an Apply Line Key Template job` removed and replaced with `getJobErrorsForApplyLineKeyTemplateJob`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "API operation id `List Change Device Settings Jobs` removed and replaced with `listChangeDeviceSettingsJobs`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "API operation id `Change Device Settings Across Organization Or Location Job` removed and replaced with `changeDeviceSettingsAcrossOrganizationOrLocationJob`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "added the new optional request property `customizations/mpp/background/customUrl`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "added the new optional request property `customizations/mpp/background/image`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-not-enum",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "removed the enum constraint from the request property `customizations/mpp/background`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/callDeviceSettings/{jobId}",
+     "text": "API operation id `Get Change Device Settings Job Status` removed and replaced with `getChangeDeviceSettingsJobStatus`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/callDeviceSettings/{jobId}/errors",
+     "text": "API operation id `List Change Device Settings Job Errors` removed and replaced with `listChangeDeviceSettingsJobErrors`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/rebuildPhones",
+     "text": "API operation id `List Rebuild Phones Jobs` removed and replaced with `listRebuildPhonesJobs`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/jobs/devices/rebuildPhones",
+     "text": "API operation id `Rebuild Phones Configuration` removed and replaced with `rebuildPhonesConfiguration`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/rebuildPhones/{jobId}",
+     "text": "API operation id `Get the Job Status of a Rebuild Phones Job` removed and replaced with `getTheJobStatusOfARebuildPhonesJob`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/rebuildPhones/{jobId}/errors",
+     "text": "API operation id `Get Job Errors for a Rebuild Phones Job` removed and replaced with `getJobErrorsForARebuildPhonesJob`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "API operation id `Get Location Device Settings` removed and replaced with `getLocationDeviceSettings`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "added the optional property `customizations/mpp/background/customUrl` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "added the optional property `customizations/mpp/background/image` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/devices",
+     "text": "API operation id `Get Person Devices` removed and replaced with `getPersonDevices`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/devices/count",
+     "text": "API operation id `Get User Devices Count` removed and replaced with `getUserDevicesCount`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/devices/settings",
+     "text": "API operation id `Get Device Settings for a Person` removed and replaced with `getDeviceSettingsForAPerson`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/devices/settings",
+     "text": "API operation id `Update Device Settings for a Person` removed and replaced with `updateDeviceSettingsForAPerson`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/devices/settings/hoteling",
+     "text": "API operation id `Modify Hoteling Settings for a Person's Primary Devices` removed and replaced with `modefyHotelingSettingsForPersonsPrimaryDevices`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "API operation id `Read the List of Supported Devices` removed and replaced with `readTheListOfSupportedDevices`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "API tag `Beta Device Call Settings With Dynamic Device Settings` added",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "API tag `Device Call Settings` removed",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/devices",
+     "text": "API operation id `Get Workspace Devices` removed and replaced with `getWorkspaceDevices`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/devices",
+     "text": "API operation id `Modify Workspace Devices` removed and replaced with `modifyWorkspaceDevices`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/devices/settings",
+     "text": "API operation id `Get Device Settings for a Workspace` removed and replaced with `getDeviceSettingsForAWorkspace`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/devices/settings",
+     "text": "API operation id `Update Device Settings for a Workspace` removed and replaced with `updateDeviceSettingsForAWorkspace`",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  },
+  {
+   "area": "Webex Device",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "added the new `WEBEX_CALLING_DYNAMIC_DEVICE_CONFIGURATION` enum value to the `devices/items/deviceSettingsConfiguration` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "removed the required property `devices/items/additionalSecondaryLineAppearancesEnabled` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "removed the required property `devices/items/supportsHotDeskOnly` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/callDeviceSettings/{jobId}/errors",
+     "text": "removed the optional property `items/items/item` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/jobs/devices/rebuildPhones/{jobId}/errors",
+     "text": "removed the optional property `items/items/item` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "added the optional property `devices/items/familyDisplayName` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-device.json"
+  }
+ ]
+}

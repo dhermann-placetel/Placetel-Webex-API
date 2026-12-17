@@ -1,0 +1,120 @@
+{
+ "upstream_commit": "7d8b8e8f5c99b172bf1661c9eefcb0604a49757e",
+ "upstream_date": "2025-12-23T06:36:03Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-23 06:36:03 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/7d8b8e8f5c99b172bf1661c9eefcb0604a49757e",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /people",
+     "text": "for the `query` request parameter `callingData`, default value was changed from `false` to `false`",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /people",
+     "text": "for the `query` request parameter `excludeStatus`, default value was changed from `false` to `false`",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "POST /people",
+     "text": "for the `query` request parameter `callingData`, default value was changed from `false` to `false`",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "POST /people",
+     "text": "for the `query` request parameter `minResponse`, default value was changed from `false` to `false`",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /people/me",
+     "text": "for the `query` request parameter `callingData`, default value was changed from `false` to `false`",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /people/{personId}",
+     "text": "for the `query` request parameter `callingData`, default value was changed from `false` to `false`",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "PUT /people/{personId}",
+     "text": "for the `query` request parameter `callingData`, default value was changed from `false` to `false`",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "PUT /people/{personId}",
+     "text": "for the `query` request parameter `minResponse`, default value was changed from `false` to `false`",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /people/{personId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Remove a person from the system. ~~Only~~ ****Required** ~~an~~ **Administrator** ~~admin~~ **Roles:**** ~~can~~ **The** ~~remove~~ **following** ~~a~~ **administrators** ~~person.~~ **have permission to use this API: **Customer Organization:** - Full administrator - User administrator **Partner/External Access:** - External full administrator **Note:** External read-only administrators, provision** \u2026",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "upstream_commit": "264d07d1545c1ac89a869fa3b7966beaa315941e",
+ "upstream_date": "2025-08-21T06:13:13Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-21 06:13:12 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/264d07d1545c1ac89a869fa3b7966beaa315941e",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `400`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `401`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `403`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `404`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `405`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `409`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `410`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `415`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `423`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `428`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `429`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `500`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `502`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `503`"
+    },
+    {
+     "level": "info",
+     "id": "response-non-success-status-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the non-success response with the status `504`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the required property `ccExtensions/items/lineOwnerId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the required property `ccExtensions/items/lineOwnerType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the required property `ccExtensions/items/preferredAnsweringEndPointId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "text": "added the required property `ccExtensions/items/type` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 400 description",
+     "kind": "added",
+     "snippet": "Bad Request: The request was invalid or cannot be otherwise served. An accompanying error message will explain further."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 401 description",
+     "kind": "added",
+     "snippet": "Unauthorized: Authentication credentials were missing or incorrect."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 403 description",
+     "kind": "added",
+     "snippet": "Forbidden: The request is understood, but it has been refused or access is not allowed."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 404 description",
+     "kind": "added",
+     "snippet": "Not Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 405 description",
+     "kind": "added",
+     "snippet": "Method Not Allowed: The request was made to a resource using an HTTP request method that is not supported."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 409 description",
+     "kind": "added",
+     "snippet": "Conflict: The request could not be processed because it conflicts with some established rule of the system. For example, a person may not be added to a room more than once."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 410 description",
+     "kind": "added",
+     "snippet": "Gone: The requested resource is no longer available."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 415 description",
+     "kind": "added",
+     "snippet": "Unsupported Media Type: The request was made to a resource without specifying a media type or used a media type that is not supported."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 423 description",
+     "kind": "added",
+     "snippet": "Locked: The requested resource is temporarily unavailable. A Retry-After header may be present that specifies how many seconds you need to wait before attempting the request again."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 428 description",
+     "kind": "added",
+     "snippet": "Precondition Required: File(s) cannot be scanned for malware and need to be force downloaded."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 429 description",
+     "kind": "added",
+     "snippet": "Too Many Requests: Too many requests have been sent in a given amount of time and the request has been rate limited. A Retry-After header should be present that specifies how many seconds you need to wait before a successful request can be made."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 500 description",
+     "kind": "added",
+     "snippet": "Internal Server Error: Something went wrong on the server. If the issue persists, feel free to contact the [Webex Developer Support team](/explore/support)."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 502 description",
+     "kind": "added",
+     "snippet": "Bad Gateway: The server received an invalid response from an upstream server while processing the request. Try again later."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 503 description",
+     "kind": "added",
+     "snippet": "Service Unavailable: Server is overloaded with requests. Try again later."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/contactCenterExtensions`",
+     "location": "response 504 description",
+     "kind": "added",
+     "snippet": "Gateway Timeout: An upstream server failed to respond on time. If your query uses max parameter, please try to reduce it."
+    },
+    {
+     "where": "schema `UserExtensions`",
+     "location": "field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "Unique identifier of the line owner."
+    },
+    {
+     "where": "schema `UserExtensions`",
+     "location": "field `lineOwnerType` description",
+     "kind": "added",
+     "snippet": "Type of the line owner. Indicates whether the line is owned by a person, workspace, or virtual line."
+    },
+    {
+     "where": "schema `UserExtensions`",
+     "location": "field `preferredAnsweringEndPointId` description",
+     "kind": "added",
+     "snippet": "Unique identifier of the set preferred answering endpoint."
+    },
+    {
+     "where": "schema `UserExtensions`",
+     "location": "field `type` description",
+     "kind": "added",
+     "snippet": "Type of User Extension."
+    }
+   ],
+   "descriptions_total": 19,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

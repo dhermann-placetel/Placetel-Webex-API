@@ -1,0 +1,44 @@
+{
+ "upstream_commit": "be192307367f9d77cb332a501d3135c2a41a2322",
+ "upstream_date": "2025-12-17T18:26:48Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-17 18:26:48 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/be192307367f9d77cb332a501d3135c2a41a2322",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /locations`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a new \u2026 a new location.*** **Important:** While the `name` field supports up to 256 characters, locations that will be enabled for Webex Calling must have names with a maximum of 80 characters. If you plan to enable calling for this location, ensure the name does not exceed 80 characters to maintain compatibility with Control Hub and calling features.**"
+    },
+    {
+     "where": "`PUT /locations/{locationId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update details for \u2026 in managed organization.*** **Important:** While the `name` field supports up to 256 characters, locations that are enabled for Webex Calling must have names with a maximum of 80 characters. If the location is enabled for calling, ensure the name does not exceed 80 characters to maintain compatibility with Control Hub and calling features.**"
+    },
+    {
+     "where": "schema `PostCommonLocationObject`",
+     "location": "field `name` description",
+     "kind": "changed",
+     "snippet": "The name of the location.**Supports up to 256 characters, but locations enabled for Webex Calling are limited to 80 characters maximum.**"
+    },
+    {
+     "where": "schema `PutCommonLocationObject`",
+     "location": "field `name` description",
+     "kind": "changed",
+     "snippet": "The name of the location.**Supports up to 256 characters, but locations enabled for Webex Calling are limited to 80 characters maximum.**"
+    }
+   ],
+   "descriptions_total": 4,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

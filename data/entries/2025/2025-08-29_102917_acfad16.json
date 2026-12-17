@@ -1,0 +1,29 @@
+{
+ "upstream_commit": "acfad1686660a3d196877ff5fe724aaa9fe5de06",
+ "upstream_date": "2025-08-29T10:29:17Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-29 10:29:16 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/acfad1686660a3d196877ff5fe724aaa9fe5de06",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`GET /recordings`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Lists recordings. You \u2026 `meetingId` is specified, ~~parameters~~ **parameter** of ~~`siteUrl`, `from`, and `to`~~ **`siteUrl`** will be ignored. \u2026 is not defined.*",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "upstream_commit": "c40b177b814acc0016246142b41de078e1c5b9c7",
+ "upstream_date": "2025-08-20T13:04:14Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-20 13:04:14 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/c40b177b814acc0016246142b41de078e1c5b9c7",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/me",
+     "summary": "Get My Own Details"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/endpoints",
+     "summary": "Read the List of My Endpoints"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/endpoints/{endpointId}",
+     "summary": "Get My Endpoints Details"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/endpoints/{endpointId}",
+     "summary": "Update My Endpoints Details"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/availableCallerIds",
+     "summary": "Get My Available Caller ID List"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/availablePreferredAnswerEndpoints",
+     "summary": "Get List Available Preferred Answer Endpoints"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callBlock",
+     "summary": "Get My Call Block Settings"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/callBlock/numbers",
+     "summary": "Add a phone number to user's Call Block List"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/settings/callBlock/numbers/{phoneNumberId}",
+     "summary": "Delete User Call Block Number"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callBlock/numbers/{phoneNumberId}",
+     "summary": "Get My Call Block State For Specific Number"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callForwarding",
+     "summary": "Read My Call Forwarding Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/callForwarding",
+     "summary": "Configure My Call Forwarding Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callPark",
+     "summary": "Get My Call Park Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callPickupGroup",
+     "summary": "Get My Call Pickup Group Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callRecording",
+     "summary": "Get My Call Recording Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callerId",
+     "summary": "Get My Caller ID Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/callerId",
+     "summary": "Update My Caller ID Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "summary": "Get My Executive Assigned Assistants"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/assignedAssistants",
+     "summary": "Update My Executive Assigned Assistants"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assistant",
+     "summary": "Get My Executive Assistant Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/assistant",
+     "summary": "Update My Executive Assistant Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/executive/availableAssistants",
+     "summary": "Get My Executive Available Assistants"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/featureAccessCode",
+     "summary": "Get My Feature Access Codes"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "summary": "Get My Monitoring Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/preferredAnswerEndpoint",
+     "summary": "Get Preferred Answer Endpoint"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/preferredAnswerEndpoint",
+     "summary": "Modify Preferred Answer Endpoint"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/queues",
+     "summary": "Get My Call Center Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/queues",
+     "summary": "Modify My Call Center Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/availablePreferredAnswerEndpoints",
+     "summary": "Get My Secondary Line Owner's Available Preferred Answer Endpoint List"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/preferredAnswerEndpoint",
+     "summary": "Get My Secondary Line Owner's Preferred Answer Endpoint"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/preferredAnswerEndpoint",
+     "summary": "Modify My Secondary Line Owner's Preferred Answer Endpoint"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/availableCallerIds",
+     "summary": "Get My Secondary Line Owner's Available Caller ID List"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callForwarding",
+     "summary": "Get My Secondary Line Owner's Call Forwarding Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callForwarding",
+     "summary": "Update My Secondary Line Owner's Call Forwarding Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callPark",
+     "summary": "Get My Secondary Line Owner Call Park Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callPickupGroup",
+     "summary": "Get My Secondary Line Owner Call Pickup Group Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callRecording",
+     "summary": "Get My Secondary Line Owner's Call Recording Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callerId",
+     "summary": "Get My Secondary Line Owner Caller ID Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callerId",
+     "summary": "Update My Secondary Line Owner Caller ID Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/featureAccessCode",
+     "summary": "Get My Feature Access Codes For Secondary Line Owner"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/queues",
+     "summary": "Get My Secondary Line Owner's Call Center Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/queues",
+     "summary": "Modify My Secondary Line Owner's Call Center Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/selectedCallerId",
+     "summary": "Get My Secondary Line Owner's Selected Caller ID Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/selectedCallerId",
+     "summary": "Update My Secondary Line Owner's Selected Caller ID Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/services",
+     "summary": "Get My Secondary Line Owner Calling Services List"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/voicemail",
+     "summary": "Get My Secondary Line Owner's Voicemail Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/voicemail",
+     "summary": "Update My Secondary Line Owner's Voicemail Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/selectedCallerId",
+     "summary": "Read My Selected Caller ID Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/selectedCallerId",
+     "summary": "Configure My Selected Caller ID Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/services",
+     "summary": "Get My Calling Services List"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/singleNumberReach",
+     "summary": "Get User's Single Number Reach Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/singleNumberReach",
+     "summary": "Update User's Single Number Reach Settings"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/singleNumberReach/numbers",
+     "summary": "Add phone number as User's Single Number Reach"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/settings/singleNumberReach/numbers/{phoneNumberId}",
+     "summary": "Delete User's Single Number Reach Contact Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/singleNumberReach/numbers/{phoneNumberId}",
+     "summary": "Modify User's Single Number Reach Contact Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/voicemail",
+     "summary": "Read Voicemail Settings for a Person"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/voicemail",
+     "summary": "Configure Voicemail Settings for a Person"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /telephony/config/actions/testCallRouting/invoke",
+     "text": "added the optional property `featureAccessCode/alternateCode` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/personalAssistant",
+     "text": "API operation id `Get My Personal Assistant` removed and replaced with `getMyPersonalAssistant`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/personalAssistant",
+     "text": "API operation id `Update My Personal Assistant` removed and replaced with `modifyMyPersonalAssistant`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/webexGoOverride",
+     "text": "API operation id `get My WebexGoOverride Settings` removed and replaced with `getMyWebexGoOverrideSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/webexGoOverride",
+     "text": "API operation id `update My WebexGoOverride Settings` removed and replaced with `modifyMyWebexGoOverrideSettings`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/people/me/settings/personalAssistant`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve user's own \u2026 auth token with ~~`spark:telephony_config_read`.~~ **`spark:telephony_config_read` scope.**"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/personalAssistant`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update user's own \u2026 details requires a **user** auth token with the ~~`spark:telephony_config_write`.~~ **`spark:telephony_config_write` scope.**"
+    },
+    {
+     "where": "schema `FeatureAccessCode`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Details of a feature access code configured for services that are assigned to the authenticated user."
+    },
+    {
+     "where": "schema `FeatureAccessCode`",
+     "location": "field `alternateCode` description",
+     "kind": "added",
+     "snippet": "Alternate Code for the Feature Access Code."
+    },
+    {
+     "where": "schema `FeatureAccessCode`",
+     "location": "field `code` description",
+     "kind": "changed",
+     "snippet": "Feature ~~access~~ **Access** ~~code to which the call is directed.~~ **Code.**"
+    },
+    {
+     "where": "schema `FeatureAccessCode`",
+     "location": "field `name` description",
+     "kind": "changed",
+     "snippet": "~~Name~~ **Feature** ~~of~~ **Access** ~~the~~ **Code** ~~feature associated with `code`.~~ **name.**"
+    }
+   ],
+   "descriptions_total": 6,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

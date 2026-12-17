@@ -1,0 +1,38 @@
+{
+ "upstream_commit": "8193dc5f38ede0fec2cbda58fa9aebe9d32849f0",
+ "upstream_date": "2026-04-17T06:44:01Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-17 06:44:01 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/8193dc5f38ede0fec2cbda58fa9aebe9d32849f0",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`DELETE /partner/organizations/{orgId}/partnerAdmin/{personId}/unassign`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Unassign a specific \u2026 from the user. **If a partner admin is also managing the customer organization through a Customer Group, they will continue to have access.** This API can \u2026 the path param."
+    },
+    {
+     "where": "`GET /partner/organizations/{orgId}/partnerAdmins`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "For a given \u2026 their role details.**This does not include partner admins who have access through Customer Groups.** This API can \u2026 the path parameter."
+    },
+    {
+     "where": "`GET /partner/organizations`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get all customer \u2026 by default. This **does not include customers managed through Customer Groups. This** API can be \u2026 in the URI."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-admin.json"
+  }
+ ]
+}

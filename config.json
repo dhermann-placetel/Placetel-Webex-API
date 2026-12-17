@@ -1,0 +1,12 @@
+{
+  "upstream_repo": "https://github.com/webex/webex-openapi-specs.git",
+  "upstream_web": "https://github.com/webex/webex-openapi-specs",
+  "spec_dir": "public-spec",
+  "baseline_commit": "cb845937f2e962dd46ec0200cead54950951287e",
+  "exclude_files": ["webex-contact-center.json"],
+  "exclude_tags_regex": "(?i)^AI Receptionist",
+  "exclude_paths_regex": "(?i)aiReceptionist",
+  "exclude_schemas_regex": "(?i)aiReceptionist",
+  "max_description_changes_per_area": 150,
+  "snippet_chars": 400
+}

@@ -1,0 +1,26 @@
+{
+ "upstream_commit": "2d250def76a7f873f29fe8dc5082f6396a8e5089",
+ "upstream_date": "2025-09-16T05:47:50Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-16 05:47:50 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/2d250def76a7f873f29fe8dc5082f6396a8e5089",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /meetings/join`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieves links for \u2026 Control Hub. * **Appending the parameter `&launchApp=true` to the weblink will launch directly into the browser experience without showing the user the download selection for the native client. *** [Embedded Apps](/docs/embedded-apps) are \u2026 two fields required.</Callout></div>"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

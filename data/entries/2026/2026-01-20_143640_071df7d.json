@@ -1,0 +1,51 @@
+{
+ "upstream_commit": "071df7d14c683631190ef2052af97f964bd935a4",
+ "upstream_date": "2026-01-20T14:36:40Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-20 14:36:39 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/071df7d14c683631190ef2052af97f964bd935a4",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-body-added-required",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "added required request body"
+    },
+    {
+     "level": "warning",
+     "id": "request-parameter-removed",
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "text": "deleted the `query` request parameter `siteIds`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /livemonitoring/liveMeetingsByCountry`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve live meeting \u2026 Webex Pro Pack. ~~For CI-Native site, no additional settings are required. For CI-linked site, the admin must also be set as the Full/ReadOnly Site Admin of the site.~~ A rate limit \u2026 each customer organization."
+    },
+    {
+     "where": "`POST /livemonitoring/liveMeetingsByCountry`",
+     "location": "parameter `siteIds` (query) description",
+     "kind": "removed",
+     "snippet": "An array of meeting site Ids for each meeting site."
+    },
+    {
+     "where": "`POST /livemonitoring/liveMeetingsByCountry`",
+     "location": "request body \u203a field `siteIds` description",
+     "kind": "added",
+     "snippet": "A list of meeting site Ids."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-admin.json"
+  }
+ ]
+}

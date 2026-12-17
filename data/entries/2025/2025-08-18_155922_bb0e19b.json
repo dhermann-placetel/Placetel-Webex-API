@@ -1,0 +1,274 @@
+{
+ "upstream_commit": "bb0e19b184268038764e42996887499d4c09653a",
+ "upstream_date": "2025-08-18T15:59:22Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-18 15:59:22 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/bb0e19b184268038764e42996887499d4c09653a",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `Device`",
+     "location": "field `plannedMaintenance` description",
+     "kind": "added",
+     "snippet": "The planned maintenance for the device.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Device`",
+     "location": "field `plannedMaintenance.mode` description",
+     "kind": "added",
+     "snippet": "The planned maintenance mode for the device",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `plannedMaintenance` description",
+     "kind": "added",
+     "snippet": "The planned maintenance for the workspace.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `plannedMaintenance.endTime` description",
+     "kind": "added",
+     "snippet": "The end of the planned maintenance period.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `plannedMaintenance.mode` description",
+     "kind": "added",
+     "snippet": "The planned maintenance mode for the workspace",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `plannedMaintenance.startTime` description",
+     "kind": "added",
+     "snippet": "The start of the planned maintenance period.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 6,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /devices",
+     "text": "added the new optional `query` request parameter `plannedMaintenance`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /devices",
+     "text": "added the optional property `items/items/plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /devices",
+     "text": "added the optional property `plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /devices/{deviceId}",
+     "text": "API operation id `Get Device Details` removed and replaced with `getDeviceDetails`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /devices/{deviceId}",
+     "text": "added the optional property `plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /devices/{deviceId}",
+     "text": "added the optional property `plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /workspaces",
+     "text": "added the new optional `query` request parameter `plannedMaintenance`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the optional property `items/items/devices/items/plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the optional property `items/items/plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the optional property `devices/items/plannedMaintenance` to the response with the `201` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the optional property `plannedMaintenance` to the response with the `201` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added the optional property `devices/items/plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added the optional property `plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the optional property `devices/items/plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the optional property `plannedMaintenance` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /devices`",
+     "location": "parameter `plannedMaintenance` (query) description",
+     "kind": "added",
+     "snippet": "List devices with this planned maintenance.",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "where": "`GET /workspaces`",
+     "location": "parameter `plannedMaintenance` (query) description",
+     "kind": "added",
+     "snippet": "List workspaces with given maintenance mode.",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

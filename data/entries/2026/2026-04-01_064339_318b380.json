@@ -1,0 +1,513 @@
+{
+ "upstream_commit": "318b3802fc157c44977ab90dd51c285268c4894a",
+ "upstream_date": "2026-04-01T06:43:39Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-01 06:43:39 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/318b3802fc157c44977ab90dd51c285268c4894a",
+ "areas": [
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `cx_ai_assistant` enum value to the `items/items/packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `cx_ai_assistant` enum value to the `items/items/resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `cx_premium_agent` enum value to the `items/items/packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `cx_premium_agent` enum value to the `items/items/resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `cx_standard_agent` enum value to the `items/items/packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `cx_standard_agent` enum value to the `items/items/resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `cx_voice_ports` enum value to the `items/items/packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `cx_voice_ports` enum value to the `items/items/resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `webex_ai_agent` enum value to the `items/items/packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `webex_ai_agent` enum value to the `items/items/resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `webex_calling_standard` enum value to the `items/items/packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the new `webex_calling_standard` enum value to the `items/items/resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `cx_ai_assistant` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `cx_ai_assistant` enum value to the `resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `cx_premium_agent` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `cx_premium_agent` enum value to the `resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `cx_standard_agent` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `cx_standard_agent` enum value to the `resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `cx_voice_ports` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `cx_voice_ports` enum value to the `resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `webex_ai_agent` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `webex_ai_agent` enum value to the `resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `webex_calling_standard` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new `webex_calling_standard` enum value to the `resourceDetails/packages/items/name` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/subscribers",
+     "text": "added the new `cx_premium_agent` enum value to the `items/items/packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/subscribers",
+     "text": "added the new `cx_standard_agent` enum value to the `items/items/packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/subscribers",
+     "text": "added the new `webex_calling_standard` enum value to the `items/items/package` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/subscribers",
+     "text": "added the new `webex_calling_standard` enum value to the `items/items/packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `cx_premium_agent` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `cx_premium_agent` enum value to the `packages/items` response property for the response status `202`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `cx_standard_agent` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `cx_standard_agent` enum value to the `packages/items` response property for the response status `202`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `webex_calling_standard` enum value to the `package` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `webex_calling_standard` enum value to the `package` response property for the response status `202`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `webex_calling_standard` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `webex_calling_standard` enum value to the `packages/items` response property for the response status `202`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `cx_premium_agent` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `cx_standard_agent` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `webex_calling_standard` enum value to the `package` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `webex_calling_standard` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `cx_premium_agent` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `cx_standard_agent` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `webex_calling_standard` enum value to the `package` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `webex_calling_standard` enum value to the `packages/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /wholesale/customers",
+     "text": "added the optional property `items/items/resourceDetails/packages/items/licenseIds` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers",
+     "text": "added the new `cx_ai_assistant` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers",
+     "text": "added the new `cx_premium_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers",
+     "text": "added the new `cx_standard_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers",
+     "text": "added the new `cx_voice_ports` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers",
+     "text": "added the new `webex_ai_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers",
+     "text": "added the new `webex_calling_standard` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers/validate",
+     "text": "added the new `cx_ai_assistant` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers/validate",
+     "text": "added the new `cx_premium_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers/validate",
+     "text": "added the new `cx_standard_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers/validate",
+     "text": "added the new `cx_voice_ports` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers/validate",
+     "text": "added the new `webex_ai_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/customers/validate",
+     "text": "added the new `webex_calling_standard` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the optional property `resourceDetails/packages/items/licenseIds` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /wholesale/customers/{customerId}",
+     "text": "added the new `cx_ai_assistant` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /wholesale/customers/{customerId}",
+     "text": "added the new `cx_premium_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /wholesale/customers/{customerId}",
+     "text": "added the new `cx_standard_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /wholesale/customers/{customerId}",
+     "text": "added the new `cx_voice_ports` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /wholesale/customers/{customerId}",
+     "text": "added the new `webex_ai_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /wholesale/customers/{customerId}",
+     "text": "added the new `webex_calling_standard` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `cx_premium_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `cx_standard_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers",
+     "text": "added the new `webex_calling_standard` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers/validate",
+     "text": "added the new `cx_premium_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers/validate",
+     "text": "added the new `cx_standard_agent` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /wholesale/subscribers/validate",
+     "text": "added the new `webex_calling_standard` enum value to the request property `packages/items`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `cx_premium_agent` enum value to the request property `package` (shared schema: `WholesalePackagesSubscriber`, also at `packages/items`)"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `cx_standard_agent` enum value to the request property `package` (shared schema: `WholesalePackagesSubscriber`, also at `packages/items`)"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /wholesale/subscribers/{subscriberId}",
+     "text": "added the new `webex_calling_standard` enum value to the request property `package` (shared schema: `WholesalePackagesSubscriber`, also at `packages/items`)"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `Address`",
+     "location": "field `city` description",
+     "kind": "changed",
+     "snippet": "~~City~~ **Customer's** ~~of the customer.~~ **city.**"
+    },
+    {
+     "where": "schema `Address`",
+     "location": "field `country` description",
+     "kind": "changed",
+     "snippet": "ISO2 country code of the ~~customer~~ **customer,** ~~size~~ **2** ~~=~~ **characters.** ~~2.~~ **This attribute is used to determine the default Dial In number for the Webex Meeting Sites. Refer to the Address section of [help page](https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cloudCollaboration/wholesale_rtm/wbxbw_b_wholesale-rtm-solution-guide/wbxbw_m_overview-of-webex-wholesale.html#Cis** \u2026"
+    },
+    {
+     "where": "schema `CustomerProvisioningPrecheckResponse`",
+     "location": "field `info` description",
+     "kind": "changed",
+     "snippet": "A list of ~~ProvisioningPreCheckResponseInfo~~ **`ProvisioningPreCheckResponseInfo`** ~~object.~~ **objects.**"
+    },
+    {
+     "where": "schema `Package`",
+     "location": "field `licenseIds` description",
+     "kind": "added",
+     "snippet": "List of licenseIds for the package."
+    },
+    {
+     "where": "schema `Package`",
+     "location": "field `name` description",
+     "kind": "changed",
+     "snippet": "The Webex Wholesale \u2026 to the customer.~~* `common_area_calling` - Webex Common Area Calling Package. * `webex_calling` - Webex Calling Package. * `webex_meetings` - Webex Meetings Package. * `webex_suite` - Webex Suite Package. * `webex_voice` - Webex Voice Package. * `cx_essentials` - Customer Experience Essentials Package. * `cisco_calling_plan` - Cisco Calling Plan Package. * `attendant_console~~ \u2026"
+    },
+    {
+     "where": "schema `SubscriberProvisioningPrecheckResponse`",
+     "location": "field `info` description",
+     "kind": "changed",
+     "snippet": "A list of ~~ProvisioningPreCheckResponseInfo~~ **`ProvisioningPreCheckResponseInfo`** ~~object.~~ **objects.**"
+    },
+    {
+     "where": "schema `Subscriber`",
+     "location": "field `package` description",
+     "kind": "changed",
+     "snippet": "The Webex Wholesale \u2026 Experience Essentials Package.*** `webex_calling_standard` - Webex Calling Standard Package.**"
+    },
+    {
+     "where": "schema `WholesalePackagesCustomer`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `common_area_calling` - \u2026 Essentials Package. * **`webex_calling_standard` - Webex Calling Standard Package. *** `cisco_calling_plan` - Cisco \u2026 Attendant Console Package.*** `cx_premium_agent` - Contact Center Premium Agent Package. * `cx_standard_agent` - Contact Center Standard Agent Package. * `cx_voice_ports` - Contact Center Voice Ports Package. * `cx_ai_assistant` - Contact Center AI Assis** \u2026"
+    },
+    {
+     "where": "schema `WholesalePackagesSubscriber`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `webex_calling` - \u2026 Essentials Package. * **`webex_calling_standard` - Webex Calling Standard Package. *** `attendant_console` - Attendant Console Package.*** `cx_premium_agent` - Contact Center Premium Agent Package. * `cx_standard_agent` - Contact Center Standard Agent Package.**"
+    }
+   ],
+   "descriptions_total": 9,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

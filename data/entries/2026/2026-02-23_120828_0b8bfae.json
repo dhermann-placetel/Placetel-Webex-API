@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "0b8bfaef9724792232372154ad0f5a63b6cd37d2",
+ "upstream_date": "2026-02-23T12:08:28Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-23 12:08:28 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/0b8bfaef9724792232372154ad0f5a63b6cd37d2",
+ "areas": [
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /wholesale/customers`",
+     "location": "request body \u203a field `provisioningParameters.calling.location.address.stateOrProvince` description",
+     "kind": "changed",
+     "snippet": "State or Province of the ~~customer.~~ **customer in ISO 3166 format.** This attribute may \u2026 for more information."
+    },
+    {
+     "where": "`PUT /wholesale/customers/{customerId}`",
+     "location": "request body \u203a field `provisioningParameters.calling.location.address.stateOrProvince` description",
+     "kind": "changed",
+     "snippet": "State or Province of the ~~customer.~~ **customer in ISO 3166 format.** This attribute may \u2026 for more information."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

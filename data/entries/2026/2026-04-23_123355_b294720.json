@@ -1,0 +1,255 @@
+{
+ "upstream_commit": "b294720d48ae72f1d9429c05c65feee445af7236",
+ "upstream_date": "2026-04-23T12:33:55Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-23 12:33:55 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b294720d48ae72f1d9429c05c65feee445af7236",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/textToSpeech/usage",
+     "text": "the response property `usageResetTimestamp` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/textToSpeech/usage",
+     "text": "the `usageResetTimestamp` response's property `format` changed from `date-time` to `none` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "request-parameter-removed",
+     "endpoint": "GET /telephony/config/textToSpeech/voices",
+     "text": "deleted the `query` request parameter `languageCode`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `TtsVoiceObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/textToSpeech/voices",
+     "text": "API operation id `getTextToSpeechVoices` removed and replaced with `listTextToSpeechVoices`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/textToSpeech/{ttsId}",
+     "text": "added the optional property `errorMessage` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-enum",
+     "endpoint": "GET /telephony/config/textToSpeech/{ttsId}",
+     "text": "the `status` response property for the response status `200` was restricted to a list of enum values"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/textToSpeech/voices`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Fetch** ~~the~~ **a** list of available text-to-speech ~~voices~~ **voices.** ~~that~~ **Use** ~~can~~ **the** ~~be~~ **returned** ~~used~~ **voice** ~~for~~ **ID** ~~generating~~ **in** ~~audio~~ **the** ~~prompts.~~ **generation request.** Text-to-speech (TTS) efficiently \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/textToSpeech/voices`",
+     "location": "parameter `languageCode` (query) description",
+     "kind": "removed",
+     "snippet": "Filter voices by language code."
+    },
+    {
+     "where": "`GET /telephony/config/textToSpeech/voices`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "changed",
+     "snippet": "~~Get~~ **List** text-to-speech voices**supported** for this organization."
+    },
+    {
+     "where": "`GET /telephony/config/textToSpeech/voices`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Get Available~~ **List** Text-to-Speech Voices"
+    },
+    {
+     "where": "schema `AnnouncementRequestBody`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request payload for uploading or updating an announcement in the repository."
+    },
+    {
+     "where": "schema `AnnouncementResponseWithId`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response containing the unique identifier of a created or updated announcement."
+    },
+    {
+     "where": "schema `AnnouncementResponseWithPlaylist`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response containing announcement details and available playlists."
+    },
+    {
+     "where": "schema `AnnouncementResponse`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response containing announcement details."
+    },
+    {
+     "where": "schema `AnnouncementUsageResponse`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response containing announcement repository storage usage limits and current utilization."
+    },
+    {
+     "where": "schema `AnnouncementsListResponse`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response containing announcement summary details for list operations."
+    },
+    {
+     "where": "schema `FeatureReferenceObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Metadata describing a call feature that references an announcement."
+    },
+    {
+     "where": "schema `GenerateTtsRequest`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request payload for generating a text-to-speech audio prompt."
+    },
+    {
+     "where": "schema `GenerateTtsRequest`",
+     "location": "field `languageCode` description",
+     "kind": "changed",
+     "snippet": "The language code ~~for~~ **used to generate** the ~~text-to-speech~~ **audio** ~~generation.~~ **prompt. Use the Read the List of Announcement Languages API to retrieve supported language codes.**"
+    },
+    {
+     "where": "schema `GenerateTtsRequest`",
+     "location": "field `voice` description",
+     "kind": "changed",
+     "snippet": "The voice **ID used** to ~~use~~ **generate** ~~for~~ **the** ~~text-to-speech~~ **audio** ~~generation.~~ **prompt. Use the List Text-to-Speech Voices API to retrieve available voices.**"
+    },
+    {
+     "where": "schema `GenerateTtsResponse`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response containing the ID of the text-to-speech generation request."
+    },
+    {
+     "where": "schema `GenerateTtsResponse`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the text-to-speech generation request.**Use this ID to track status using the Get Text-to-Speech Generation Status API.**"
+    },
+    {
+     "where": "schema `PlaylistObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Basic playlist metadata available for announcement selection."
+    },
+    {
+     "where": "schema `TtsStatusResponse`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response containing text-to-speech generation status and file references."
+    },
+    {
+     "where": "schema `TtsStatusResponse`",
+     "location": "field `errorMessage` description",
+     "kind": "added",
+     "snippet": "A detailed message describing why generation failed. Only present when status is `FAILURE`."
+    },
+    {
+     "where": "schema `TtsStatusResponse`",
+     "location": "field `fileUri` description",
+     "kind": "changed",
+     "snippet": "~~File~~ **A file** URI ~~of~~ **you** ~~the~~ **can** ~~generated~~ **use** ~~audio~~ **when** ~~prompt.~~ **configuring an announcement. Only available when status is `SUCCESS`.**"
+    },
+    {
+     "where": "schema `TtsStatusResponse`",
+     "location": "field `kmsKeyUri` description",
+     "kind": "changed",
+     "snippet": "**The** KMS key URI ~~for~~ **required** ~~decrypting~~ **to decrypt** the ~~audio~~ **prompt** ~~prompt.~~ **downloaded from `promptUrl`. Only available when status is `SUCCESS`.**"
+    },
+    {
+     "where": "schema `TtsStatusResponse`",
+     "location": "field `languageCode` description",
+     "kind": "changed",
+     "snippet": "The language code used ~~for~~ **to generate** the ~~text-to-speech~~ **audio** ~~generation.~~ **prompt.**"
+    },
+    {
+     "where": "schema `TtsStatusResponse`",
+     "location": "field `promptUrl` description",
+     "kind": "changed",
+     "snippet": "**A** URL to download the encrypted audio prompt.**Only available when status is `SUCCESS`.**"
+    },
+    {
+     "where": "schema `TtsStatusResponse`",
+     "location": "field `status` description",
+     "kind": "changed",
+     "snippet": "~~Status~~ **The status** of the text-to-speech generation request."
+    },
+    {
+     "where": "schema `TtsStatusResponse`",
+     "location": "field `text` description",
+     "kind": "changed",
+     "snippet": "The**input** text ~~that was converted~~ **used** to ~~speech.~~ **generate the audio prompt.**"
+    },
+    {
+     "where": "schema `TtsStatusResponse`",
+     "location": "field `voice` description",
+     "kind": "changed",
+     "snippet": "The voice **ID** used ~~for~~ **to** ~~text-to-speech~~ **generate** ~~generation.~~ **the audio prompt.**"
+    },
+    {
+     "where": "schema `TtsUsageResponse`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response containing text-to-speech usage information."
+    },
+    {
+     "where": "schema `TtsUsageResponse`",
+     "location": "field `maxAllowedApiCalls` description",
+     "kind": "changed",
+     "snippet": "~~Maximum~~ **The** ~~allowed~~ **maximum number of text-to-speech** API calls ~~within~~ **allowed in** the**current** time window."
+    },
+    {
+     "where": "schema `TtsUsageResponse`",
+     "location": "field `noOfApiCalls` description",
+     "kind": "changed",
+     "snippet": "~~Number~~ **The number** of**text-to-speech** API calls ~~made.~~ **made in the current time window.**"
+    },
+    {
+     "where": "schema `TtsUsageResponse`",
+     "location": "field `usageResetTimestamp` description",
+     "kind": "changed",
+     "snippet": "~~Timestamp~~ **The** ~~indicating~~ **timestamp** when the usage **counter** will reset.**It will be returned when reaching the maximum allowed API calls in the time window.**"
+    },
+    {
+     "where": "schema `TtsVoicesResponse`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response containing the list of supported text-to-speech voices."
+    },
+    {
+     "where": "schema `TtsVoicesResponse`",
+     "location": "field `voices` description",
+     "kind": "changed",
+     "snippet": "~~List~~ **Array** of available text-to-speech voices."
+    }
+   ],
+   "descriptions_total": 32,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

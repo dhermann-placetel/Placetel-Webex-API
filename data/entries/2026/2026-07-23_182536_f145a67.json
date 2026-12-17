@@ -1,0 +1,757 @@
+{
+ "upstream_commit": "f145a673a5c662c34e675a732e6d07407d69864a",
+ "upstream_date": "2026-07-23T18:25:36Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-07-23 18:25:36 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/f145a673a5c662c34e675a732e6d07407d69864a",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `deviceOwner`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name of **the** device owner.**This field is not returned when the value is a placeholder such as `.` or `-`.**",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `deviceOwner`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of **the** device owner.**This field is not returned when the value is a placeholder such as `.` or `-`.**",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /people/{personId}/features/callerId",
+     "text": "the response property `firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /people/{personId}/features/callerId",
+     "text": "the response property `lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /people/{personId}/features/reception",
+     "text": "the response property `monitoredMembers/items/displayName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /people/{personId}/features/reception",
+     "text": "the response property `monitoredMembers/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /people/{personId}/features/reception",
+     "text": "the response property `monitoredMembers/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/devices/availableMembers",
+     "text": "the response property `members/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/devices/availableMembers",
+     "text": "the response property `members/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/availableMembers",
+     "text": "the response property `members/items/firstName` became optional for the status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/availableMembers",
+     "text": "the response property `members/items/lastName` became optional for the status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/members",
+     "text": "the response property `members/items/firstName` became optional for the status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/members",
+     "text": "the response property `members/items/lastName` became optional for the status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/members",
+     "text": "the response property `members/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/members",
+     "text": "the response property `members/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "the response property `members/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "the response property `members/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "the response property `members/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "the response property `members/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/devices",
+     "text": "the response property `devices/items/owner/firstName` became optional for the status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/devices",
+     "text": "the response property `devices/items/owner/lastName` became optional for the status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "the response property `directLineInfo/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "the response property `directLineInfo/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "the response property `locationECBNInfo/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "the response property `locationECBNInfo/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "the response property `locationMemberInfo/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "the response property `locationMemberInfo/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "the response property `devices/items/owner/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "the response property `devices/items/owner/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines",
+     "text": "the response property `virtualLines/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines",
+     "text": "the response property `virtualLines/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}",
+     "text": "the response property `devices/items/owner/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}",
+     "text": "the response property `devices/items/owner/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}",
+     "text": "the response property `firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}",
+     "text": "the response property `lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "the response property `firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "the response property `lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/devices",
+     "text": "the response property `devices/items/owner/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/devices",
+     "text": "the response property `devices/items/owner/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/emergencyCallbackNumber",
+     "text": "the response property `directLineInfo/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/emergencyCallbackNumber",
+     "text": "the response property `directLineInfo/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/devices",
+     "text": "the response property `devices/items/owner/firstName` became optional for the status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/devices",
+     "text": "the response property `devices/items/owner/lastName` became optional for the status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/emergencyCallbackNumber",
+     "text": "the response property `directLineInfo/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/emergencyCallbackNumber",
+     "text": "the response property `directLineInfo/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/emergencyCallbackNumber",
+     "text": "the response property `locationECBNInfo/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/emergencyCallbackNumber",
+     "text": "the response property `locationECBNInfo/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/emergencyCallbackNumber",
+     "text": "the response property `locationMemberInfo/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/emergencyCallbackNumber",
+     "text": "the response property `locationMemberInfo/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /workspaces/{workspaceId}/features/callerId",
+     "text": "the response property `displayDetail` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /workspaces/{workspaceId}/features/callerId",
+     "text": "the response property `displayName` became optional for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/emergencyCallbackNumber",
+     "text": "API operation id `Get the Virtual Line's Emergency Callback settings` removed and replaced with `getVirtualLineEmergencyCallbackSettings`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Get~~ **Retrieve** members available for \u2026 API requires a ~~full~~ **full,** ~~or user administrator~~ **user,** or location administrator \u2026 the `spark-admin:people_read` scope."
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers`",
+     "location": "parameter `applicationId` (path) description",
+     "kind": "changed",
+     "snippet": "~~A unique~~ **Unique** identifier for the application."
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers`",
+     "location": "parameter `personId` (path) description",
+     "kind": "changed",
+     "snippet": "~~A unique~~ **Unique** identifier for the person."
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers`",
+     "location": "parameter `extension` (query) description",
+     "kind": "changed",
+     "snippet": "Search for users ~~with~~ **whose** extensions~~that~~ match the query."
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers`",
+     "location": "parameter `name` (query) description",
+     "kind": "changed",
+     "snippet": "Search for users ~~with~~ **whose** names~~that~~ match the query."
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers`",
+     "location": "parameter `number` (query) description",
+     "kind": "changed",
+     "snippet": "Search for users ~~with~~ **whose** numbers~~that~~ match the query."
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/applications/{applicationId}/members`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Get~~ **Retrieve** primary and secondary \u2026 API requires a ~~full~~ **full,** ~~or user administrator~~ **user,** or location administrator \u2026 the `spark-admin:people_read` scope."
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/applications/{applicationId}/members`",
+     "location": "parameter `applicationId` (path) description",
+     "kind": "changed",
+     "snippet": "~~A unique~~ **Unique** identifier for the application."
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/applications/{applicationId}/members`",
+     "location": "parameter `personId` (path) description",
+     "kind": "changed",
+     "snippet": "~~A unique~~ **Unique** identifier for the person."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/emergencyCallbackNumber`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Retrieves~~ **Retrieve** the emergency callback \u2026 specific virtual line. ~~Virtual~~ **A virtual** line is a \u2026 Calling users. Retrieving ~~the~~ **these** ~~dependencies~~ **settings** requires a full \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/emergencyCallbackNumber`",
+     "location": "parameter `virtualLineId` (path) description",
+     "kind": "changed",
+     "snippet": "~~Unique~~ **The unique** identifier for the virtual line."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/emergencyCallbackNumber`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get the Virtual Line's Emergency Callback ~~settings~~ **Settings**"
+    },
+    {
+     "where": "schema `AvailableSharedLineMemberItem`",
+     "location": "field `esn` description",
+     "kind": "changed",
+     "snippet": "Routing prefix ~~+~~ **plus** extension of a person or workspace."
+    },
+    {
+     "where": "schema `AvailableSharedLineMemberItem`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Phone extension of **the** member."
+    },
+    {
+     "where": "schema `AvailableSharedLineMemberItem`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name of **the** member."
+    },
+    {
+     "where": "schema `AvailableSharedLineMemberItem`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "~~A~~ **Unique** ~~unique~~ **identifier** ~~member~~ **for** ~~identifier.~~ **the member.**"
+    },
+    {
+     "where": "schema `AvailableSharedLineMemberItem`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of **the** member."
+    },
+    {
+     "where": "schema `AvailableSharedLineMemberItem`",
+     "location": "field `lineType` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates if** the line is \u2026 for this device."
+    },
+    {
+     "where": "schema `AvailableSharedLineMemberItem`",
+     "location": "field `location` description",
+     "kind": "changed",
+     "snippet": "Location object ~~having~~ **containing** a unique identifier \u2026 and its name."
+    },
+    {
+     "where": "schema `AvailableSharedLineMemberItem`",
+     "location": "field `phoneNumber` description",
+     "kind": "changed",
+     "snippet": "Phone number of**the** member. Currently, E.164 format is not supported."
+    },
+    {
+     "where": "schema `AvailableSharedLineMemberItem`",
+     "location": "field `routingPrefix` description",
+     "kind": "changed",
+     "snippet": "Routing prefix of **the** location."
+    },
+    {
+     "where": "schema `CallerIdInfo`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "~~Virtual~~ **The virtual** line's Caller ID \u2026 and `dialByFirstName` instead."
+    },
+    {
+     "where": "schema `CallerIdInfo`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "~~Virtual~~ **The virtual** line's Caller ID \u2026 and `dialByLastName` instead."
+    },
+    {
+     "where": "schema `GetPersonCallbackNumberObject`",
+     "location": "field `directLineInfo.firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name of the user."
+    },
+    {
+     "where": "schema `GetPersonCallbackNumberObject`",
+     "location": "field `directLineInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name of the user."
+    },
+    {
+     "where": "schema `GetPersonCallbackNumberObject`",
+     "location": "field `locationECBNInfo.firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name of the ~~user or~~ **user,** location ~~member~~ **member,** or group name."
+    },
+    {
+     "where": "schema `GetPersonCallbackNumberObject`",
+     "location": "field `locationECBNInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name of the user or location ~~member or `.`.~~ **member.**"
+    },
+    {
+     "where": "schema `GetPersonCallbackNumberObject`",
+     "location": "field `locationMemberInfo.firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name of the user."
+    },
+    {
+     "where": "schema `GetPersonCallbackNumberObject`",
+     "location": "field `locationMemberInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name of the ~~user or `.`.~~ **user.**"
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `allowCallDeclineEnabled` description",
+     "kind": "changed",
+     "snippet": "Set how a \u2026 extended to all ~~the~~ endpoints on the \u2026 the current endpoint."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `esn` description",
+     "kind": "changed",
+     "snippet": "Routing prefix ~~+~~ **plus** extension of a person or workspace."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Phone extension of ~~a~~ **the** person or workspace."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name of **the** person or workspace."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `hotlineEnabled` description",
+     "kind": "changed",
+     "snippet": "Configure this line \u2026 number set in ~~hotlineDestination.~~ **`hotlineDestination`.**"
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of **the** person or workspace."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `lineType` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates if** the line is \u2026 for this device."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `location` description",
+     "kind": "changed",
+     "snippet": "Location object ~~having~~ **containing** a unique identifier \u2026 and its name."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `memberType` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates if** the member is \u2026 `PEOPLE` or `PLACE`."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `phoneNumber` description",
+     "kind": "changed",
+     "snippet": "Phone number of ~~a~~ **the** person or workspace. \u2026 be supported in ~~the~~ **a** future update."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `port` description",
+     "kind": "changed",
+     "snippet": "Device port number assigned to ~~a~~ **the** person or workspace."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `primaryOwner` description",
+     "kind": "changed",
+     "snippet": "If ~~`true`~~ **`true`,** the person or~~the~~ workspace is the \u2026 device. Points to **the** primary line/port of the device."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `routingPrefix` description",
+     "kind": "changed",
+     "snippet": "Routing prefix of **the** location."
+    },
+    {
+     "where": "schema `GetSharedLineMemberItem`",
+     "location": "field `t38FaxCompressionEnabled `true`` description",
+     "kind": "changed",
+     "snippet": "T.38 Fax Compression \u2026 ATA Devices. Overrides ~~user level~~ **user-level** compression options."
+    },
+    {
+     "where": "schema `GetVirtualLineObject`",
+     "location": "field `displayName` description",
+     "kind": "changed",
+     "snippet": "~~Display~~ **The display** name defined for ~~a~~ **the** virtual line."
+    },
+    {
+     "where": "schema `GetVirtualLineObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name defined for ~~a~~ **the** virtual line. Minimum \u2026 length is 64."
+    },
+    {
+     "where": "schema `GetVirtualLineObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name defined for ~~a~~ **the** virtual line. Minimum \u2026 length is 64."
+    },
+    {
+     "where": "schema `GetWorkspaceCallbackNumberObject`",
+     "location": "field `directLineInfo.firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name of ~~a~~ **the** user."
+    },
+    {
+     "where": "schema `GetWorkspaceCallbackNumberObject`",
+     "location": "field `directLineInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name of ~~a~~ **the** user."
+    },
+    {
+     "where": "schema `GetWorkspaceCallbackNumberObject`",
+     "location": "field `locationECBNInfo.firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name of the ~~user or~~ **user,** location ~~member~~ **member,** or group name."
+    },
+    {
+     "where": "schema `GetWorkspaceCallbackNumberObject`",
+     "location": "field `locationECBNInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name of the user or location ~~member or `.`.~~ **member.**"
+    },
+    {
+     "where": "schema `GetWorkspaceCallbackNumberObject`",
+     "location": "field `locationMemberInfo.firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name of ~~a~~ **the** user."
+    },
+    {
+     "where": "schema `GetWorkspaceCallbackNumberObject`",
+     "location": "field `locationMemberInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name of the user or location ~~member or `.`.~~ **member.**"
+    },
+    {
+     "where": "schema `ListVirtualLineObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name ~~for~~ **of the** virtual line."
+    },
+    {
+     "where": "schema `ListVirtualLineObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name ~~for~~ **of the** virtual line."
+    },
+    {
+     "where": "schema `VirtualLinesECBNObject`",
+     "location": "field `directLineInfo.firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name of ~~a~~ **the** user."
+    },
+    {
+     "where": "schema `VirtualLinesECBNObject`",
+     "location": "field `directLineInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name of ~~a~~ **the** user."
+    },
+    {
+     "where": "schema `VirtualLinesECBNObject`",
+     "location": "field `locationECBNInfo.firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name for the location. This field ~~will be~~ **is** populated with**the** group name when \u2026 `LOCATION_ECBN` or `LOCATION_NUMBER`."
+    },
+    {
+     "where": "schema `VirtualLinesECBNObject`",
+     "location": "field `locationECBNInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "~~This field contains the~~ **The** location member's last \u2026 This field will ~~always~~ **not** ~~return~~ **be** ~~\".\"~~ **present** when the `effectiveLevel` \u2026 is a place."
+    },
+    {
+     "where": "schema `VirtualLinesECBNObject`",
+     "location": "field `locationMemberInfo.firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name ~~for~~ **of** the location member."
+    },
+    {
+     "where": "schema `VirtualLinesECBNObject`",
+     "location": "field `locationMemberInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name ~~for~~ **of** the location member. This field will ~~always~~ **not** ~~return~~ **be** ~~\".\"~~ **present** when `effectiveLevel` is \u2026 is a place."
+    },
+    {
+     "where": "schema `deviceOwner`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name of **the** device owner."
+    },
+    {
+     "where": "schema `deviceOwner`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name of **the** device owner."
+    }
+   ],
+   "descriptions_total": 62,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

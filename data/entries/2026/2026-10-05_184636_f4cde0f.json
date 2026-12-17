@@ -1,0 +1,75 @@
+{
+ "upstream_commit": "f4cde0fbc3c92460fdb2bd362d2a5305df8e32b2",
+ "upstream_date": "2026-10-05T18:46:36Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-10-05 18:46:36 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/f4cde0fbc3c92460fdb2bd362d2a5305df8e32b2",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "POST /telephony/config/announcements",
+     "text": "the request property `isTextToSpeech` became nullable"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "POST /telephony/config/announcements",
+     "text": "the request property `isTextToSpeech` became optional"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "PUT /telephony/config/announcements/{announcementId}",
+     "text": "the request property `isTextToSpeech` became nullable"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "PUT /telephony/config/announcements/{announcementId}",
+     "text": "the request property `isTextToSpeech` became optional"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "POST /telephony/config/locations/{locationId}/announcements",
+     "text": "the request property `isTextToSpeech` became nullable"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "POST /telephony/config/locations/{locationId}/announcements",
+     "text": "the request property `isTextToSpeech` became optional"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/announcements/{announcementId}",
+     "text": "the request property `isTextToSpeech` became nullable"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/announcements/{announcementId}",
+     "text": "the request property `isTextToSpeech` became optional"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `AnnouncementRequestBody`",
+     "location": "field `isTextToSpeech` description",
+     "kind": "changed",
+     "snippet": "Indicates whether the announcement is text-to-speech.**If omitted or set to null or false, the announcement is stored as non-text-to-speech and text-to-speech metadata, such as the text, voice, and language, is not retained.**"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

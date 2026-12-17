@@ -1,0 +1,789 @@
+{
+ "upstream_commit": "bbbe60f49fb5b71813a50d24e47a689b96c729ff",
+ "upstream_date": "2026-08-05T09:44:35Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-08-05 09:44:35 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/bbbe60f49fb5b71813a50d24e47a689b96c729ff",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/dectNetworks",
+     "text": "API operation id `Get the List of DECT Networks for an organization` removed and replaced with `Get the List of DECT Networks for an Organization`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations",
+     "text": "API operation id `Delete bulk DECT Network Base Stations` removed and replaced with `Delete Bulk DECT Network Base Stations`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations",
+     "text": "API operation id `Get a list of DECT Network Base Stations` removed and replaced with `Get a List of DECT Network Base Stations`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations/{baseStationId}",
+     "text": "API operation id `Delete a specific DECT Network Base Station` removed and replaced with `Delete a Specific DECT Network Base Station`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations/{baseStationId}",
+     "text": "API operation id `Get the details of a specific DECT Network Base Station` removed and replaced with `Get the Details of a Specific DECT Network Base Station`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/",
+     "text": "API operation id `Delete multiple handsets` removed and replaced with `Delete Multiple Handsets`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/{handsetId}",
+     "text": "API operation id `Delete specific DECT Network Handset Details` removed and replaced with `Delete Specific DECT Network Handset Details`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/serviceabilityPassword",
+     "text": "API operation id `Get DECT Serviceability Password status` removed and replaced with `Get DECT Serviceability Password Status`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/serviceabilityPassword",
+     "text": "API operation id `Update DECT Serviceability Password status` removed and replaced with `Update DECT Serviceability Password Status`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/dectNetworks",
+     "text": "API operation id `GET List of DECT networks associated with a Person` removed and replaced with `GET List of DECT Networks Associated with a Person`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/agent/callerId",
+     "text": "added the new optional `query` request parameter `orgId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/agent/callerId",
+     "text": "added the new optional `query` request parameter `orgId`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/bargeIn",
+     "text": "API operation id `Read Barge In Settings for a Virtual Line` removed and replaced with `Read Barge in Settings for a Virtual Line`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/bargeIn",
+     "text": "API operation id `Configure Barge In Settings for a Virtual Line` removed and replaced with `Configure Barge in Settings for a Virtual Line`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/devices",
+     "text": "API operation id `Get List of Devices assigned for a Virtual Line` removed and replaced with `Get List of Devices Assigned for a Virtual Line`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/directorySearch",
+     "text": "API operation id `Update Directory search for a Virtual Line` removed and replaced with `Update Directory Search for a Virtual Line`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/musicOnHold",
+     "text": "API operation id `Retrieve Music On Hold Settings for a Virtual Line` removed and replaced with `Retrieve Music on Hold Settings for a Virtual Line`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/musicOnHold",
+     "text": "API operation id `Configure Music On Hold Settings for a Virtual Line` removed and replaced with `Configure Music on Hold Settings for a Virtual Line`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/number",
+     "text": "API operation id `Get Phone Number assigned for a Virtual Line` removed and replaced with `Get Phone Number Assigned for a Virtual Line`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/outgoingPermission",
+     "text": "API operation id `Retrieve a virtual line's Outgoing Calling Permissions Settings` removed and replaced with `Retrieve a Virtual Line's Outgoing Calling Permissions Settings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/outgoingPermission",
+     "text": "API operation id `Modify a virtual line's Outgoing Calling Permissions Settings` removed and replaced with `Modify a Virtual Line's Outgoing Calling Permissions Settings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/digitPatterns",
+     "text": "API operation id `Delete all Digit Patterns for a Virtual Profile` removed and replaced with `Delete All Digit Patterns for a Virtual Profile`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/voicemail/passcode",
+     "text": "API operation id `Modify a virtual line's voicemail passcode` removed and replaced with `Modify a Virtual Line's Voicemail Passcode`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/dectNetworks",
+     "text": "API operation id `GET List of DECT networks associated with a workspace` removed and replaced with `GET List of DECT Networks Associated with a Workspace`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations/{baseStationId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Delete a specific \u2026 requires a full **or location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations/{baseStationId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete a ~~specific~~ **Specific** DECT Network Base Station"
+    },
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Delete all the \u2026 requires a full **or location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete ~~bulk~~ **Bulk** DECT Network Base Stations"
+    },
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Delete multiple handsets \u2026 requires a full **or location** administrator auth token \u2026 station is rebooted.</Callout></div>"
+    },
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete ~~multiple~~ **Multiple** ~~handsets~~ **Handsets**"
+    },
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/{handsetId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Delete a specific \u2026 requires a full**or location** administrator auth token \u2026 station is rebooted.</Callout></div>"
+    },
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/{handsetId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete ~~specific~~ **Specific** DECT Network Handset Details"
+    },
+    {
+     "where": "`DELETE /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/accessCodes`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Deletes all access \u2026 API requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token with the `spark-admin:telephony_config_write` scope."
+    },
+    {
+     "where": "`DELETE /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/digitPatterns/{digitPatternId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Delete a digit \u2026 pattern requires a ~~full~~ **full,** ~~or user~~ **user,** or location administrator \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`DELETE /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/digitPatterns`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Delete all digit \u2026 patterns requires a ~~full~~ **full,** ~~or user~~ **user,** or location administrator \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`DELETE /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/digitPatterns`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete ~~all~~ **All** Digit Patterns for a Virtual Profile"
+    },
+    {
+     "where": "`DELETE /telephony/config/virtualLines/{virtualLineId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Delete the designated \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 `spark-admin:telephony_config_write` and `identity:contacts_rw`."
+    },
+    {
+     "where": "`GET /telephony/config/callRecording/complianceAnnouncement`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get ~~details~~ **Details** for the ~~organization~~ **Organization** Compliance Announcement Setting"
+    },
+    {
+     "where": "`GET /telephony/config/callRecording/regions`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve all the \u2026 or read-only administrator **or location administrator** auth token with a scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/callRecording/vendors/{vendorId}/termsOfService`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get Call Recording Terms ~~Of~~ **of** Service Settings"
+    },
+    {
+     "where": "`GET /telephony/config/callRecording/vendors`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Returns what the \u2026 or read-only administrator **or location administrator** auth token with a scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/dectNetworks`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get the List \u2026 Networks for an ~~organization~~ **Organization**"
+    },
+    {
+     "where": "`GET /telephony/config/devices/availableMembers`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "List the members \u2026 DECT handset lines.**DECT handset lines can be assigned to people, places, or virtual lines within the organization. This API helps administrators identify which members are eligible for assignment to DECT devices.** This requires a \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve the location \u2026 setting requires a ~~full~~ **full, read-only,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get ~~details~~ **Details of Call Recording Compliance Announcement** for the Location~~Compliance Announcement Setting~~"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations/{baseStationId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details of \u2026 or read-only administrator **or location administrator** auth token with a scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations/{baseStationId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get the ~~details~~ **Details** of a ~~specific~~ **Specific** DECT Network Base Station"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get a ~~list~~ **List** of DECT Network Base Stations"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/serviceabilityPassword`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieves the DECT \u2026 either a full, ~~read-only~~ **read-only, or location administrator** token with the \u2026 scope of `spark-admin:devices_read`."
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/serviceabilityPassword`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get DECT Serviceability Password ~~status~~ **Status**"
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/dectNetworks`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "GET List of DECT ~~networks~~ **Networks** ~~associated~~ **Associated** with a Person"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/agent/availableCallerIds`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get the list \u2026 as an agent. **When a virtual line is configured as an agent in call queues or hunt groups, they can choose which caller ID to display when making outbound calls. This API returns the available options for the agent to select from.** This API requires a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:people_read \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/agent/callerId`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "added",
+     "snippet": "ID of the organization in which the virtual line resides. Only admin users of another organization (such as partners) may use this parameter as the default is the same organization as the token used to access API."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/bargeIn`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/bargeIn`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Read Barge ~~In~~ **in** Settings for a Virtual Line"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/callBridge`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual line's call bridge settings.**Call bridge settings allow administrators to configure warning tones that play when a call is bridged or transferred, helping users identify when they are being connected to another party.** Retrieving the call \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/callForwarding`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/callRecording`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve Virtual Line's \u2026 API requires a ~~full~~ **full, user, read-only,** or ~~user~~ **location** administrator auth token with the `spark-admin:telephony_config_read` scope."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/callWaiting`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/callerId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/dectNetworks`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "<div><Callout type=\"warning\">Not supported \u2026 line requires a ~~full~~ **full,** ~~or user~~ **user,** or read-only administrator \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/devices`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve Device details \u2026 line requires a ~~full~~ **full,** ~~or user~~ **user,** or read-only administrator \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/devices`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get List of Devices ~~assigned~~ **Assigned** for a Virtual Line"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/incomingPermission`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/intercept`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieves Virtual Line's \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/musicOnHold`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve the virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/musicOnHold`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Retrieve Music ~~On~~ **on** Hold Settings for a Virtual Line"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/number`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get details on \u2026 the virtual line. **Virtual lines can be assigned phone numbers and extensions to enable calling functionality. This information is essential for configuring and managing virtual line communication settings.** Retrieving virtual line \u2026 details requires a ~~full~~ **full,** ~~or user~~ **user,** or read-only administrator \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/number`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get Phone Number ~~assigned~~ **Assigned** for a Virtual Line"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/accessCodes`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve the virtual \u2026 requires a full, ~~user~~ **user,** or read-only administrator \u2026 scope of spark-admin:telephony_config_read"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/autoTransferNumbers`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve the virtual \u2026 requires a full, ~~user~~ **user,** or read-only administrator \u2026 scope of spark-admin:telephony_config_read"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/digitPatterns/{digitPatternId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get the specified \u2026 requires a full, ~~user~~ **user, read-only,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/digitPatterns`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get list of \u2026 requires a full, ~~user~~ **user,** or read-only administrator \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/outgoingPermission`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/outgoingPermission`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Retrieve a ~~virtual~~ **Virtual** ~~line's~~ **Line's** Outgoing Calling Permissions Settings"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/privacy`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get a virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/pushToTalk`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/voicemail`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual \u2026 a full, user, **read-only administrator,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve Virtual Line \u2026 details requires a ~~full~~ **full,** ~~or user or~~ **user,** read-only ~~administrator~~ **administrator,** or location administrator \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "List all Virtual \u2026 list requires a ~~full~~ **full, user, read-only,** or ~~read-only~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/workspaces/{workspaceId}/dectNetworks`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieves the list \u2026 or read-only administrator **or location administrator** auth token with a scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/workspaces/{workspaceId}/dectNetworks`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "GET List of DECT ~~networks~~ **Networks** ~~associated~~ **Associated** with a ~~workspace~~ **Workspace**"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "This API is \u2026 in an organization. **Base stations provide wireless connectivity for DECT handsets and extend the coverage area of a DECT network. Multiple base stations can be added to ensure seamless coverage across the location.** Creating base stations \u2026 requires a full **or location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/bulk`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Add a list \u2026 requires a full **or location** administrator auth token \u2026 station is rebooted.</Callout></div>"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Add a handset \u2026 requires a full**or location** administrator auth token \u2026 station is rebooted.</Callout></div>"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/serviceabilityPassword/actions/generate/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Generates and enables \u2026 This API requires ~~either~~ a full**or location** administrator auth token with the scope**of** `spark-admin:telephony_config_write`, or a \u2026 scope of `spark-admin:devices_write`."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/dectNetworks`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a multi-cell \u2026 a given location. **DECT networks enable wireless communication for DECT devices within a location, allowing multiple base stations to provide coverage across a larger area.** Creating a DECT network requires a full**or location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`POST /telephony/config/virtualLines/{virtualLineId}/intercept/actions/announcementUpload/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 such as Postman."
+    },
+    {
+     "where": "`POST /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/accessCodes`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a new \u2026 API requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token with the `spark-admin:telephony_config_write` scope."
+    },
+    {
+     "where": "`POST /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/digitPatterns`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a new \u2026 pattern requires a ~~full~~ **full,** ~~or user~~ **user,** or location administrator \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`POST /telephony/config/virtualLines/{virtualLineId}/voicemail/actions/resetPin/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Reset a voicemail \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 set to `application/json`."
+    },
+    {
+     "where": "`POST /telephony/config/virtualLines/{virtualLineId}/voicemail/actions/uploadBusyGreeting/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 such as Postman."
+    },
+    {
+     "where": "`POST /telephony/config/virtualLines/{virtualLineId}/voicemail/actions/uploadNoAnswerGreeting/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 such as Postman."
+    },
+    {
+     "where": "`POST /telephony/config/virtualLines`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create new Virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/callRecording/complianceAnnouncement`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Update the ~~organization~~ **Organization** Compliance Announcement"
+    },
+    {
+     "where": "`PUT /telephony/config/callRecording/vendors/{vendorId}/termsOfService`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Update Call Recording Terms ~~Of~~ **of** Service Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update the location \u2026 requires a full **or location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Update**Call Recording Compliance Announcement for** the Location~~Compliance Announcement~~"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/{handsetId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update the line \u2026 requires a full**or location** administrator auth token \u2026 station is rebooted.</Callout></div>"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/serviceabilityPassword`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Enables or disables \u2026 This API requires ~~either~~ a full**or location** administrator auth token with the scope**of** `spark-admin:telephony_config_write`, or a \u2026 scope of `spark-admin:devices_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/serviceabilityPassword`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Update DECT Serviceability Password ~~status~~ **Status**"
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/agent/callerId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify Agent's Caller \u2026 API requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token with the `spark-admin:telephony_config_write` scope."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/agent/callerId`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "added",
+     "snippet": "ID of the organization in which the virtual line resides. Only admin users of another organization (such as partners) may use this parameter as the default is the same organization as the token used to access API."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/bargeIn`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/bargeIn`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Configure Barge ~~In~~ **in** Settings for a Virtual Line"
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/callBridge`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual line's call bridge settings.**Call bridge settings allow administrators to configure warning tones that play when a call is bridged or transferred, helping users identify when they are being connected to another party.** Updating the call \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/callForwarding`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/callRecording`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure virtual line's \u2026 API requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token with the `spark-admin:telephony_config_write` scope."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/callWaiting`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/callerId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/directorySearch`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update the directory \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 `spark-admin:telephony_config_write` and `identity:contacts_rw`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/directorySearch`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Update Directory ~~search~~ **Search** for a Virtual Line"
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/incomingPermission`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/intercept`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configures a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/musicOnHold`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/musicOnHold`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Configure Music ~~On~~ **on** Hold Settings for a Virtual Line"
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/accessCodes`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify a virtual \u2026 API requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token with the `spark-admin:telephony_config_write` scope."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/autoTransferNumbers`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify a virtual \u2026 API requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token with the `spark-admin:telephony_config_write` scope."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/digitPatterns/{digitPatternId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify a digit \u2026 pattern requires a ~~full~~ **full,** ~~or user~~ **user,** or location administrator \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/outgoingPermission/digitPatterns`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modifies whether this \u2026 calls or not. **Digit patterns allow administrators to create exceptions to outgoing call permissions, enabling or blocking specific number patterns regardless of the broader permission settings. This provides granular control over which numbers a virtual line can dial.** Updating the digit \u2026 settings requires a ~~full~~ **full,** ~~or user~~ **user,** or location administr \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/outgoingPermission`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/outgoingPermission`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Modify a ~~virtual~~ **Virtual** ~~line's~~ **Line's** Outgoing Calling Permissions Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/privacy`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/pushToTalk`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/voicemail/passcode`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify a virtual line's voicemail**passcode. The voicemail passcode is used to secure access to the virtual line's voicemail messages. Administrators can update this passcode to maintain security or assist users who have forgotten their** passcode. Modifying a \u2026 full administrator, user ~~administrator~~ **administrator,** or location administrator \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/voicemail/passcode`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Modify a ~~virtual~~ **Virtual** ~~line's~~ **Line's** ~~voicemail~~ **Voicemail** ~~passcode~~ **Passcode**"
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/voicemail`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 line requires a ~~full~~ **full, user,** or ~~user~~ **location** administrator auth token \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update the designated \u2026 line requires a ~~full~~ **full,** ~~or user~~ **user,** or location administrator \u2026 `spark-admin:telephony_config_write` and `identity:contacts_rw`."
+    }
+   ],
+   "descriptions_total": 104,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

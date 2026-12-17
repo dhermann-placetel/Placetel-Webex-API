@@ -1,0 +1,104 @@
+{
+ "upstream_commit": "eefaec2bbe8b83db32226cfca4f50cc560efe5f0",
+ "upstream_date": "2026-11-17T20:49:21Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-11-17 20:49:21 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/eefaec2bbe8b83db32226cfca4f50cc560efe5f0",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [
+    {
+     "endpoint": "GET /rooms/{roomId}/meetingInfo",
+     "summary": "Get Room Meeting Details",
+     "text": "endpoint deprecated"
+    }
+   ],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "GET /messages",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_read] | webex-oauth[spark-compliance:messages_read] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "POST /messages",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_write] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "GET /messages/direct",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_read] | webex-oauth[spark-compliance:messages_read] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "DELETE /messages/{messageId}",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_write] | webex-oauth[spark-compliance:messages_write] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "GET /messages/{messageId}",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_read] | webex-oauth[spark-compliance:messages_read] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "PUT /messages/{messageId}",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_write] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "GET /rooms",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_read] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "POST /rooms",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_write] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "DELETE /rooms/{roomId}",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_write] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "GET /rooms/{roomId}",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_read] | webex-oauth[spark-compliance:rooms_read] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "PUT /rooms/{roomId}",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_write] | webex-oauth[spark-compliance:rooms_write] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "breaking",
+     "id": "api-security-anonymous-access-removed",
+     "endpoint": "GET /rooms/{roomId}/meetingInfo",
+     "text": "the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_read] | webex-oauth[spark:all]`"
+    },
+    {
+     "level": "info",
+     "id": "api-security-component-added",
+     "endpoint": "",
+     "text": "the component security scheme `webex-oauth` was added"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

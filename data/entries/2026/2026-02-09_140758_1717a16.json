@@ -1,0 +1,767 @@
+{
+ "upstream_commit": "1717a16536c32b74f533f18c6106efd17090715f",
+ "upstream_date": "2026-02-09T14:07:58Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-09 14:07:57 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/1717a16536c32b74f533f18c6106efd17090715f",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /recordings/accessList",
+     "summary": "Share a Recording Link",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ShareRecordingObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "GET /admin/recordings",
+     "text": "for the `query` request parameter `from`, default value `If only `to` is specified, the default `from` value is 7 days before `to`; if no `to` or `from` is specified, the default `from` value is 7 days before current date and time.` was removed",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "GET /admin/recordings",
+     "text": "for the `query` request parameter `to`, default value `If `from` is specified, the default value is 7 days after `from`; if `from` is not specified, the default value is the current date and time.` was removed",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /recordings/{recordingId}/accessList",
+     "text": "API operation id `updateRecordingShare` removed and replaced with `updateRecordingShareById`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /recordings/{recordingId}/accessList",
+     "text": "added the new optional request property `sendEmail`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /admin/recordings`",
+     "location": "parameter `from` (query) description",
+     "kind": "changed",
+     "snippet": "Starting date and \u2026 within 30 days.**If `to` is specified, the default value for `from` is `to` minus 7 days. If `to` is also not specified, the default value for `from` is current date and time minus 7 days.**",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /admin/recordings`",
+     "location": "parameter `to` (query) description",
+     "kind": "changed",
+     "snippet": "Ending date and \u2026 within 30 days.**If `from` is specified, the default value for `to` is `from` plus 7 days. If `from` is also not specified, the default value for `to` is the current date and time.**",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /admin/recordings`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "List Recordings For**an** Admin or Compliance Officer",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /group/recordings/{recordingId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieves details for \u2026 One of the ~~parameters~~ **`personId`** ~~`personId`~~ **parameter** and `hostEmail`**header** must be specified \u2026 one of the ~~two~~ **`personId`** ~~parameters `personId`~~ **parameter** and `hostEmail`**header** must be specified.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /group/recordings/{recordingId}`",
+     "location": "parameter `hostEmail` (header) description",
+     "kind": "changed",
+     "snippet": "Email of the \u2026 one of the ~~two~~ **`personId`** ~~parameters `personId`~~ **parameter** and `hostEmail`**header** must be specified.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /group/recordings/{recordingId}`",
+     "location": "parameter `personId` (query) description",
+     "kind": "changed",
+     "snippet": "Person ID of \u2026 one of the ~~two~~ **`personId`** ~~parameters `personId`~~ **parameter** and `hostEmail`**header** must be specified.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /group/recordings`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "List group recordings \u2026 One of the ~~parameters~~ **`personId`** ~~`personId`~~ **parameter** and `hostEmail`**header** must be specified \u2026 one of the ~~two~~ **`personId`** ~~parameters `personId`~~ **parameter** and `hostEmail`**header** must be specified.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /group/recordings`",
+     "location": "parameter `hostEmail` (header) description",
+     "kind": "changed",
+     "snippet": "Email of the \u2026 one of the ~~two~~ **`personId`** ~~parameters `personId`~~ **parameter** and `hostEmail`**header** must be specified.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /group/recordings`",
+     "location": "parameter `personId` (query) description",
+     "kind": "changed",
+     "snippet": "Person ID of \u2026 one of the ~~two~~ **`personId`** ~~parameters `personId`~~ **parameter** and `hostEmail`**header** must be specified.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`POST /recordings/{recordingId}/accessList`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Share or unshare \u2026 other users by **recording ID and** email addresses.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "descriptions_total": 10,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /meetings/{meetingId}/registrants/approve",
+     "summary": "Batch Approve Meeting Registrants"
+    },
+    {
+     "endpoint": "POST /meetings/{meetingId}/registrants/bulkDelete",
+     "summary": "Batch Delete Meeting Registrants"
+    },
+    {
+     "endpoint": "POST /meetings/{meetingId}/registrants/cancel",
+     "summary": "Batch Cancel Meeting Registrants"
+    },
+    {
+     "endpoint": "POST /meetings/{meetingId}/registrants/reject",
+     "summary": "Batch Reject Meeting Registrants"
+    },
+    {
+     "endpoint": "DELETE /meetings/{meetingId}/registrants/{statusOpType}",
+     "summary": ""
+    },
+    {
+     "endpoint": "GET /meetings/{meetingId}/registrants/{statusOpType}",
+     "summary": ""
+    }
+   ],
+   "endpoints_removed": [
+    {
+     "endpoint": "POST /meetings/{meetingId}/registrants/{statusOpType}",
+     "summary": "Batch Update Meeting Registrants status",
+     "deprecated_first": false
+    }
+   ],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "POST /meetings",
+     "text": "the `telephony/links` response's property `type` changed from `object` to `array<object>` for status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the required property `telephony/links/href` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the required property `telephony/links/method` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the required property `telephony/links/rel` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/trackingCodes",
+     "text": "removed the required property `id` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/trackingCodes",
+     "text": "removed the required property `inputMode` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/trackingCodes",
+     "text": "removed the required property `name` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/trackingCodes",
+     "text": "removed the required property `options` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/trackingCodes",
+     "text": "removed the required property `service` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/trackingCodes",
+     "text": "removed the required property `siteUrl` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/trackingCodes",
+     "text": "removed the required property `type` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "the `telephony/links` response's property `type` changed from `object` to `array<object>` for status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the required property `telephony/links/href` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the required property `telephony/links/method` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the required property `telephony/links/rel` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /meetings",
+     "text": "added the optional property `links` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /meetings",
+     "text": "added the optional property `registration/customizedQuestions` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /meetings",
+     "text": "added the optional property `registration/rules` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `adhoc` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasChat` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasClosedCaption` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasPolls` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasPostEventSurvey` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasQA` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasRecording` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasRegistrants` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasRegistration` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasSlido` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings",
+     "text": "removed the optional property `hasTranscription` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "POST /meetings",
+     "text": "added the required property `enabledBreakoutSessions` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /meetings/trackingCodes",
+     "text": "added the optional property `items` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "added the optional property `links` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "added the optional property `registration/customizedQuestions` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "added the optional property `registration/rules` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `adhoc` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasChat` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasClosedCaption` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasPolls` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasPostEventSurvey` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasQA` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasRecording` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasRegistrants` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasRegistration` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasSlido` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "removed the optional property `hasTranscription` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "added the required property `enabledBreakoutSessions` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasChat` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasClosedCaption` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasPolls` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasPostEventSurvey` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasQA` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasRecording` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasRegistrants` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasRegistration` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasSlido` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `hasTranscription` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `isModified` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the optional property `scheduledMeetingId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "removed the optional property `registration/customizedQuestions` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "removed the optional property `registration/rules` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "added the required property `meetingSeriesId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasChat` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasClosedCaption` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasPolls` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasPostEventSurvey` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasQA` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasRecording` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasRegistrants` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasRegistration` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasSlido` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `hasTranscription` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `isModified` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the optional property `scheduledMeetingId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "removed the optional property `registration/customizedQuestions` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "removed the optional property `registration/rules` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "added the required property `meetingSeriesId` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /meetings/trackingCodes`",
+     "location": "response 200 \u203a field `items` description",
+     "kind": "added",
+     "snippet": "Tracking code array."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-meeting.json"
+  },
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-parameter-became-optional",
+     "endpoint": "GET /hds/testResults/nodes/{nodeId}/networkTest",
+     "text": "the `query` request parameter `triggerType` became optional"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /hds/clusters/{clusterId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details for \u2026 nodes in the ~~cluster~~ **cluster. To obtain the Cluster ID needed for this API, use the [Get organization details API](</docs/api/v1/hds/get-organization-details>)**"
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Get cluster** details~~for a specific HDS cluster~~"
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details for \u2026 availability details, etc.**To obtain the Node ID needed for this API, use the [Get cluster details API](</docs/api/v1/hds/get-cluster-details>)**"
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Get node** details~~for a specific HDS node~~"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/database/details`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details of \u2026 type and version ~~used~~ **used. To obtain the Organization ID needed for this API, use the [Organizations API](</docs/api/v1/organizations/list-organizations>)**"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/database/details`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Get database** details ~~of Database information~~ for ~~an~~ **the** HDS organization"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/multiTenant`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details of \u2026 state of Tenants ~~Organizations~~ **Organizations. To obtain the Organization ID needed for this API, use the [Organizations API](</docs/api/v1/organizations/list-organizations>)**"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/multiTenant`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Retrieve details of~~ **Get** Multi-Tenant HDS organization**details**"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details for \u2026 clusters in the ~~organization~~ **organization. To obtain the Organization ID needed for this API, use the [Organizations API](</docs/api/v1/organizations/list-organizations>)**"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Get organization** details~~for an HDS organization~~"
+    },
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get the latest \u2026 HTTPS Connectivity Test.**To obtain the Node ID needed for this API, use the [Get cluster details API](</docs/api/v1/hds/get-cluster-details>)**"
+    },
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Get** test results for ~~a specific~~ HDS node"
+    }
+   ],
+   "descriptions_total": 12,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

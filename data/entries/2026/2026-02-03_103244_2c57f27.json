@@ -1,0 +1,69 @@
+{
+ "upstream_commit": "2c57f27965769bf63d5c847897654c364d0b74fc",
+ "upstream_date": "2026-02-03T10:32:44Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-03 10:32:44 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/2c57f27965769bf63d5c847897654c364d0b74fc",
+ "areas": [
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /wholesale/customers",
+     "text": "added the new optional request property `provisioningParameters/packages`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /wholesale/customers/validate",
+     "text": "added the new optional request property `provisioningParameters/packages`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "text": "added the new optional `query` request parameter `includePackageLicenseInfo`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /wholesale/customers/{customerId}",
+     "text": "added the new optional request property `provisioningParameters/packages`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /wholesale/customers/{customerId}`",
+     "location": "parameter `includePackageLicenseInfo` (query) description",
+     "kind": "added",
+     "snippet": "If specified as true, a list of licenseIds will be returned for all provisioned packages"
+    },
+    {
+     "where": "`POST /wholesale/customers/validate`",
+     "location": "request body \u203a field `provisioningParameters.packages.limits` description",
+     "kind": "added",
+     "snippet": "Packages followed by their respective limits."
+    },
+    {
+     "where": "`POST /wholesale/customers`",
+     "location": "request body \u203a field `provisioningParameters.packages.limits` description",
+     "kind": "added",
+     "snippet": "Packages followed by their respective limits."
+    },
+    {
+     "where": "`PUT /wholesale/customers/{customerId}`",
+     "location": "request body \u203a field `provisioningParameters.packages.limits` description",
+     "kind": "added",
+     "snippet": "Packages followed by their respective limits."
+    }
+   ],
+   "descriptions_total": 4,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

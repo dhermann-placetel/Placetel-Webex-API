@@ -1,0 +1,44 @@
+{
+ "upstream_commit": "8eda0cab171411f601cfa49955c810da7f1fe648",
+ "upstream_date": "2026-11-13T18:39:20Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-11-13 18:39:20 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/8eda0cab171411f601cfa49955c810da7f1fe648",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/jobs/schedules/exportUsage",
+     "summary": "List Export Schedule Usage Jobs"
+    },
+    {
+     "endpoint": "POST /telephony/config/jobs/schedules/exportUsage",
+     "summary": "Create Export Schedule Usage Job"
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/schedules/exportUsage/{jobId}",
+     "summary": "Get Export Schedule Usage Job Status"
+    },
+    {
+     "endpoint": "POST /telephony/config/jobs/schedules/exportUsage/{jobId}/actions/pause/invoke",
+     "summary": "Pause Export Schedule Usage Job"
+    },
+    {
+     "endpoint": "POST /telephony/config/jobs/schedules/exportUsage/{jobId}/actions/resume/invoke",
+     "summary": "Resume Export Schedule Usage Job"
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/schedules/exportUsage/{jobId}/errors",
+     "summary": "List Export Schedule Usage Job Errors"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

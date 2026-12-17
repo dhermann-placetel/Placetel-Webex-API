@@ -1,0 +1,54 @@
+{
+ "upstream_commit": "727e48eac3a5a30f8b923c35d4a0ebc80fb0a27c",
+ "upstream_date": "2025-07-25T19:24:58Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-07-25 19:24:58 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/727e48eac3a5a30f8b923c35d4a0ebc80fb0a27c",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /people",
+     "text": "added the new optional `query` request parameter `excludeStatus`",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /people`",
+     "location": "parameter `excludeStatus` (query) description",
+     "kind": "added",
+     "snippet": "Omit people status/availability to enhance query performance.",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    },
+    {
+     "where": "`PUT /people/{personId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update details for \u2026 a person. * **When updating a user with multiple email addresses using a PUT request, ensure that the primary email address is listed first in the array. Note that the order of email addresses returned by a GET request is not guaranteed.. *** The People API \u2026 of the resource.",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  }
+ ]
+}

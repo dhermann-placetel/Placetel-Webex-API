@@ -1,0 +1,1558 @@
+{
+ "upstream_commit": "540774219f30f4b6a7b3b86d84c0080ccba05a2f",
+ "upstream_date": "2026-11-13T06:03:11Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-11-13 06:03:11 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/540774219f30f4b6a7b3b86d84c0080ccba05a2f",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/schedules/actions/validate/invoke",
+     "summary": "Validate a Location Schedule Name"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/schedules/{scheduleType}/{scheduleId}/actions/promote/invoke",
+     "summary": "Promote a Location Schedule to Organization Scope"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/schedules/{scheduleType}/{scheduleId}/events/actions/validate/invoke",
+     "summary": "Validate a Location Schedule Event Name"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules/{scheduleType}/{scheduleId}/usage",
+     "summary": "List People and Features Using a Location Schedule"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/organization/schedules/{scheduleType}/{scheduleId}",
+     "summary": "Get an Organization Schedule for the User"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/{personId}/priorityAlert/criteria",
+     "summary": "Add a Priority Alert Criterion for a Person"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/priorityAlert/criteria/{id}",
+     "summary": "Get Priority Alert Criterion Settings for a Person"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/priorityAlert/criteria/{id}",
+     "summary": "Modify Priority Alert Criterion for a Person"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/sequentialRing/criteria/{id}",
+     "summary": "Get Sequential Ring Criteria for a Person"
+    },
+    {
+     "endpoint": "GET /telephony/config/schedules",
+     "summary": "List Organization and Location Schedules"
+    },
+    {
+     "endpoint": "POST /telephony/config/schedules",
+     "summary": "Create an Organization-Level Schedule"
+    },
+    {
+     "endpoint": "POST /telephony/config/schedules/actions/validate/invoke",
+     "summary": "Validate an Organization Schedule Name"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/schedules/{scheduleType}/{scheduleId}",
+     "summary": "Delete an Organization Schedule"
+    },
+    {
+     "endpoint": "GET /telephony/config/schedules/{scheduleType}/{scheduleId}",
+     "summary": "Get an Organization Schedule"
+    },
+    {
+     "endpoint": "PUT /telephony/config/schedules/{scheduleType}/{scheduleId}",
+     "summary": "Update an Organization Schedule"
+    },
+    {
+     "endpoint": "POST /telephony/config/schedules/{scheduleType}/{scheduleId}/events",
+     "summary": "Create an Event in an Organization Schedule"
+    },
+    {
+     "endpoint": "POST /telephony/config/schedules/{scheduleType}/{scheduleId}/events/actions/validate/invoke",
+     "summary": "Validate an Organization Schedule Event Name"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "summary": "Delete an Organization Schedule Event"
+    },
+    {
+     "endpoint": "GET /telephony/config/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "summary": "Get an Organization Schedule Event"
+    },
+    {
+     "endpoint": "PUT /telephony/config/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "summary": "Update an Organization Schedule Event"
+    },
+    {
+     "endpoint": "GET /telephony/config/schedules/{scheduleType}/{scheduleId}/usage",
+     "summary": "List People and Features Using a Schedule"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-set",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "for the `query` request parameter `max`, the max was set to `2000.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "for the `query` request parameter `max`, the min was set to `1.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-type-changed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "for the `query` request parameter `max`, the `type` was changed from `number` to `integer`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-type-changed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "for the `query` request parameter `start`, the `type` was changed from `number` to `integer`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "the response property `schedules/items/locationId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "the response property `schedules/items/locationName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-max-items-set",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "the `phoneNumbers` request property's maxItems was set to `12`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-max-length-set",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "the `scheduleName` request property's maxLength was set to `40`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-max-items-set",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "the `phoneNumbers` request property's maxItems was set to `12`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-max-length-set",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "the `scheduleName` request property's maxLength was set to `40`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/sequentialRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "POST /telephony/config/people/me/settings/simultaneousRing/criteria",
+     "text": "added `#/components/schemas/ScheduleLevel` to the `scheduleLevel` request property `allOf` list"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/simultaneousRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/executive/callFiltering/criteria",
+     "text": "the `scheduleName` request property's maxLength was set to `40`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/executive/callFiltering/criteria",
+     "text": "the `scheduleName` request property's minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-success-status-removed",
+     "endpoint": "POST /telephony/config/people/{personId}/executive/callFiltering/criteria",
+     "text": "removed the success response with the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/{personId}/executive/callFiltering/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/{personId}/simultaneousRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-max-length-set",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria",
+     "text": "the `scheduleName` request property's maxLength was set to `40`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/sequentialRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /people/{personId}/features/schedules",
+     "text": "added the new `ORGANIZATION` enum value to the `schedules/items/level/allOf[#/components/schemas/ScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-type-changed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants",
+     "text": "the `afterHoursMenu/allOf[#/components/schemas/PostHoursMenuObject]/keyConfigurations` request property `type` changed from `any` to `array<object>` (shared schema: `PostHoursMenuObject`, also at `businessHoursMenu/allOf[#/components/schemas/PostHoursMenuObject]/keyConfigurations`)"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "removed `#/components/schemas/KeyConfigurationsGetObject` from the `afterHoursMenu/allOf[#/components/schemas/HoursMenuGetObject]/keyConfigurations` response property `allOf` list for the response status `200` (shared schema: `HoursMenuGetObject`, also at `businessHoursMenu/allOf[#/components/schemas/HoursMenuGetObject]/keyConfigurations`)"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-type-changed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "the `afterHoursMenu/allOf[#/components/schemas/HoursMenuObject]/keyConfigurations` request property `type` changed from `any` to `array<object>` (shared schema: `HoursMenuObject`, also at `businessHoursMenu/allOf[#/components/schemas/HoursMenuObject]/keyConfigurations`)"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveReject/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/simultaneousRing/criteria",
+     "text": "removed the enum value `GROUP` of the request property `scheduleLevel`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/simultaneousRing/criteria",
+     "text": "removed the enum value `PEOPLE` of the request property `scheduleLevel`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/selectiveAccept/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/selectiveForward/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/selectiveReject/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/simultaneousRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants",
+     "text": "added the new optional request property `businessScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants",
+     "text": "added the new optional request property `holidayScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants",
+     "text": "removed `#/components/schemas/KeyConfigurationsObject` from the `afterHoursMenu/allOf[#/components/schemas/PostHoursMenuObject]/keyConfigurations` request property `allOf` list (shared schema: `PostHoursMenuObject`, also at `businessHoursMenu/allOf[#/components/schemas/PostHoursMenuObject]/keyConfigurations`)"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants",
+     "text": "the request property `businessSchedule` became optional"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the optional property `businessScheduleLevel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the optional property `holidayScheduleLevel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "the `afterHoursMenu/allOf[#/components/schemas/HoursMenuGetObject]/keyConfigurations` response's property `type` was narrowed from `any` to `array<object>` for status `200` (shared schema: `HoursMenuGetObject`, also at `businessHoursMenu/allOf[#/components/schemas/HoursMenuGetObject]/keyConfigurations`)"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the new optional request property `businessScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the new optional request property `holidayScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "removed `#/components/schemas/KeyConfigurationsObject` from the `afterHoursMenu/allOf[#/components/schemas/HoursMenuObject]/keyConfigurations` request property `allOf` list (shared schema: `HoursMenuObject`, also at `businessHoursMenu/allOf[#/components/schemas/HoursMenuObject]/keyConfigurations`)"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "the request property `businessSchedule` became nullable"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "the request property `holidaySchedule` became nullable"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules",
+     "text": "added the new optional request property `businessScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules",
+     "text": "added the new optional request property `holidayScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the optional property `businessScheduleLevel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the optional property `holidayScheduleLevel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the new optional request property `businessScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the new optional request property `holidayScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "the request property `holidaySchedule` became nullable"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules",
+     "text": "added the new optional request property `businessScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules",
+     "text": "added the new optional request property `holidayScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the optional property `businessScheduleLevel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the optional property `holidayScheduleLevel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the new optional request property `businessScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the new optional request property `holidayScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules",
+     "text": "added the new optional request property `businessScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules",
+     "text": "added the new optional request property `holidayScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the optional property `businessScheduleLevel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the optional property `holidayScheduleLevel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the new optional request property `businessScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "added the new optional request property `holidayScheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "for the `query` request parameter `max`, default value `2000.00` was added"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "for the `query` request parameter `start`, default value `0.00` was added"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/schedules",
+     "text": "added the required property `schedules/items/level` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/me/settings/callNotify/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/me/settings/executive/callFiltering/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "the request property `scheduleName` became nullable"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "the response property `anonymousCallersEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "the response property `callsFrom` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "the response property `notificationEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "the response property `unavailableCallersEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "the request property `scheduleName` became nullable"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveAccept/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveForward/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveReject/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveReject/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/me/settings/sequentialRing/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/sequentialRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-type-generalized",
+     "endpoint": "POST /telephony/config/people/me/settings/simultaneousRing/criteria",
+     "text": "the `scheduleLevel` request property `type` was widened from `string` to `any`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/simultaneousRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/{personId}/executive/callFiltering/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "response-success-status-added",
+     "endpoint": "POST /telephony/config/people/{personId}/executive/callFiltering/criteria",
+     "text": "added the success response with the status `201`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/{personId}/executive/callFiltering/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveAccept/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveForward/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveReject/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/ScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/{personId}/simultaneousRing/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/{personId}/simultaneousRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria",
+     "text": "the request property `scheduleLevel` became optional"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria",
+     "text": "the request property `scheduleName` became optional"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria",
+     "text": "the request property `scheduleType` became optional"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/selectiveAccept/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/selectiveAccept/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/selectiveForward/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/selectiveForward/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/selectiveReject/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/selectiveReject/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/sequentialRing/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/sequentialRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/simultaneousRing/criteria",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/simultaneousRing/criteria/{id}",
+     "text": "added the new `ORGANIZATION` enum value to the request property `scheduleLevel/allOf[#/components/schemas/PlaceScheduleLevel]`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements/{fileName}`",
+     "location": "parameter `fileName` (path) description",
+     "kind": "changed",
+     "snippet": "**Name of the announcement file to delete.**"
+    },
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/queues/{queueId}/announcements/{fileName}`",
+     "location": "parameter `fileName` (path) description",
+     "kind": "changed",
+     "snippet": "**Name of the announcement file to delete.**"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/schedules`",
+     "location": "parameter `max` (query) description",
+     "kind": "changed",
+     "snippet": "Limit the number \u2026 this maximum count.**Default: 2000. Maximum: 2000.**"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/schedules`",
+     "location": "parameter `start` (query) description",
+     "kind": "changed",
+     "snippet": "Start at the \u2026 of matching objects.**Default: 0.**"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/schedules`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create new Schedule \u2026 action. Creating a **location** schedule requires a \u2026 scope of `spark-admin:telephony_config_write`.**Creating an location schedule also allows delegated organization schedule access with a scope of `spark-admin:telephony_config_write`.**"
+    },
+    {
+     "where": "`POST /telephony/config/people/{personId}/executive/callFiltering/criteria`",
+     "location": "response 200 description",
+     "kind": "removed",
+     "snippet": "The executive call filtering criteria were created successfully. The response contains the new criteria identifier."
+    },
+    {
+     "where": "`POST /telephony/config/people/{personId}/executive/callFiltering/criteria`",
+     "location": "response 201 description",
+     "kind": "added",
+     "snippet": "The executive call filtering criteria were created successfully. The response contains the new criteria identifier."
+    },
+    {
+     "where": "schema `CallNotifyCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule is at~~the~~ user level. * \u2026 schedule is at ~~the~~ location level.*** `ORGANIZATION` - The schedule is at organization level.**"
+    },
+    {
+     "where": "schema `CallNotifyCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule is at~~the~~ user level. * \u2026 schedule is at ~~the~~ location level.*** `ORGANIZATION` - The schedule is at organization level.**"
+    },
+    {
+     "where": "schema `CallsFromTypeForSelectiveForward`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `ANY_PHONE_NUMBER` - \u2026 defined in the ~~`phoneNumbers`~~ **`numbers`** property. * `ANY_INTERNAL` \u2026 external phone number."
+    },
+    {
+     "where": "schema `CreateForwardingRuleObject`",
+     "location": "field `businessSchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the ~~location's~~ business schedule ~~which~~ **used** ~~determines~~ **to determine** when this selective \u2026 is in effect."
+    },
+    {
+     "where": "schema `CreateForwardingRuleObject`",
+     "location": "field `businessScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the business schedule. Requires a non-blank `businessSchedule`. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `CreateForwardingRuleObject`",
+     "location": "field `holidaySchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the ~~location's~~ holiday schedule ~~which~~ **used** ~~determines~~ **to determine** when this selective \u2026 is in effect."
+    },
+    {
+     "where": "schema `CreateForwardingRuleObject`",
+     "location": "field `holidayScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the holiday schedule. Requires a non-blank `holidaySchedule`. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule ~~level that specifies that criteria~~ is ~~of~~ **at** People level. * \u2026 - The schedule ~~level that specifies that criteria~~ is ~~of~~ **at** Group (Location) level.*** `ORGANIZATION` - The schedule level that identifies an organization-wide schedule.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule ~~level that specifies that criteria~~ is ~~of~~ **at** People level. * \u2026 - The schedule ~~level that specifies that criteria~~ is ~~of~~ **at** Group (Location) level.*** `ORGANIZATION` - The schedule level that identifies an organization-wide schedule.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule ~~level that specifies that criteria~~ is ~~of~~ **at** People level. * \u2026 - The schedule **is at Group level. * `ORGANIZATION` - The schedule** level that ~~specifies~~ **identifies** ~~that~~ **an** ~~criteria~~ **organization-wide** ~~is of Group (Location) level.~~ **schedule.**"
+    },
+    {
+     "where": "schema `GetAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `businessSchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ business schedule which \u2026 is in effect."
+    },
+    {
+     "where": "schema `GetAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `businessScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the business schedule named by `businessSchedule`. * `LOCATION` - The schedule is a location schedule. * `ORGANIZATION` - The schedule is an organization schedule."
+    },
+    {
+     "where": "schema `GetAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `holidaySchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ holiday schedule which \u2026 is in effect."
+    },
+    {
+     "where": "schema `GetAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `holidayScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the holiday schedule named by `holidaySchedule`. * `LOCATION` - The schedule is a location schedule. * `ORGANIZATION` - The schedule is an organization schedule."
+    },
+    {
+     "where": "schema `GetAutoAttendantObject`",
+     "location": "field `businessScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the business schedule. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `GetAutoAttendantObject`",
+     "location": "field `holidayScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the holiday schedule. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `GetForwardingRuleObject`",
+     "location": "field `businessSchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ business schedule which \u2026 is in effect."
+    },
+    {
+     "where": "schema `GetForwardingRuleObject`",
+     "location": "field `businessScheduleLevel` description",
+     "kind": "added",
+     "snippet": "The level of the business schedule. This field is omitted when the schedule level cannot be determined. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `GetForwardingRuleObject`",
+     "location": "field `holidaySchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ holiday schedule which \u2026 is in effect."
+    },
+    {
+     "where": "schema `GetForwardingRuleObject`",
+     "location": "field `holidayScheduleLevel` description",
+     "kind": "added",
+     "snippet": "The level of the holiday schedule. This field is omitted when the schedule level cannot be determined. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `ListScheduleObject`",
+     "location": "field `level` description",
+     "kind": "added",
+     "snippet": "Schedule ownership level. - `LOCATION` - Identifies a location schedule. - `ORGANIZATION` - Identifies an organization schedule."
+    },
+    {
+     "where": "schema `ListScheduleObject`",
+     "location": "field `locationId` description",
+     "kind": "changed",
+     "snippet": "ID of the location for ~~the~~ **a location** schedule.**Omitted for organization schedules.**"
+    },
+    {
+     "where": "schema `ListScheduleObject`",
+     "location": "field `locationName` description",
+     "kind": "changed",
+     "snippet": "Name of**the** location for **a location** schedule.**Omitted for organization schedules.**"
+    },
+    {
+     "where": "schema `ModifyAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `businessSchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ business schedule which \u2026 is in effect."
+    },
+    {
+     "where": "schema `ModifyAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `businessScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the business schedule named by `businessSchedule`. Defaults to `LOCATION` when omitted. A non-blank `businessSchedule` is required when this field is set. * `LOCATION` - The schedule is a location schedule. * `ORGANIZATION` - The schedule is an organization schedule."
+    },
+    {
+     "where": "schema `ModifyAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `holidaySchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ holiday schedule which \u2026 is in effect.**Omit to keep the current schedule. Send `null` or an empty string to clear it.**"
+    },
+    {
+     "where": "schema `ModifyAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `holidayScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the holiday schedule named by `holidaySchedule`. Defaults to `LOCATION` when omitted. A non-blank `holidaySchedule` is required when this field is set. * `LOCATION` - The schedule is a location schedule. * `ORGANIZATION` - The schedule is an organization schedule."
+    },
+    {
+     "where": "schema `ModifyAutoAttendantObject`",
+     "location": "field `businessScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the business schedule. A nonblank `businessSchedule` is required when this field is supplied. Defaults to the location level when omitted with a schedule. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `ModifyAutoAttendantObject`",
+     "location": "field `holidayScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the holiday schedule. A nonblank `holidaySchedule` is required when this field is supplied. Defaults to the location level when omitted with a schedule. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `ModifyForwardingRuleObject`",
+     "location": "field `businessSchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ business schedule which \u2026 is in effect."
+    },
+    {
+     "where": "schema `ModifyForwardingRuleObject`",
+     "location": "field `businessScheduleLevel` description",
+     "kind": "added",
+     "snippet": "The level of the business schedule. Supply this field only with a non-empty businessSchedule. If omitted, the schedule defaults to the location level. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `ModifyForwardingRuleObject`",
+     "location": "field `holidaySchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ holiday schedule which \u2026 is in effect."
+    },
+    {
+     "where": "schema `ModifyForwardingRuleObject`",
+     "location": "field `holidayScheduleLevel` description",
+     "kind": "added",
+     "snippet": "The level of the holiday schedule. Supply this field only with a non-empty holidaySchedule. If omitted, the schedule defaults to the location level. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `ModifyScheduleObject`",
+     "location": "field `name` description",
+     "kind": "changed",
+     "snippet": "Unique name for the schedule.**Name must not contain slashes**"
+    },
+    {
+     "where": "schema `PersonScheduleLevel`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `LOCATION` - \u2026 the person level.*** `ORGANIZATION` - Indicates the schedule is configured at the organization level.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e. Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaGet`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e. Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e. Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceScheduleLevel`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `GROUP` - \u2026 of Group level.*** `ORGANIZATION` - Indicates that the criterion uses an organization-wide schedule.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveAcceptCallCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveAcceptCallCriteriaGet`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSelectiveAcceptCallCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveAcceptCallCriteriaPatch`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSelectiveAcceptCallCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveAcceptCallCriteriaPost`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSelectiveForwardCallCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveForwardCallCriteriaGet`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSelectiveForwardCallCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveForwardCallCriteriaPatch`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSelectiveForwardCallCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveForwardCallCriteriaPost`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSelectiveRejectCallCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveRejectCallCriteriaGet`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSelectiveRejectCallCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveRejectCallCriteriaPatch`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSelectiveRejectCallCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSelectiveRejectCallCriteriaPost`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSimultaneousRingCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSimultaneousRingCriteriaGet`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSimultaneousRingCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSimultaneousRingCriteriaPatch`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PlaceSimultaneousRingCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "The Schedule ~~level i.e, Group.~~ **level.**"
+    },
+    {
+     "where": "schema `PlaceSimultaneousRingCriteriaPost`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `PostAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `businessSchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ business schedule which \u2026 is in effect."
+    },
+    {
+     "where": "schema `PostAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `businessScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the business schedule named by `businessSchedule`. Defaults to `LOCATION` when omitted. A non-blank `businessSchedule` is required when this field is set. * `LOCATION` - The schedule is a location schedule. * `ORGANIZATION` - The schedule is an organization schedule."
+    },
+    {
+     "where": "schema `PostAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `holidaySchedule` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ holiday schedule which \u2026 is in effect."
+    },
+    {
+     "where": "schema `PostAutoAttendantCallForwardSelectiveRuleObject`",
+     "location": "field `holidayScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the holiday schedule named by `holidaySchedule`. Defaults to `LOCATION` when omitted. A non-blank `holidaySchedule` is required when this field is set. * `LOCATION` - The schedule is a location schedule. * `ORGANIZATION` - The schedule is an organization schedule."
+    },
+    {
+     "where": "schema `PostAutoAttendantObject`",
+     "location": "field `businessScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the business schedule named by `businessSchedule`. Defaults to the location level when omitted. A non-blank `businessSchedule` is required when this field is set. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `PostAutoAttendantObject`",
+     "location": "field `holidayScheduleLevel` description",
+     "kind": "added",
+     "snippet": "Level of the holiday schedule named by `holidaySchedule`. Defaults to the location level when omitted. A non-blank `holidaySchedule` is required when this field is set. * `LOCATION` - The schedule belongs to the location. * `ORGANIZATION` - The schedule belongs to the organization."
+    },
+    {
+     "where": "schema `PostScheduleObject`",
+     "location": "field `name` description",
+     "kind": "changed",
+     "snippet": "Unique name for the schedule.**Name must not contain slashes**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Priority Alert individual ~~Criterion~~ **criterion** detailed settings response \u2026 and notification configurations."
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `anonymousCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "Indicates whether anonymous \u2026 included in this ~~criteria.~~ **criterion. Only applicable when `callsFrom` is `SELECT_PHONE_NUMBERS`.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `callsFrom` description",
+     "kind": "changed",
+     "snippet": "~~Specifies~~ **Identifies which incoming calls this criterion applies to. `ANY_PHONE_NUMBER` is equivalent to `ALL_NUMBERS` and `SELECT_PHONE_NUMBERS` is equivalent to `SPECIFIC_NUMBERS` in** the ~~type~~ **priority** ~~of~~ **alert** ~~callsFrom,~~ **settings** ~~categorizing incoming data based on callsFrom types or numbers that match the current criteria.~~ **API.** * `ANY_PHONE_NUMBER` - ~~Th~~ \u2026"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier for the priority alert ~~criteria.~~ **criterion.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `notificationEnabled` description",
+     "kind": "changed",
+     "snippet": "Determines whether priority \u2026 calls matching this ~~criteria.~~ **criterion.** If `true`, priority \u2026 If `false`, this ~~criteria~~ **criterion** acts as a \u2026 to `true` (Alert)."
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `phoneNumbers` description",
+     "kind": "changed",
+     "snippet": "List of phone numbers that this ~~criteria~~ **criterion** applies to.**Only applicable when `callsFrom` is `SELECT_PHONE_NUMBERS`.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `phoneNumbers[]` description",
+     "kind": "changed",
+     "snippet": "Phone number that the ~~criteria~~ **criterion** applies to."
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "**This indicates the level of the schedule specified by `scheduleName`. This field is only populated when a schedule is associated with the criterion.** * `PEOPLE` - \u2026 is at the ~~user~~ **person** level. * `LOCATION` \u2026 the location level.*** `ORGANIZATION` - The schedule is at the organization level.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the schedule associated with the ~~criteria.~~ **criterion. This field is omitted when no schedule is associated and the criterion is active every day, all day.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `scheduleType` description",
+     "kind": "changed",
+     "snippet": "Type of the schedule. **This field is only populated when a schedule is associated with the criterion.** * `businessHours` - ~~Business~~ **The Schedule type that specifies the business or working** hours ~~schedule~~ **during** ~~type.~~ **the day.** * `holidays` - ~~Holidays~~ **The** ~~schedule~~ **Schedule** ~~type.~~ **type that specifies the days when your organization is not open.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `unavailableCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "Indicates whether unavailable \u2026 included in this ~~criteria.~~ **criterion. Only applicable when `callsFrom` is `SELECT_PHONE_NUMBERS`.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Request body for updating priority alert ~~criteria~~ **criterion** settings."
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `anonymousCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "Indicates whether anonymous \u2026 included in this ~~criteria.~~ **criterion.** Required ~~if~~ **when** `callsFrom` is ~~`SELECT_PHONE_NUMBERS`.~~ **`SELECT_PHONE_NUMBERS`; omit otherwise.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `callsFrom` description",
+     "kind": "changed",
+     "snippet": "~~Specifies~~ **Identifies which incoming calls this criterion applies to. Omit it to preserve** the ~~type~~ **existing** ~~of~~ **call** ~~callsFrom,~~ **source** ~~categorizing~~ **selection.** ~~incoming~~ **When** ~~data~~ **set** ~~based~~ **to** ~~on~~ **`SELECT_PHONE_NUMBERS`,** ~~callsFrom~~ **`anonymousCallersEnabled`,** ~~types~~ **`unavailableCallersEnabled`, and `phoneNumbers` are req** \u2026"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `notificationEnabled` description",
+     "kind": "changed",
+     "snippet": "Determines whether priority \u2026 calls matching this ~~criteria.~~ **criterion. Omit it to preserve the current value. This field cannot be cleared with `null`.** If `true`, priority \u2026 If `false`, this ~~criteria~~ **criterion** acts as a \u2026 to `true` (Alert)."
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `phoneNumbers` description",
+     "kind": "changed",
+     "snippet": "List of phone \u2026 update for this ~~criteria.~~ **criterion.** Required ~~if~~ **when** `callsFrom` is ~~`SELECT_PHONE_NUMBERS`.~~ **`SELECT_PHONE_NUMBERS`; omit otherwise. An empty array is allowed only when `anonymousCallersEnabled` or `unavailableCallersEnabled` is `true`.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `phoneNumbers[]` description",
+     "kind": "changed",
+     "snippet": "Phone number that the ~~criteria~~ **criterion** applies to."
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "**This indicates the level of the schedule specified by `scheduleName`. Provide this with a non-empty `scheduleName` and matching `scheduleType`. Omit it when `scheduleName` is omitted or used to clear the schedule. This field is not independently clearable.** * `PEOPLE` - \u2026 is at the ~~user~~ **person** level. * `LOCATION` \u2026 the location level.*** `ORGANIZATION` - The schedule is at the organizat** \u2026"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the \u2026 associated with the ~~criteria.~~ **criterion. When provided with a non-empty value, `scheduleType` and `scheduleLevel` must also be provided. Set `scheduleName` to `null` or an empty string to remove the current schedule association. When no schedule is associated, the criterion is active every day, all day. Omit it to preserve the existing schedule. Valid schedule names are 1 to 40** \u2026"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `scheduleType` description",
+     "kind": "changed",
+     "snippet": "Type of the schedule. **Provide this with a non-empty `scheduleName` and matching `scheduleLevel`. Omit it when `scheduleName` is omitted or used to clear the schedule. This field is not independently clearable.** * `businessHours` - ~~Business~~ **The Schedule type that specifies the business or working** hours ~~schedule~~ **during** ~~type.~~ **the day.** * `holidays` - ~~Holidays~~ **The** ~~s~~ \u2026"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `unavailableCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "Indicates whether unavailable \u2026 included in this ~~criteria.~~ **criterion.** Required ~~if~~ **when** `callsFrom` is ~~`SELECT_PHONE_NUMBERS`.~~ **`SELECT_PHONE_NUMBERS`; omit otherwise.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteria`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `ScheduleLevel`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule ~~level that specifies that criteria~~ is ~~of~~ **at** People level. * \u2026 - The schedule ~~level that specifies that criteria~~ is ~~of~~ **at** Group level.*** `ORGANIZATION` - The schedule is at Organization level.**"
+    },
+    {
+     "where": "schema `SelectiveAcceptCallCriteria`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `SelectiveCallForwardCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule is at~~the~~ user level. * \u2026 schedule is at ~~the~~ location level.*** `ORGANIZATION` - The schedule is at organization level.**"
+    },
+    {
+     "where": "schema `SelectiveCallForwardCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule is at~~the~~ user level. * \u2026 schedule is at ~~the~~ location level.*** `ORGANIZATION` - The schedule is at organization level.**"
+    },
+    {
+     "where": "schema `SelectiveForwardCallCriteria`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `SelectiveRejectCriteria`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `SequentialRingCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "This indicates the \u2026 `GROUP` - The ~~Schedule specified~~ **schedule** is ~~of~~ **associated** ~~`GROUP`~~ **with** ~~level.~~ **a location. * `ORGANIZATION` - The schedule is associated with an organization.**"
+    },
+    {
+     "where": "schema `SequentialRingCriteriaGet`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `SequentialRingCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "This indicates the \u2026 `GROUP` - The ~~Schedule specified~~ **schedule** is ~~of~~ **associated** ~~`GROUP`~~ **with** ~~level.~~ **a location. * `ORGANIZATION` - The schedule is associated with an organization.**"
+    },
+    {
+     "where": "schema `SequentialRingCriteriaPatch`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `SequentialRingCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "This indicates the \u2026 `GROUP` - The ~~Schedule specified~~ **schedule** is ~~of~~ **associated** ~~`GROUP`~~ **with** ~~level.~~ **a location. * `ORGANIZATION` - The schedule is associated with an organization.**"
+    },
+    {
+     "where": "schema `SequentialRingCriteriaPost`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `SequentialRingCriteriaPut`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule is at~~the~~ user level. * \u2026 schedule is at ~~the~~ location level.*** `ORGANIZATION` - The schedule is at organization level.**"
+    },
+    {
+     "where": "schema `SequentialRingCriteria`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    },
+    {
+     "where": "schema `SimultaneousRingCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "added",
+     "snippet": "Scope of the associated schedule."
+    },
+    {
+     "where": "schema `SimultaneousRingCriteria`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the~~location's~~ schedule which determines \u2026 is in effect."
+    }
+   ],
+   "descriptions_total": 118,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

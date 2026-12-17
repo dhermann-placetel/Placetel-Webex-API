@@ -1,0 +1,80 @@
+{
+ "upstream_commit": "5255406e78c10462942fefa608976807e0ca676b",
+ "upstream_date": "2026-09-15T08:10:34Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-15 08:10:34 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/5255406e78c10462942fefa608976807e0ca676b",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/config/premisePstn/trunks/actions/validate/invoke",
+     "summary": "Validate a Trunk"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [
+    {
+     "endpoint": "POST /telephony/config/premisePstn/trunks/actions/fqdnValidation/invoke",
+     "summary": "Validate Local Gateway FQDN and Domain for a Trunk",
+     "text": "endpoint deprecated"
+    }
+   ],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /cdr_feed",
+     "text": "added the optional property `items/items/Answer reason` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /cdr_stream",
+     "text": "added the optional property `items/items/Answer reason` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/premisePstn/trunks",
+     "text": "added the new optional request property `peerIdentity`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}",
+     "text": "added the optional property `peerIdentity` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/config/premisePstn/trunks/actions/fqdnValidation/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "****Deprecated**: Use [Validate a Trunk](#/Call%20Routing/Validate%20a%20Trunk) instead.** Validate Local Gateway \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "schema `CDR`",
+     "location": "field `Answer reason` description",
+     "kind": "added",
+     "snippet": "Specifies how the call was answered. This field displays Auto Answer when the Auto-Answer feature handles the call. For manually answered calls, the value is N/A."
+    },
+    {
+     "where": "schema `TrunkGet`",
+     "location": "field `peerIdentity` description",
+     "kind": "added",
+     "snippet": "Peer identity for certificate-based trunks. Used for TLS peer verification."
+    },
+    {
+     "where": "schema `TrunkPost`",
+     "location": "field `peerIdentity` description",
+     "kind": "added",
+     "snippet": "Peer identity for certificate-based trunks. Used for TLS peer verification."
+    }
+   ],
+   "descriptions_total": 4,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,423 @@
+{
+ "upstream_commit": "f81775277c3b2785f8f58c696d433590c5145d10",
+ "upstream_date": "2026-06-23T12:55:47Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-06-23 12:55:46 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/f81775277c3b2785f8f58c696d433590c5145d10",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/availability",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/clusters/{clusterId}/availability",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/nodes/{nodeId}/alarms",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/nodes/{nodeId}/alarms",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/nodes/{nodeId}/resourceUsage",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/nodes/{nodeId}/resourceUsage",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/organizations/{organizationId}",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/organizations/{organizationId}",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/organizations/{organizationId}/clusters",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/organizations/{organizationId}/clusters",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/organizations/{organizationId}/database",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/organizations/{organizationId}/database",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/organizations/{organizationId}/tenants",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/organizations/{organizationId}/tenants",
+     "text": "API tag `HDS` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /hds/testResults/nodes/{nodeId}/networkTest",
+     "text": "API tag `Hybrid Data Security` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /hds/testResults/nodes/{nodeId}/networkTest",
+     "text": "API tag `HDS` removed"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /hds/clusters/{clusterId}/availability`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get the availability details for an ~~HDS~~ **Hybrid Data Security** cluster, where each \u2026 organization details API](</docs/api/v1/hds/get-organization-details>)"
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}/availability`",
+     "location": "parameter `clusterId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** cluster."
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}/availability`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get availability details for ~~HDS~~ **Hybrid Data Security** cluster"
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}/nodes`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a list \u2026 for a specific ~~HDS~~ **Hybrid Data Security** cluster, including availability, \u2026 clusters for an ~~HDS~~ **Hybrid Data Security** organization API](</docs/api/v1/hds/list-hds-organization-clusters>)"
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}/nodes`",
+     "location": "parameter `clusterId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** cluster."
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}/nodes`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "List nodes for an ~~HDS~~ **Hybrid Data Security** cluster"
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details for a specific ~~HDS~~ **Hybrid Data Security** cluster, such as \u2026 upgrade schedule, and ~~HDS~~ **Hybrid Data Security** nodes in the \u2026 organization details API](</docs/api/v1/hds/get-organization-details>)"
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}`",
+     "location": "parameter `clusterId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** cluster."
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}/alarms`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Returns the alarm details for a single ~~HDS~~ **Hybrid Data Security** node for the \u2026 nodes for an ~~HDS~~ **Hybrid Data Security** cluster API](</docs/api/v1/hds/list-hds-cluster-nodes>)"
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}/alarms`",
+     "location": "parameter `nodeId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}/alarms`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get alarms for an ~~HDS~~ **Hybrid Data Security** node"
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}/resourceUsage`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve CPU, memory, \u2026 for a specific ~~HDS~~ **Hybrid Data Security** node over the \u2026 nodes for an ~~HDS~~ **Hybrid Data Security** cluster API](</docs/api/v1/hds/list-hds-cluster-nodes>)"
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}/resourceUsage`",
+     "location": "parameter `nodeId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}/resourceUsage`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get resource usage for an ~~HDS~~ **Hybrid Data Security** node"
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details for a specific ~~HDS~~ **Hybrid Data Security** node, such as \u2026 cluster details API](</docs/api/v1/hds/get-cluster-details>)"
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}`",
+     "location": "parameter `nodeId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** node"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/clusters`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a list \u2026 for a specific ~~HDS~~ **Hybrid Data Security** organization, including cluster \u2026 the [Organizations API](</docs/api/v1/organizations/list-organizations>)"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/clusters`",
+     "location": "parameter `organizationId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** organization."
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/clusters`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "List clusters for an ~~HDS~~ **Hybrid Data Security** organization"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/database`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details of database information for an ~~HDS~~ **Hybrid Data Security** organization, such as \u2026 the [Organizations API](</docs/api/v1/organizations/list-organizations>)"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/database`",
+     "location": "parameter `organizationId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** organization"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/database`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get database details for the ~~HDS~~ **Hybrid Data Security** organization"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/tenants`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details of Multi-Tenant ~~HDS~~ **Hybrid Data Security** organization such as \u2026 the [Organizations API](</docs/api/v1/organizations/list-organizations>)"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/tenants`",
+     "location": "parameter `organizationId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** organization."
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/tenants`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get Multi-Tenant ~~HDS~~ **Hybrid Data Security** organization details"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details for an ~~HDS~~ **Hybrid Data Security** organization, such as \u2026 the [Organizations API](</docs/api/v1/organizations/list-organizations>)"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}`",
+     "location": "parameter `organizationId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** organization."
+    },
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get the latest \u2026 for a single ~~HDS~~ **Hybrid Data Security** node. The test \u2026 cluster details API](</docs/api/v1/hds/get-cluster-details>)"
+    },
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "parameter `nodeId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique ID of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get test results for ~~HDS~~ **Hybrid Data Security** node"
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `context.hostIP` description",
+     "kind": "changed",
+     "snippet": "IP address of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `context.hostName` description",
+     "kind": "changed",
+     "snippet": "Hostname of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeAlarmsResponse`",
+     "location": "field `context.host` description",
+     "kind": "changed",
+     "snippet": "Host name or IP of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `availabilityDetails` description",
+     "kind": "changed",
+     "snippet": "Availability and health details of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `availabilityDetails.hdsHealthStatus` description",
+     "kind": "changed",
+     "snippet": "Health status of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `availabilityDetails.hdsUnhealthyReasons` description",
+     "kind": "changed",
+     "snippet": "List of reasons \u2026 status of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `availabilityDetails.nodeAvailability` description",
+     "kind": "changed",
+     "snippet": "Current availability of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `host` description",
+     "kind": "changed",
+     "snippet": "Host Name or Host IP of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `ntpSync` description",
+     "kind": "changed",
+     "snippet": "NTP sync status of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `ovaBuildType` description",
+     "kind": "changed",
+     "snippet": "Build type of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `ovaDeploymentType` description",
+     "kind": "changed",
+     "snippet": "Deployment type of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `proxyStatus` description",
+     "kind": "changed",
+     "snippet": "Current proxy status of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `proxyType` description",
+     "kind": "changed",
+     "snippet": "Proxy type used by the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `releaseVersion` description",
+     "kind": "changed",
+     "snippet": "The release version of the ~~HDS~~ **Hybrid Data Security** node."
+    },
+    {
+     "where": "schema `nodeResourceUsageResponse`",
+     "location": "field `context.host` description",
+     "kind": "changed",
+     "snippet": "Host name or IP address of the ~~HDS~~ **Hybrid Data Security** node."
+    }
+   ],
+   "descriptions_total": 45,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

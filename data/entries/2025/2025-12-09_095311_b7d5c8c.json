@@ -1,0 +1,417 @@
+{
+ "upstream_commit": "b7d5c8c2d8d691014a72ab05eb2bb7a367a39fa4",
+ "upstream_date": "2025-12-09T09:53:11Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-09 09:53:11 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b7d5c8c2d8d691014a72ab05eb2bb7a367a39fa4",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/outgoingPermission",
+     "text": "removed the request property `callingPermissions/items/isCallTypeRestrictionEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "API operation id `Retrieve_A_Persons_Application_Services_Settings_New` removed and replaced with `getPersonsAppServicesSettingsNew`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /people/{personId}/features/callerId",
+     "text": "removed the `undefined` enum value from the `types/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/callCaptions",
+     "text": "API operation id `Get my call captions settings` removed and replaced with `getMyCallCaptionsSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/primary/availableNumbers",
+     "text": "API operation id `Get Person Primary Available Phone Numbers` removed and replaced with `getPersonPrimaryAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/agent/availableCallerIds",
+     "text": "API operation id `Retrieve Agent's List of Available Caller IDs` removed and replaced with `retrieveAgentsListOfAvailableCallerIDs`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/agent/callerId",
+     "text": "API operation id `Retrieve Agent's Caller ID Information` removed and replaced with `retrieveAgentsCallerIDInformation`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "API operation id `Search_Shared_Line_Appearance_Members_New` removed and replaced with `searchSharedLineAppearanceMembersNew`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/members",
+     "text": "API operation id `Get_Shared_Line_Appearance_Members_New` removed and replaced with `getSharedLineAppearanceMembersNew`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/members",
+     "text": "API operation id `Put_Shared_Line_Appearance_Members_New` removed and replaced with `putSharedLineAppearanceMembersNew`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "API operation id `Search Shared-Line Appearance Members` removed and replaced with `searchSharedLineAppearanceMembers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "API operation id `Get Shared-Line Appearance Members` removed and replaced with `getSharedLineAppearanceMembers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "API operation id `Put Shared-Line Appearance Members` removed and replaced with `modifySharedLineAppearanceMembers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/callCaptions",
+     "text": "API operation id `Get_User_Call_Captions_Settings` removed and replaced with `getUserCallCaptionsSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/callCaptions",
+     "text": "API operation id `Update_User_Call_Captions_Settings` removed and replaced with `modifyUserCallCaptionsSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "API operation id `Get Person Call Forward Available Phone Numbers` removed and replaced with `getPersonCallForwardAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/faxMessage/availableNumbers",
+     "text": "API operation id `Get Person Fax Message Available Phone Numbers` removed and replaced with `getPersonFaxMessageAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/features/callBridge",
+     "text": "API operation id `Read Call Bridge Settings for a Person` removed and replaced with `readCallBridgeSettingsPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/callBridge",
+     "text": "API operation id `Configure Call Bridge Settings for a Person` removed and replaced with `configureCallBridgeSettingsPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "API operation id `Get Personal Assistant` removed and replaced with `getPersonalAssistant`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "API operation id `Update Personal Assistant` removed and replaced with `modifyPersonalAssistant`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "API operation id `Retrieve the List of Available Features` removed and replaced with `getListOfAvailableFeatures`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/features",
+     "text": "API operation id `Retrieve the List of Features Assigned to a User for Mode Management` removed and replaced with `getListOfFeaturesAssignedToAUserModeManagement`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/modeManagement/features",
+     "text": "API operation id `Assign a List of Features to a User for Mode Management` removed and replaced with `assignListOfFeaturesToAUserModeManagement`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/numbers",
+     "text": "API operation id `Assign or Unassign numbers to a person` removed and replaced with `assignOrUnassignNumbersToAPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "API operation id `Delete all Digit Patterns for a Person` removed and replaced with `deleteAllDigitPatternsPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "API operation id `Delete a Digit Pattern for a Person` removed and replaced with `deleteADigitPatternPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "API operation id `Retrieve Digit Pattern Details for a Person` removed and replaced with `retrieveDigitPatternDetailsPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "API operation id `Get Preferred Answer Endpoint` removed and replaced with `getPreferredAnswerEndpoint`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/secondary/availableNumbers",
+     "text": "API operation id `Get Person Secondary Available Phone Numbers` removed and replaced with `getPersonSecondaryAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveForward/criteria",
+     "text": "API operation id `Create a Criteria to the User\u2019s Selective Call Forwarding Service` removed and replaced with `createCriteriaToUserSelectiveCallForwardingService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/settings/msTeams",
+     "text": "API operation id `Retrieve a Person's MS Teams Settings` removed and replaced with `getPersonMSTeamsSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/settings/msTeams",
+     "text": "API operation id `Configure a Person's MS Teams Setting` removed and replaced with `configurePersonMSTeamsSetting`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "removed the `undefined` enum value from the `types/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/doNotDisturb",
+     "text": "API operation id `Get VirtualLine DoNotDisturb` removed and replaced with `Get Virtual Line DoNotDisturb`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/voiceMessages",
+     "text": "API operation id `List Messages` removed and replaced with `listMessages`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/voiceMessages/markAsRead",
+     "text": "API operation id `Mark As Read` removed and replaced with `markAsRead`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/voiceMessages/markAsUnread",
+     "text": "API operation id `Mark As Unread` removed and replaced with `markAsUnread`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/voiceMessages/summary",
+     "text": "API operation id `Get Message Summary` removed and replaced with `getMessageSummary`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/voiceMessages/{messageId}",
+     "text": "API operation id `Delete Message` removed and replaced with `deleteMessage`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/config/jobs/person/moveLocation`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad ~~Request~~ **Request: The request was invalid or cannot be otherwise served. An accompanying error message will explain further.**"
+    },
+    {
+     "where": "`PUT /telephony/config/workspaces/{workspaceId}/features/callRecordings`",
+     "location": "response 409 description",
+     "kind": "changed",
+     "snippet": "~~Conflict~~ **Conflict: The request could not be processed because it conflicts with some established rule of the system. For example, a person may not be added to a room more than once.**"
+    },
+    {
+     "where": "schema `CallInterceptInfo`",
+     "location": "field `outgoing.transferEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`, ~~when~~ **allows** ~~the virtual line attempts to make an outbound call, a system default message is played~~ **transfer** and**forwarding for** the call ~~is made to the destination phone number~~ **type.**"
+    },
+    {
+     "where": "schema `CallInterceptPut`",
+     "location": "field `outgoing.transferEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`, ~~when~~ **allows** ~~the virtual line attempts to make an outbound call, a system default message is played~~ **transfer** and**forwarding for** the call ~~is made to the destination phone number~~ **type.**"
+    },
+    {
+     "where": "schema `CallingPermissionObject`",
+     "location": "field `isCallTypeRestrictionEnabled` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates** ~~`true`, indicates~~ **if** the~~call~~ restriction is ~~enabled~~ **enforced by the system** for the ~~specific~~ **corresponding** call ~~type.~~ **type and cannot be changed. For example, certain call types (such as `INTERNATIONAL`) may be permanently blocked and this field will be `true` to reflect that the restriction is system-controlled and not editable.**"
+    },
+    {
+     "where": "schema `CallingPermissionObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`, allows ~~a person to~~ transfer ~~or~~ **and** ~~forward~~ **forwarding** ~~internal~~ **for** ~~calls.~~ **the call type.**"
+    },
+    {
+     "where": "schema `CallingPermission`",
+     "location": "field `isCallTypeRestrictionEnabled` description",
+     "kind": "changed",
+     "snippet": "~~The~~ **Indicates** ~~call~~ **if the** restriction is ~~enabled~~ **enforced by the system** for the ~~specific~~ **corresponding** call ~~type.~~ **type and cannot be changed. For example, certain call types (such as `INTERNATIONAL`) may be permanently blocked and this field will be `true` to reflect that the restriction is system-controlled and not editable.**"
+    },
+    {
+     "where": "schema `CallingPermission`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`, allows ~~a place to~~ transfer ~~or~~ **and** ~~forward~~ **forwarding** ~~internal~~ **for** ~~calls.~~ **the call type.**"
+    },
+    {
+     "where": "schema `GetLocationInterceptObject`",
+     "location": "field `outgoing.transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Enable/disable~~ **If** ~~to~~ **`true`,** ~~route~~ **allows** ~~all~~ **transfer** ~~outbound~~ **and** ~~calls~~ **forwarding** ~~to~~ **for** ~~phone~~ **the** ~~number.~~ **call type.**"
+    },
+    {
+     "where": "schema `InterceptOutGoingGet`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`, ~~when~~ **allows** ~~the person attempts to make an outbound call, a system default message is played~~ **transfer** and**forwarding for** the call ~~is made to the destination phone number.~~ **type.**"
+    },
+    {
+     "where": "schema `InterceptOutGoingPatch`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`, ~~when~~ **allows** ~~the person attempts to make an outbound call, a system default message is played~~ **transfer** and**forwarding for** the call ~~is made to the destination phone number.~~ **type.**"
+    },
+    {
+     "where": "schema `LocationDigitPatternObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Option~~ **If** ~~to~~ **`true`,** ~~allow or disallow~~ **allows** transfer ~~of~~ **and** ~~calls.~~ **forwarding for the call type.**"
+    },
+    {
+     "where": "schema `LocationOutgoingPermissionDigitPatternPatchObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Option~~ **If** ~~to~~ **`true`,** ~~allow or disallow~~ **allows** transfer ~~of~~ **and** ~~calls.~~ **forwarding for the call type.**"
+    },
+    {
+     "where": "schema `LocationOutgoingPermissionDigitPatternPostObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Option~~ **If** ~~to~~ **`true`,** ~~allow or disallow~~ **allows** transfer ~~of~~ **and** ~~calls.~~ **forwarding for the call type.**"
+    },
+    {
+     "where": "schema `ModifyCallingPermission`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Calling~~ **If** ~~Permission~~ **`true`, allows transfer and forwarding** for **the** call ~~type enable status.~~ **type.**"
+    },
+    {
+     "where": "schema `OutgoingCallingPermissionsSettingGet`",
+     "location": "field `callingPermissions[].isCallTypeRestrictionEnabled` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates** ~~`true`, indicates~~ **if** the~~call~~ restriction is ~~enabled~~ **enforced by the system** for the ~~specific~~ **corresponding** call ~~type.~~ **type and cannot be changed. For example, certain call types (such as `INTERNATIONAL`) may be permanently blocked and this field will be `true` to reflect that the restriction is system-controlled and not editable.**"
+    },
+    {
+     "where": "schema `OutgoingCallingPermissionsSettingGet`",
+     "location": "field `callingPermissions[].transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Allow~~ **If** ~~the~~ **`true`,** ~~virtual line to~~ **allows** transfer ~~or~~ **and** ~~forward~~ **forwarding** ~~a call of~~ **for** the~~specified~~ call type."
+    },
+    {
+     "where": "schema `PersonalAssistantGet`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Toggle~~ **If `true`, allows transfer and forwarding for** the ~~option~~ **call** ~~to transfer to another number.~~ **type.**"
+    },
+    {
+     "where": "schema `PersonalAssistantPatch`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Toggle~~ **If `true`, allows transfer and forwarding for** the ~~option~~ **call** ~~to transfer to another number.~~ **type.**"
+    },
+    {
+     "where": "schema `PutLocationInterceptObject`",
+     "location": "field `outgoing.transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Set~~ **If** ~~to~~ **`true`,** ~~`true`~~ **allows** ~~to~~ **transfer** ~~route~~ **and** ~~all~~ **forwarding** ~~outbound~~ **for** ~~calls~~ **the** ~~to~~ **call** ~~phone number.~~ **type.**"
+    },
+    {
+     "where": "schema `UserDigitPatternObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Option~~ **If** ~~to~~ **`true`,** ~~allow or disallow~~ **allows** transfer ~~of~~ **and** ~~calls.~~ **forwarding for the call type.**"
+    },
+    {
+     "where": "schema `UserOutgoingPermissionDigitPatternPatchObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Option~~ **If** ~~to~~ **`true`,** ~~allow or disallow~~ **allows** transfer ~~of~~ **and** ~~calls.~~ **forwarding for the call type.**"
+    },
+    {
+     "where": "schema `UserOutgoingPermissionDigitPatternPostObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Option~~ **If** ~~to~~ **`true`,** ~~allow or disallow~~ **allows** transfer ~~of~~ **and** ~~calls.~~ **forwarding for the call type.**"
+    },
+    {
+     "where": "schema `WorkspaceDigitPatternObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Option~~ **If** ~~to~~ **`true`,** ~~allow or disallow~~ **allows** transfer ~~of~~ **and** ~~calls.~~ **forwarding for the call type.**"
+    },
+    {
+     "where": "schema `WorkspaceOutgoingPermissionDigitPatternPatchObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Option~~ **If** ~~to~~ **`true`,** ~~allow or disallow~~ **allows** transfer ~~of~~ **and** ~~calls.~~ **forwarding for the call type.**"
+    },
+    {
+     "where": "schema `WorkspaceOutgoingPermissionDigitPatternPostObject`",
+     "location": "field `transferEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Option~~ **If** ~~to~~ **`true`,** ~~allow or disallow~~ **allows** transfer ~~of~~ **and** ~~calls.~~ **forwarding for the call type.**"
+    }
+   ],
+   "descriptions_total": 26,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

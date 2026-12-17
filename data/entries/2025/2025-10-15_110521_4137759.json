@@ -1,0 +1,38 @@
+{
+ "upstream_commit": "4137759dc024207621889c115d07ea9bd1b5a145",
+ "upstream_date": "2025-10-15T11:05:21Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-10-15 11:05:21 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/4137759dc024207621889c115d07ea9bd1b5a145",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `CDR`",
+     "location": "field `Answered Elsewhere` description",
+     "kind": "changed",
+     "snippet": "This field is \u2026 terminating CDR when ~~the~~ **an incoming** call is answered \u2026 a different user, ~~service~~ **workspace, virtual line,** or ~~location.~~ **service.** Example: Set to \u2026 Yes, for a **Hunt Group agent's** call ~~forking~~ **when** ~~feature~~ **simultaneous** ~~like~~ **routing** ~~Hunt~~ **is** ~~Group,~~ **in** ~~or~~ **use** ~~Call~~ **and** ~~Queue~~ **another** ~~where~~ **age** \u2026"
+    },
+    {
+     "where": "schema `CDR`",
+     "location": "field `Original Called Party UUID` description",
+     "kind": "changed",
+     "snippet": "When the call \u2026 might be a ~~user~~ **user, service, workspace,** or ~~service~~ **virtual** ~~that's~~ **line that\u2019s** accountable for the \u2026 associated with a ~~user~~ **user, service, workspace,** or ~~service.~~ **virtual line.**"
+    },
+    {
+     "where": "schema `CDR`",
+     "location": "field `Recall Type` description",
+     "kind": "changed",
+     "snippet": "~~When~~ **This** ~~Recall Type = call park, it~~ **field** indicates that the ~~parked~~ call is~~retrieved and presented to the user that originally parked the call or an alternate recall user. The field is only set for~~ a call park **recall. A call park** recall ~~scenario~~ **occurs** when ~~the~~ **a** parked call ~~isn\u2019t~~ **is not** retrieved within the provisioned recall time.**In such ca** \u2026"
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

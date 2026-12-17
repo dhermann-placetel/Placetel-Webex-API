@@ -1,0 +1,269 @@
+{
+ "upstream_commit": "9c8247ac310e65df0f709b8a6664714fead87586",
+ "upstream_date": "2025-10-13T16:45:02Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-10-13 16:45:02 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/9c8247ac310e65df0f709b8a6664714fead87586",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/me/location/assignedNumbers",
+     "summary": "Get Available Numbers for User's Location"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/locations/schedules/{scheduleType}/{scheduleId}",
+     "summary": "Get User's Location Level Schedule"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/schedules",
+     "summary": "Get User (and Location) Schedules"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/schedules",
+     "summary": "Add a User level Schedule for Call Settings"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}",
+     "summary": "Delete a User Schedule"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}",
+     "summary": "Get User Schedule"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}",
+     "summary": "Modify User Schedule"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events",
+     "summary": "Add an event for a User Schedule"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "summary": "Delete User a Schedule Event"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "summary": "Get User Schedule Event"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "summary": "Modify User Schedule Event"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callNotify",
+     "summary": "Get Call Notify Settings for User"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/callNotify",
+     "summary": "Modify Call Notify Settings for User"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/callNotify/criteria",
+     "summary": "Add a Call Notify Criteria"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "summary": "Delete a Call Notify Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "summary": "Get Call Notify Criteria Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "summary": "Modify a Call Notify Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert",
+     "summary": "Get Priority Alert Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert",
+     "summary": "Modify Priority Alert Settings for User"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "summary": "Add a Priority Alert Criteria"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "summary": "Delete a Priority Alert Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "summary": "Get Priority Alert Criteria Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "summary": "Modify Settings for a Priority Alert Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveAccept",
+     "summary": "Get Selective Call Accept Settings for User"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveAccept",
+     "summary": "Modify Selective Call Accept Settings for User"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveAccept/criteria",
+     "summary": "Add User Selective Call Accept Criteria"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "summary": "Delete a Selective Call Accept Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "summary": "Get Selective Call Accept Criteria Settings for User"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "summary": "Modify a Selective Call Accept Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveForward",
+     "summary": "Get Selective Call Forward Settings for User"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveForward",
+     "summary": "Modify Selective Call Forward Settings for User"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveForward/criteria",
+     "summary": "Add a Selective Call Forwarding Criteria"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "summary": "Delete a Selective Call Forwarding Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "summary": "Get Settings for a Selective Call Forwarding Criteria"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "summary": "Modify Settings for a Selective Call Forwarding Criteria"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/people/me/announcementLanguages`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Get** announcement languages for the authenticated user"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/countries/{countryCode}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Get** country-specific telephony configuration requirements"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/bargeIn`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Get** Barge-In Settings"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/executive/callFiltering/criteria`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Create~~ **Add** User Executive Call Filtering Criteria"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/endpoints/{endpointId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My Endpoints Details"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/callerId`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My Caller ID Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/doNotDisturb`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** Do Not Disturb Settings for User"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/executive/assignedAssistants`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My Executive Assigned Assistants"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/executive/assistant`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My Executive Assistant Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** User Executive Call Filtering Criteria Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/executive/callFiltering`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** User Executive Call Filtering Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/personalAssistant`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My Personal Assistant"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callForwarding`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My Secondary Line Owner's Call Forwarding Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/callerId`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My Secondary Line Owner Caller ID Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/selectedCallerId`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My Secondary Line \u2026 Caller ID Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/voicemail`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My Secondary Line Owner's Voicemail Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/singleNumberReach`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** User's Single Number Reach Settings"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/webexGoOverride`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Update~~ **Modify** My WebexGoOverride Settings"
+    }
+   ],
+   "descriptions_total": 18,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

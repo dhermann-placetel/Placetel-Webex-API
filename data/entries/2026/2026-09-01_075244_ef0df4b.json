@@ -1,0 +1,729 @@
+{
+ "upstream_commit": "ef0df4b1dc392d7b235aa19c933e293fd0186a17",
+ "upstream_date": "2026-09-01T07:52:44Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-01 07:52:44 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ef0df4b1dc392d7b235aa19c933e293fd0186a17",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "the response property `hasCxEssentials` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/queues",
+     "text": "the response property `queues/items/hasCxEssentials` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/queues/agents/{id}",
+     "text": "the response property `queues/items/routingPrefix` became optional for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `CallQueueAudioFilesObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `CallQueueQueueSettingsGetObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `CreateCallQueueObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `GetCallQueueCallPolicyObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `GetCallQueueObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `GetPersonPlaceObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ListCallQueueObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PostCallQueueCallPolicyObject`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "added the new optional request property `allowCallWaitingForAgentsEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `agents/items/esn` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `agents/items/hasCxEssentials` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `agents/items/joinEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `agents/items/location` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `agents/items/routingPrefix` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `agents/items/skillLevel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `allowAgentJoinEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `callPolicies/routingType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `callingLineIdPhoneNumber` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `callingLineIdPolicy` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `esn` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `phoneNumberForOutgoingCallsEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/callOfferToneEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/comfortMessage` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/comfortMessageBypass` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/mohMessage` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/playToneToAgentForBargeInEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/playToneToAgentForSilentMonitoringEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/playToneToAgentForSupervisorCoachingEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/useEnterprisePlayToneToAgentSettingsEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/waitMessage` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/welcomeMessage` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `queueSettings/whisperMessage` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `routingPrefix` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `tollFreeNumber` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "removed the optional property `queueSettings/callOfferToneEnabled `true`` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the required property `agents/items/type` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/queues",
+     "text": "added the optional property `queues/items/esn` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/queues",
+     "text": "added the optional property `queues/items/routingPrefix` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/queues",
+     "text": "added the optional property `queues/items/tollFreeNumber` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/queues/agents/{id}",
+     "text": "added the optional property `agent/agentACDState` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/queues/agents/{id}",
+     "text": "added the optional property `agent/routingPrefix` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/queues/agents/{id}",
+     "text": "added the optional property `queues/items/esn` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/queues/agents/{id}",
+     "text": "added the optional property `queues/items/extension` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `callOfferToneEnabled` description",
+     "kind": "added",
+     "snippet": "Play ringing tone to callers when their call is set to an available agent."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `callOfferToneEnabled `true`` description",
+     "kind": "removed",
+     "snippet": "Play ringing tone to callers when their call is set to an available agent."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessage` description",
+     "kind": "added",
+     "snippet": "Play a message after the welcome message and before hold music. This is typically a `CUSTOM` announcement that plays information, such as current promotions or information about products and services."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessage.audioAnnouncementFiles` description",
+     "kind": "added",
+     "snippet": "Array of announcement files to be played as `comfortMessage` greetings. These files are from the list of announcement files associated with this call queue. For `CUSTOM` announcement, a minimum of 1 file is mandatory, and the maximum is 4."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessage.enabled` description",
+     "kind": "added",
+     "snippet": "If enabled play periodic comfort message."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessage.greeting` description",
+     "kind": "added",
+     "snippet": "Indicates how to handle new calls when the queue is full. * `CUSTOM` - Play the custom announcement specified by the `fileName` field. * `DEFAULT` - Play default announcement."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessage.timeBetweenMessages` description",
+     "kind": "added",
+     "snippet": "The interval in seconds between each repetition of the comfort message played to queued users. The minimum time is 10 seconds.The maximum time is 600 seconds."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessageBypass` description",
+     "kind": "added",
+     "snippet": "Play a shorter comfort message instead of the usual Comfort or Music On Hold announcement to all the calls that should be answered quickly. This feature prevents a caller from hearing a short portion of the standard comfort message that abruptly ends when they are connected to an agent."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessageBypass.audioAnnouncementFiles` description",
+     "kind": "added",
+     "snippet": "Array of announcement files to be played as `comfortMessageBypass` greetings. These files are from the list of announcements files associated with this call queue. For `CUSTOM` announcement, a minimum of 1 file is mandatory, and the maximum is 4."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessageBypass.callWaitingAgeThreshold` description",
+     "kind": "added",
+     "snippet": "The interval in seconds between each repetition of the comfort bypass message played to queued users. The minimum time is 1 seconds. The maximum time is 120 seconds."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessageBypass.enabled` description",
+     "kind": "added",
+     "snippet": "If enabled play comfort bypass message."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `comfortMessageBypass.greeting` description",
+     "kind": "added",
+     "snippet": "Indicates how to handle new calls when the queue is full. * `CUSTOM` - Play the custom announcement specified by the `fileName` field. * `DEFAULT` - Play default announcement."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `mohMessage` description",
+     "kind": "added",
+     "snippet": "Play music after the comforting message in a repetitive loop."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `mohMessage.alternateSource.audioAnnouncementFiles` description",
+     "kind": "added",
+     "snippet": "Array of announcement files to be played as `mohMessage` greetings. These files are from the list of announcement files associated with this call queue. For `CUSTOM` announcement, a minimum of 1 file is mandatory, and the maximum is 4."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `mohMessage.alternateSource.enabled` description",
+     "kind": "added",
+     "snippet": "Enable media on hold for queued calls."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `mohMessage.alternateSource.greeting` description",
+     "kind": "added",
+     "snippet": "Indicates how to handle new calls when the queue is full. * `CUSTOM` - Play the custom announcement specified by the `fileName` field. * `DEFAULT` - Play default announcement."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `mohMessage.normalSource.audioAnnouncementFiles` description",
+     "kind": "added",
+     "snippet": "Array of announcement files to be played as `mohMessage` greetings. These files are from the list of announcement files associated with this call queue. For `CUSTOM` announcement, a minimum of 1 file is mandatory, and the maximum is 4."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `mohMessage.normalSource.enabled` description",
+     "kind": "added",
+     "snippet": "Enable media on hold for queued calls."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `mohMessage.normalSource.greeting` description",
+     "kind": "added",
+     "snippet": "Indicates how to handle new calls when the queue is full. * `CUSTOM` - Play the custom announcement specified by the `fileName` field. * `DEFAULT` - Play default announcement."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `playToneToAgentForBargeInEnabled` description",
+     "kind": "added",
+     "snippet": "Queue-specific setting that plays a tone to agents when a supervisor joins an active call using barge in. Applies only when `useEnterprisePlayToneToAgentSettingsEnabled` is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `playToneToAgentForSilentMonitoringEnabled` description",
+     "kind": "added",
+     "snippet": "Queue-specific setting that plays a tone to agents when a supervisor monitors their active call without joining. Applies only when `useEnterprisePlayToneToAgentSettingsEnabled` is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `playToneToAgentForSupervisorCoachingEnabled` description",
+     "kind": "added",
+     "snippet": "Queue-specific setting that plays a tone to agents when a supervisor coaches an agent during an active call. Applies only when `useEnterprisePlayToneToAgentSettingsEnabled` is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `useEnterprisePlayToneToAgentSettingsEnabled` description",
+     "kind": "added",
+     "snippet": "When `true`, the call queue uses the organization-level play tone settings and ignores the queue-level `playToneToAgent*` values. When `false`, the queue-level `playToneToAgent*` values are used."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage` description",
+     "kind": "added",
+     "snippet": "Notify the caller with either their estimated wait time or position in the queue. If this option is enabled, it plays after the welcome message and before the comfort message. By default, it is not enabled."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.callbackOptionEnabled` description",
+     "kind": "added",
+     "snippet": "Callback options enabled/disabled. Default value is false."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.defaultHandlingTime` description",
+     "kind": "added",
+     "snippet": "The default number of call handling minutes. The minimum time is 1 minutes, The maximum time is 100 minutes."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.enabled` description",
+     "kind": "added",
+     "snippet": "If enabled play Wait Message."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.estimatedWaitingTime` description",
+     "kind": "added",
+     "snippet": "The number of estimated waiting times in seconds. The minimum time is 10 seconds. The maximum time is 600 seconds."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.handlingTime` description",
+     "kind": "added",
+     "snippet": "The number of minutes for which the estimated wait is played. The minimum time is 10 minutes. The maximum time is 100 minutes."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.highVolumeMessageEnabled` description",
+     "kind": "added",
+     "snippet": "Play time / Play position High Volume."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.internationalCallbackEnabled` description",
+     "kind": "added",
+     "snippet": "The international numbers for callback is enabled/disabled. The default value is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.minimumEstimatedCallbackTime` description",
+     "kind": "added",
+     "snippet": "The minimum estimated callback times in minutes. The default value is 30."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.playUpdatedEstimatedWaitMessage` description",
+     "kind": "added",
+     "snippet": "Play updated estimated wait message."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.queuePosition` description",
+     "kind": "added",
+     "snippet": "The number of the position for which the estimated wait is played. The minimum positions are 10, The maximum positions are 100."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `waitMessage.waitMode` description",
+     "kind": "added",
+     "snippet": "Estimated wait message operating mode. Supported values `TIME` and `POSITION`. * `TIME` - Announce the waiting time. * `POSITION` - Announce queue position."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `welcomeMessage` description",
+     "kind": "added",
+     "snippet": "Play a message when callers first reach the queue. For example, \u201cThank you for calling. An agent will be with you shortly.\u201d It can be set as mandatory. If the mandatory option is not selected and a caller reaches the call queue while there is an available agent, the caller will not hear this announcement and is transferred to an agent. The welcome message feature is enabled by default."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `welcomeMessage.alwaysEnabled` description",
+     "kind": "added",
+     "snippet": "Mandatory entrance message. The default value is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `welcomeMessage.audioAnnouncementFiles` description",
+     "kind": "added",
+     "snippet": "Array of announcement files to be played as `welcomeMessage` greetings. These files are from the list of announcement files associated with this call queue. For `CUSTOM` announcement, a minimum of 1 file is mandatory, and the maximum is 4."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `welcomeMessage.enabled` description",
+     "kind": "added",
+     "snippet": "If enabled play entrance message. The default value is `true`."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `welcomeMessage.greeting` description",
+     "kind": "added",
+     "snippet": "Indicates how to handle new calls when the queue is full. * `CUSTOM` - Play the custom announcement specified by the `fileName` field. * `DEFAULT` - Play default announcement."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `whisperMessage` description",
+     "kind": "added",
+     "snippet": "Play a message to the agent immediately before the incoming call is connected. The message typically announces the identity of the call queue from which the call is coming."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `whisperMessage.audioAnnouncementFiles` description",
+     "kind": "added",
+     "snippet": "Array of announcement files to be played as `whisperMessage` greetings. These files are from the list of announcement files associated with this call queue. For `CUSTOM` announcement, a minimum of 1 file is mandatory, and the maximum is 4."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `whisperMessage.enabled` description",
+     "kind": "added",
+     "snippet": "If enabled play the Whisper Message."
+    },
+    {
+     "where": "schema `CallQueueQueueEssentialsSettingsObject`",
+     "location": "field `whisperMessage.greeting` description",
+     "kind": "added",
+     "snippet": "Indicates how to handle new calls when the queue is full. * `CUSTOM` - Play the custom announcement specified by the `fileName` field. * `DEFAULT` - Play default announcement."
+    },
+    {
+     "where": "schema `CreateCallQueueEssentialsObject`",
+     "location": "field `allowCallWaitingForAgentsEnabled` description",
+     "kind": "added",
+     "snippet": "Flag to indicate whether call waiting is enabled for agents."
+    },
+    {
+     "where": "schema `GetCallQueueAgentObject`",
+     "location": "field `agent.agentACDState` description",
+     "kind": "added",
+     "snippet": "The Automatic Call Distribution (ACD) state of the call queue agent. * `SIGN_IN` - Agent has signed in. * `SIGN_OUT` - Agent has signed out. * `AVAILABLE` - Agent is available. * `UNAVAILABLE` - Agent is unavailable. * `WRAP_UP` - Agent has wrapped up."
+    },
+    {
+     "where": "schema `GetCallQueueAgentObject`",
+     "location": "field `agent.routingPrefix` description",
+     "kind": "added",
+     "snippet": "Routing prefix of the location of the call queue agent."
+    },
+    {
+     "where": "schema `GetCallQueueAgentObject`",
+     "location": "field `queues[].esn` description",
+     "kind": "added",
+     "snippet": "Routing prefix + extension of the call queue."
+    },
+    {
+     "where": "schema `GetCallQueueAgentObject`",
+     "location": "field `queues[].extension` description",
+     "kind": "added",
+     "snippet": "Primary phone extension of the call queue."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsCallPolicyObject`",
+     "location": "field `routingType` description",
+     "kind": "added",
+     "snippet": "Call routing type to use to dispatch calls to agents."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `agents` description",
+     "kind": "changed",
+     "snippet": "People, ~~including~~ **workspaces** ~~workspaces,~~ **and virtual lines** that are eligible to receive calls."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `allowAgentJoinEnabled` description",
+     "kind": "added",
+     "snippet": "Whether or not to allow agents to join or unjoin a queue."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `callingLineIdPhoneNumber` description",
+     "kind": "added",
+     "snippet": "Calling line ID Phone number which will be shown if CUSTOM is selected."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `callingLineIdPolicy` description",
+     "kind": "added",
+     "snippet": "Which type of Calling Line ID Policy Selected for Call Queue. * `DIRECT_LINE` - Calling Line ID Policy will show the caller's direct line number. * `LOCATION_NUMBER` - Calling Line ID Policy will show the main number for the location. * `CUSTOM` - Calling Line ID Policy will show the value from the `callingLineIdPhoneNumber` field."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `department` description",
+     "kind": "removed",
+     "snippet": "The department information."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `department.id` description",
+     "kind": "removed",
+     "snippet": "Unique identifier of the department."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `department.name` description",
+     "kind": "removed",
+     "snippet": "Name of the department."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `esn` description",
+     "kind": "added",
+     "snippet": "Routing prefix + extension of the call queue."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name to \u2026 queue. Defaults to ~~\".\".~~ **`.`. This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name to \u2026 Defaults to the ~~phone number~~ **`phoneNumber`** if set, otherwise \u2026 call group name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `phoneNumberForOutgoingCallsEnabled` description",
+     "kind": "added",
+     "snippet": "When true, indicates that the agent's configuration allows them to use the queue's Caller ID for outgoing calls."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `routingPrefix` description",
+     "kind": "added",
+     "snippet": "Routing prefix of location."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `tollFreeNumber` description",
+     "kind": "added",
+     "snippet": "Indicate if the number is toll free."
+    },
+    {
+     "where": "schema `GetPersonPlaceVirtualLineCallQueueObject`",
+     "location": "field `esn` description",
+     "kind": "added",
+     "snippet": "Routing prefix + extension of a person, workspace or virtual line."
+    },
+    {
+     "where": "schema `GetPersonPlaceVirtualLineCallQueueObject`",
+     "location": "field `hasCxEssentials` description",
+     "kind": "added",
+     "snippet": "Person has the CX Essentials license."
+    },
+    {
+     "where": "schema `GetPersonPlaceVirtualLineCallQueueObject`",
+     "location": "field `routingPrefix` description",
+     "kind": "added",
+     "snippet": "Routing prefix of location."
+    },
+    {
+     "where": "schema `ListCallQueueEssentialsObject`",
+     "location": "field `department` description",
+     "kind": "removed",
+     "snippet": "The department information."
+    },
+    {
+     "where": "schema `ListCallQueueEssentialsObject`",
+     "location": "field `department.id` description",
+     "kind": "removed",
+     "snippet": "Unique identifier of the department."
+    },
+    {
+     "where": "schema `ListCallQueueEssentialsObject`",
+     "location": "field `department.name` description",
+     "kind": "removed",
+     "snippet": "Name of the department."
+    },
+    {
+     "where": "schema `ListCallQueueEssentialsObject`",
+     "location": "field `esn` description",
+     "kind": "added",
+     "snippet": "Routing prefix + extension of the call queue."
+    },
+    {
+     "where": "schema `ListCallQueueEssentialsObject`",
+     "location": "field `routingPrefix` description",
+     "kind": "added",
+     "snippet": "Routing prefix of location."
+    },
+    {
+     "where": "schema `ListCallQueueEssentialsObject`",
+     "location": "field `tollFreeNumber` description",
+     "kind": "added",
+     "snippet": "Indicate if the number is toll free."
+    }
+   ],
+   "descriptions_total": 72,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

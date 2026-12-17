@@ -1,0 +1,98 @@
+{
+ "upstream_commit": "614f60b3899e08e4eeb52127a5480ac5f4133000",
+ "upstream_date": "2026-08-18T20:25:35Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-08-18 20:25:35 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/614f60b3899e08e4eeb52127a5480ac5f4133000",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/config/supervisors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete~~the~~ Call Queue or Customer Assist Supervisors"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/queues/{queueId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get Details for a Call Queue ~~with~~ **or** Customer Assist**Queue**"
+    },
+    {
+     "where": "`GET /telephony/config/queues/agents/{id}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get Details for ~~a~~ **an Agent for** Call Queue ~~Agent with~~ **or** Customer Assist"
+    },
+    {
+     "where": "`GET /telephony/config/queues/agents`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Read the List of **Agents for** Call Queue ~~Agents with~~ **or** Customer Assist"
+    },
+    {
+     "where": "`GET /telephony/config/queues`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Read the List of Call ~~Queues~~ **Queue** ~~with~~ **or** Customer Assist**Queues**"
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/availableAgents`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "List Available Agents ~~with~~ **for Call Queue or** Customer Assist"
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/availableSupervisors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "List Available Supervisors ~~with~~ **for Call Queue or** Customer Assist"
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/{supervisorId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get Supervisor ~~Detail~~ **Details** ~~with~~ **for Call Queue or** Customer Assist"
+    },
+    {
+     "where": "`GET /telephony/config/supervisors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get List of Supervisors ~~with~~ **for Call Queue or** Customer Assist"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/queues`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Create~~a~~ Call Queue ~~with~~ **or** Customer Assist**Queue**"
+    },
+    {
+     "where": "`POST /telephony/config/supervisors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Create a Supervisor ~~with~~ **for Call Queue or** Customer Assist"
+    },
+    {
+     "where": "`PUT /telephony/config/queues/agents/{id}/settings`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Update an Agent's Settings ~~of~~ **for** One or More Call ~~Queues~~ **Queue** ~~with~~ **or** Customer Assist**Queues**"
+    },
+    {
+     "where": "`PUT /telephony/config/supervisors/{supervisorId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Assign or Unassign Agents to Supervisor ~~with~~ **for Call Queue or** Customer Assist"
+    }
+   ],
+   "descriptions_total": 13,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

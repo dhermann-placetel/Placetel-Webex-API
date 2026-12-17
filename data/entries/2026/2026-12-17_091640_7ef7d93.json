@@ -1,0 +1,678 @@
+{
+ "upstream_commit": "7ef7d9345d7ddb6b5eacfa3be213c463cc93e6be",
+ "upstream_date": "2026-12-17T09:16:40Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-12-17 09:16:40 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/7ef7d9345d7ddb6b5eacfa3be213c463cc93e6be",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `WorkspaceCreationRequest`",
+     "location": "field `dimensions` description",
+     "kind": "added",
+     "snippet": "Physical dimensions of the workspace, in centimeters. `width`, `length` and `height` must all be set.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceCreationRequest`",
+     "location": "field `dimensions.height` description",
+     "kind": "added",
+     "snippet": "Floor to ceiling height, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceCreationRequest`",
+     "location": "field `dimensions.length` description",
+     "kind": "added",
+     "snippet": "Distance from the camera wall to the opposite wall, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceCreationRequest`",
+     "location": "field `dimensions.width` description",
+     "kind": "added",
+     "snippet": "Width of the camera wall, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceCreationRequest`",
+     "location": "field `type` description",
+     "kind": "changed",
+     "snippet": "The type that \u2026 - Individual. * **`trainingRoom` - Classroom-style training. * `auditorium` - Large audience presentations. * `homeOffice` - Workspace in a private home. *** `other` - Unspecified.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceUpdateRequest`",
+     "location": "field `dimensions` description",
+     "kind": "added",
+     "snippet": "Physical dimensions of the workspace, in centimeters. `width`, `length` and `height` must all be set, or all be `null` to remove the dimensions. Omitting `dimensions` leaves them unchanged.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceUpdateRequest`",
+     "location": "field `dimensions.height` description",
+     "kind": "added",
+     "snippet": "Floor to ceiling height, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceUpdateRequest`",
+     "location": "field `dimensions.length` description",
+     "kind": "added",
+     "snippet": "Distance from the camera wall to the opposite wall, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceUpdateRequest`",
+     "location": "field `dimensions.width` description",
+     "kind": "added",
+     "snippet": "Width of the camera wall, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceUpdateRequest`",
+     "location": "field `type` description",
+     "kind": "changed",
+     "snippet": "The type that \u2026 - Individual. * **`trainingRoom` - Classroom-style training. * `auditorium` - Large audience presentations. * `homeOffice` - Workspace in a private home. *** `other` - Unspecified.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `dataSources` description",
+     "kind": "added",
+     "snippet": "Whether each value was set manually by an admin or inferred by AI.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `dataSources.capacity` description",
+     "kind": "added",
+     "snippet": "Whether `capacity` was set manually by an admin or inferred by AI.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `dataSources.dimensions` description",
+     "kind": "added",
+     "snippet": "Whether `dimensions` was set manually by an admin or inferred by AI.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `dataSources.type` description",
+     "kind": "added",
+     "snippet": "Whether `type` was set manually by an admin or inferred by AI.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `dimensions` description",
+     "kind": "added",
+     "snippet": "Physical dimensions of the workspace, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `dimensions.height` description",
+     "kind": "added",
+     "snippet": "Floor to ceiling height, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `dimensions.length` description",
+     "kind": "added",
+     "snippet": "Distance from the camera wall to the opposite wall, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `dimensions.width` description",
+     "kind": "added",
+     "snippet": "Width of the camera wall, in centimeters.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `type` description",
+     "kind": "changed",
+     "snippet": "The workspace type. \u2026 - Individual. * **`trainingRoom` - Classroom-style training. * `auditorium` - Large audience presentations. * `homeOffice` - Workspace in a private home. *** `other` - Unspecified.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 19,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the new `auditorium` enum value to the `items/items/type` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the new `homeOffice` enum value to the `items/items/type` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the new `trainingRoom` enum value to the `items/items/type` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the new `auditorium` enum value to the `type` response property for the response status `201`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the new `homeOffice` enum value to the `type` response property for the response status `201`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the new `trainingRoom` enum value to the `type` response property for the response status `201`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added the new `auditorium` enum value to the `type` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added the new `homeOffice` enum value to the `type` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added the new `trainingRoom` enum value to the `type` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the new `auditorium` enum value to the `type` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the new `homeOffice` enum value to the `type` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the new `trainingRoom` enum value to the `type` response property for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /workspaces",
+     "text": "the `items/items/capabilities` response's property `type` changed from `array<object>` to `any` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "POST /workspaces",
+     "text": "the `capabilities` response's property `type` changed from `array<object>` to `any` for status `201`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "the `capabilities` response's property `type` changed from `array<object>` to `any` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "the `capabilities` response's property `type` changed from `array<object>` to `any` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-enum-value-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the new enum value `auditorium` to the `query` request parameter `type`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-enum-value-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the new enum value `homeOffice` to the `query` request parameter `type`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-enum-value-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the new enum value `trainingRoom` to the `query` request parameter `type`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the optional property `items/items/dataSources` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the optional property `items/items/dimensions` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /workspaces",
+     "text": "added `#/components/schemas/CapabilityMap` to the `items/items/capabilities` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /workspaces",
+     "text": "added the new optional request property `dimensions`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the new `auditorium` enum value to the request property `type`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the new `homeOffice` enum value to the request property `type`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the new `trainingRoom` enum value to the request property `type`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the optional property `dataSources` to the response with the `201` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the optional property `dimensions` to the response with the `201` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "POST /workspaces",
+     "text": "added `#/components/schemas/CapabilityMap` to the `capabilities` response property `allOf` list for the response status `201`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added the optional property `dataSources` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added the optional property `dimensions` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added `#/components/schemas/CapabilityMap` to the `capabilities` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the new optional request property `dimensions`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the new `auditorium` enum value to the request property `type`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the new `homeOffice` enum value to the request property `type`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the new `trainingRoom` enum value to the request property `type`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the optional property `dataSources` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the optional property `dimensions` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added `#/components/schemas/CapabilityMap` to the `capabilities` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`PUT /workspaces/{workspaceId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Updates details for \u2026 `workspaceLocationId`, `floorId`, `supportedDevices`, ~~`calendar`~~ **`calendar`, `calling`** and ~~`calling`~~ **`dimensions`** fields do not \u2026 AI configuration unchanged.",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

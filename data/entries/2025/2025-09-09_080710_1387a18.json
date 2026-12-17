@@ -1,0 +1,26 @@
+{
+ "upstream_commit": "1387a18fab31deb34ec5441e1e5fad46b2c9b7f0",
+ "upstream_date": "2025-09-09T08:07:10Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-09 08:07:10 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/1387a18fab31deb34ec5441e1e5fad46b2c9b7f0",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`DELETE /rooms/{roomId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Deletes a room, \u2026 the room instead. **A Compliance Officer has no special privileges, i.e. they cannot delete rooms they are not part of.** Specify the room \u2026 in the URI."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

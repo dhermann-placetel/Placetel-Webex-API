@@ -1,0 +1,24 @@
+{
+ "upstream_commit": "5d12d45a3720cb68d8875fad30f47cf84198a619",
+ "upstream_date": "2026-01-30T06:01:31Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-30 06:01:31 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/5d12d45a3720cb68d8875fad30f47cf84198a619",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /authorizations/tokenExpiry",
+     "summary": "Get expiration status for a token"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  }
+ ]
+}

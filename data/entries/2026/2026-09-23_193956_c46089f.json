@@ -1,0 +1,390 @@
+{
+ "upstream_commit": "c46089f476d912c13af376feb127816d0bdf9acc",
+ "upstream_date": "2026-09-23T19:39:56Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-23 19:39:56 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/c46089f476d912c13af376feb127816d0bdf9acc",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/calls/members/me/bargeIn",
+     "summary": "Barge In"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/divert",
+     "summary": "Divert"
+    },
+    {
+     "endpoint": "GET /telephony/calls/members/me/history",
+     "summary": "List Call History"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/hold",
+     "summary": "Hold"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/mute",
+     "summary": "Mute"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/park",
+     "summary": "Park"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/pauseRecording",
+     "summary": "Pause Recording"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/pickup",
+     "summary": "Pickup"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/pull",
+     "summary": "Pull"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/push",
+     "summary": "Push"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/reject",
+     "summary": "Reject"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/resume",
+     "summary": "Resume"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/resumeRecording",
+     "summary": "Resume Recording"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/retrieve",
+     "summary": "Retrieve"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/startRecording",
+     "summary": "Start Recording"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/stopRecording",
+     "summary": "Stop Recording"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/transfer",
+     "summary": "Transfer"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/transmitDtmf",
+     "summary": "Transmit DTMF"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/unmute",
+     "summary": "Unmute"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/me/wrapupreasons",
+     "summary": "Set Wrap-up Reasons"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/bargeIn",
+     "summary": "Barge In by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/divert",
+     "summary": "Divert by Member ID"
+    },
+    {
+     "endpoint": "GET /telephony/calls/members/{memberId}/history",
+     "summary": "List Call History by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/hold",
+     "summary": "Hold by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/mute",
+     "summary": "Mute by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/park",
+     "summary": "Park by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/pauseRecording",
+     "summary": "Pause Recording by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/pickup",
+     "summary": "Pickup by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/pull",
+     "summary": "Pull by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/push",
+     "summary": "Push by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/reject",
+     "summary": "Reject by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/resume",
+     "summary": "Resume by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/resumeRecording",
+     "summary": "Resume Recording by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/retrieve",
+     "summary": "Retrieve by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/startRecording",
+     "summary": "Start Recording by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/stopRecording",
+     "summary": "Stop Recording by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/transfer",
+     "summary": "Transfer by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/transmitDtmf",
+     "summary": "Transmit DTMF by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/unmute",
+     "summary": "Unmute by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/wrapupreasons",
+     "summary": "Set Wrap-up Reasons by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/addParticipant",
+     "summary": "Add Participant"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/bargeIn",
+     "summary": "Barge In"
+    },
+    {
+     "endpoint": "DELETE /telephony/conference/members/me/conference",
+     "summary": "Release Conference"
+    },
+    {
+     "endpoint": "GET /telephony/conference/members/me/conference",
+     "summary": "Get Conference Details"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/conference",
+     "summary": "Start Conference"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/deafen",
+     "summary": "Deafen Participant"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/hold",
+     "summary": "Hold"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/mute",
+     "summary": "Mute"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/resume",
+     "summary": "Resume"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/silentMonitor",
+     "summary": "Silent Monitor"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/supervisorCoach",
+     "summary": "Supervisor Coach"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/undeafen",
+     "summary": "Undeafen Participant"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/me/unmute",
+     "summary": "Unmute"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/addParticipant",
+     "summary": "Add Participant by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/bargeIn",
+     "summary": "Barge In by Member ID"
+    },
+    {
+     "endpoint": "DELETE /telephony/conference/members/{memberId}/conference",
+     "summary": "Release Conference by Member ID"
+    },
+    {
+     "endpoint": "GET /telephony/conference/members/{memberId}/conference",
+     "summary": "Get Conference Details by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/conference",
+     "summary": "Start Conference by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/deafen",
+     "summary": "Deafen Participant by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/hold",
+     "summary": "Hold by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/mute",
+     "summary": "Mute by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/resume",
+     "summary": "Resume by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/silentMonitor",
+     "summary": "Silent Monitor by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/supervisorCoach",
+     "summary": "Supervisor Coach by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/undeafen",
+     "summary": "Undeafen Participant by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/conference/members/{memberId}/unmute",
+     "summary": "Unmute by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/externalVoicemail/members/{memberId}/mwi",
+     "summary": "Set or Clear Message Waiting Indicator (MWI) Status by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/voiceMessages/members/me/markAsRead",
+     "summary": "Mark As Read"
+    },
+    {
+     "endpoint": "POST /telephony/voiceMessages/members/me/markAsUnread",
+     "summary": "Mark As Unread"
+    },
+    {
+     "endpoint": "GET /telephony/voiceMessages/members/me/memberships",
+     "summary": "List Voice Message Memberships"
+    },
+    {
+     "endpoint": "GET /telephony/voiceMessages/members/me/summary",
+     "summary": "Get Message Summary"
+    },
+    {
+     "endpoint": "GET /telephony/voiceMessages/members/me/voiceMessages",
+     "summary": "List Messages"
+    },
+    {
+     "endpoint": "DELETE /telephony/voiceMessages/members/me/voiceMessages/{messageId}",
+     "summary": "Delete Message"
+    },
+    {
+     "endpoint": "POST /telephony/voiceMessages/members/{memberId}/markAsRead",
+     "summary": "Mark As Read by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/voiceMessages/members/{memberId}/markAsUnread",
+     "summary": "Mark As Unread by Member ID"
+    },
+    {
+     "endpoint": "GET /telephony/voiceMessages/members/{memberId}/memberships",
+     "summary": "List Voice Message Memberships"
+    },
+    {
+     "endpoint": "GET /telephony/voiceMessages/members/{memberId}/summary",
+     "summary": "Get Message Summary by Member ID"
+    },
+    {
+     "endpoint": "GET /telephony/voiceMessages/members/{memberId}/voiceMessages",
+     "summary": "List Messages by Member ID"
+    },
+    {
+     "endpoint": "DELETE /telephony/voiceMessages/members/{memberId}/voiceMessages/{messageId}",
+     "summary": "Delete Message by Member ID"
+    },
+    {
+     "endpoint": "GET /telephony/voiceMessages/memberships",
+     "summary": "List Voice Message Memberships"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/voiceMessages/summary",
+     "text": "added the new optional `query` request parameter `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "DELETE /telephony/voiceMessages/{messageId}",
+     "text": "added the new optional `query` request parameter `lineOwnerId`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/voiceMessages/{messageId}`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, virtual line, auto attendant, hunt group, or call queue for which there is a secondary line on a device owned by the user invoking the API, or that was shared with the user invoking the API."
+    },
+    {
+     "where": "`GET /telephony/voiceMessages/summary`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, virtual line, auto attendant, hunt group, or call queue for which there is a secondary line on a device owned by the user invoking the API, or that was shared with the user invoking the API."
+    },
+    {
+     "where": "`GET /telephony/voiceMessages`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "changed",
+     "snippet": "The ID of a user, workspace, **virtual line, auto attendant, hunt group,** or ~~virtual~~ **call** ~~line~~ **queue** for which there \u2026 user invoking the **API, or that was shared with the user invoking the** API."
+    },
+    {
+     "where": "`POST /telephony/voiceMessages/markAsRead`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "changed",
+     "snippet": "The ID of a user, workspace, **virtual line, auto attendant, hunt group,** or ~~virtual~~ **call** ~~line~~ **queue** for which there \u2026 user invoking the **API, or that was shared with the user invoking the** API."
+    },
+    {
+     "where": "`POST /telephony/voiceMessages/markAsUnread`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "changed",
+     "snippet": "The ID of a user, workspace, **virtual line, auto attendant, hunt group,** or ~~virtual~~ **call** ~~line~~ **queue** for which there \u2026 user invoking the **API, or that was shared with the user invoking the** API."
+    },
+    {
+     "where": "schema `Call`",
+     "location": "field `muteCapable` description",
+     "kind": "changed",
+     "snippet": "Indicates whether the \u2026 [mute](/docs/api/v1/call-controls/mute) and [unmute](/docs/api/v1/call-controls/unmute) ~~APIs.\u200b~~ **APIs.**"
+    }
+   ],
+   "descriptions_total": 6,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

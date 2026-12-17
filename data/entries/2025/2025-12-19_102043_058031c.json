@@ -1,0 +1,38 @@
+{
+ "upstream_commit": "058031c1e26d61cce26b3032aa75bc79b7a8c36e",
+ "upstream_date": "2025-12-19T10:20:43Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-19 10:20:42 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/058031c1e26d61cce26b3032aa75bc79b7a8c36e",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `CustomerGroupResponse`",
+     "location": "field `usage` description",
+     "kind": "removed",
+     "snippet": "Usage attribute. Not user-configurable."
+    },
+    {
+     "where": "schema `ManagedBy`",
+     "location": "field `orgId` description",
+     "kind": "changed",
+     "snippet": "The ~~admin's~~ **admin\u2019s** organization ID.**It represents either the partner organization that owns the customer group or an external administrator\u2019s organization**"
+    },
+    {
+     "where": "schema `MemberResponse`",
+     "location": "field `type` description",
+     "kind": "removed",
+     "snippet": "Type of member."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-admin.json"
+  }
+ ]
+}

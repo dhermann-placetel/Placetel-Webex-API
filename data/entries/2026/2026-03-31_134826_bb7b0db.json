@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "bb7b0dba994986c95f1382dd38a6fc84488c1f96",
+ "upstream_date": "2026-03-31T13:48:26Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-03-31 13:48:26 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/bb7b0dba994986c95f1382dd38a6fc84488c1f96",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`PATCH /identity/scim/{orgId}/v2/Users/{userId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "<br/> **Authorization** OAuth \u2026 be considered unassigned.**The following roles cannot be assigned to a user: 1. Location Admin 2. Webex Site Admin**"
+    },
+    {
+     "where": "`POST /identity/scim/{orgId}/v2/Users`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "The SCIM 2 \u2026 values are ignored.**The following roles cannot be assigned to a user: 1. Location Admin 2. Webex Site Admin**"
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  }
+ ]
+}

@@ -1,0 +1,555 @@
+{
+ "upstream_commit": "14ec3688521d8f22d68df0a27f99182efe7b3c56",
+ "upstream_date": "2026-06-25T11:33:12Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-06-25 11:33:12 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/14ec3688521d8f22d68df0a27f99182efe7b3c56",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PATCH /identity/organizations/{orgId}/authenticationConfig",
+     "text": "added the new optional request property `mfaEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /identity/organizations/{orgId}/authenticationConfig",
+     "text": "added the optional property `mfaEnabled` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `AuthenticationConfigPatchObject`",
+     "location": "field `mfaEnabled` description",
+     "kind": "added",
+     "snippet": "Enable/ Disable multi-factor authentication on an organization."
+    },
+    {
+     "where": "schema `AuthenticationConfigResponse`",
+     "location": "field `mfaEnabled` description",
+     "kind": "added",
+     "snippet": "True, if multi factor authentication is enabled on an organization."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `AutoAttendantCallForwardAvailableNumberObject`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension for a ~~PSTN phone~~ number."
+    },
+    {
+     "where": "schema `AutoAttendantCallForwardAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `AutoAttendantCallForwardAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `AutoAttendantCallForwardAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `AutoAttendantCallForwardAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `AutoAttendantCallForwardAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `CallQueueCallForwardAvailableNumberObject`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension for a ~~PSTN phone~~ number."
+    },
+    {
+     "where": "schema `CallQueueCallForwardAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `CallQueueCallForwardAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `CallQueueCallForwardAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `CallQueueCallForwardAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `CallQueueCallForwardAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `GetCallQueueAgentObject`",
+     "location": "field `agent.type` description",
+     "kind": "changed",
+     "snippet": "~~TIMEhe~~ **The** type of the call queue agent."
+    },
+    {
+     "where": "schema `HuntGroupCallForwardAvailableNumberObject`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension for a ~~PSTN phone~~ number."
+    },
+    {
+     "where": "schema `HuntGroupCallForwardAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `HuntGroupCallForwardAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `HuntGroupCallForwardAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `HuntGroupCallForwardAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `HuntGroupCallForwardAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `LocationAvailableChargeNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN~~ phone number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `LocationAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `LocationAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner and \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `LocationAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "ID of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `LocationAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner and \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `LocationAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `LocationCallInterceptAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `LocationCallInterceptAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~phone~~ number's owner and \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `LocationCallInterceptAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "ID of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `LocationCallInterceptAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~phone~~ number's owner and \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `LocationCallInterceptAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~phone~~ number's owner."
+    },
+    {
+     "where": "schema `LocationECBNAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present only when the owner `type` is `PLACE` or `HUNT_GROUP`.~~"
+    },
+    {
+     "where": "schema `LocationECBNAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `LocationECBNAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `LocationECBNAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `LocationECBNAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the~~phone~~ number's owner. * `PLACE` - ~~PSTN phone number's~~ **Number's** owner is a \u2026 * `PEOPLE` - ~~PSTN phone number's~~ **Number's** owner is a \u2026 * `VIRTUAL_LINE` - ~~PSTN phone number's~~ **Number's** owner is a \u2026 * `HUNT_GROUP` - ~~PSTN Phone number's~~ **Number's** owner is a Hunt Group."
+    },
+    {
+     "where": "schema `NumberOwnerObject`",
+     "location": "field `displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `NumberOwnerObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `NumberOwnerObject`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of \u2026 to which the ~~PSTN Phone~~ number is assigned."
+    },
+    {
+     "where": "schema `NumberOwnerObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `NumberOwnerObject`",
+     "location": "field `type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `OperatingModeCallForwardAvailableNumberObject`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension for a ~~PSTN phone~~ number."
+    },
+    {
+     "where": "schema `OperatingModeCallForwardAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present only when the owner `type` is not `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `OperatingModeCallForwardAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `OperatingModeCallForwardAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `OperatingModeCallForwardAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `OperatingModeCallForwardAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `PersonCallForwardAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `PersonCallForwardAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `PersonCallForwardAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `PersonCallForwardAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `PersonCallForwardAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `PersonCallInterceptAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `PersonCallInterceptAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `PersonCallInterceptAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `PersonCallInterceptAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `PersonCallInterceptAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `PersonECBNAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~phone~~ number's owner.~~This field will be present only when the owner `type` is `PLACE` or `HUNT_GROUP`.~~"
+    },
+    {
+     "where": "schema `PersonECBNAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `PersonECBNAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `PersonECBNAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `PersonECBNAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the~~PSTN phone~~ number's owner. * `PLACE` - ~~Phone number's~~ **Number's** owner is a \u2026 * `PEOPLE` - ~~Phone number's~~ **Number's** owner is a \u2026 * `VIRTUAL_LINE` - ~~Phone number's~~ **Number's** owner is a \u2026 * `HUNT_GROUP` - ~~Phone number's~~ **Number's** owner is a Hunt Group."
+    },
+    {
+     "where": "schema `VirtualLineCallForwardAvailableNumberObject`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension for a ~~PSTN phone~~ number."
+    },
+    {
+     "where": "schema `VirtualLineCallForwardAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `VirtualLineCallForwardAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `VirtualLineCallForwardAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `VirtualLineCallForwardAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `VirtualLineCallForwardAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `VirtualLineCallInterceptAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~PSTN phone~~ number's owner.~~This field will be present except when the owner `type` is `PEOPLE` or `VIRTUAL_LINE`.~~"
+    },
+    {
+     "where": "schema `VirtualLineCallInterceptAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `VirtualLineCallInterceptAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~PSTN Phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `VirtualLineCallInterceptAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~PSTN phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `VirtualLineCallInterceptAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~PSTN phone~~ number's owner."
+    },
+    {
+     "where": "schema `VirtualLineECBNAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~phone~~ number's owner.~~This field will be present only when the owner `type` is `PLACE` or `HUNT_GROUP`.~~"
+    },
+    {
+     "where": "schema `VirtualLineECBNAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `VirtualLineECBNAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the owner to which ~~phone~~ **the** number is assigned."
+    },
+    {
+     "where": "schema `VirtualLineECBNAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `VirtualLineECBNAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the~~phone~~ number's owner. * `PLACE` - ~~Phone number's~~ **Number's** owner is a \u2026 * `PEOPLE` - ~~Phone number's~~ **Number's** owner is a \u2026 * `VIRTUAL_LINE` - ~~Phone number's~~ **Number's** owner is a \u2026 * `HUNT_GROUP` - ~~Phone number's~~ **Number's** owner is a Hunt Group."
+    },
+    {
+     "where": "schema `WorkspaceCallForwardAvailableNumberObject`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension for the ~~PSTN phone~~ number."
+    },
+    {
+     "where": "schema `WorkspaceECBNAvailableNumberObject`",
+     "location": "field `owner.displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of the ~~phone~~ number's owner.~~This field will be present only when the owner `type` is `PLACE` or `HUNT_GROUP`.~~"
+    },
+    {
+     "where": "schema `WorkspaceECBNAvailableNumberObject`",
+     "location": "field `owner.firstName` description",
+     "kind": "changed",
+     "snippet": "First name of the~~phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `WorkspaceECBNAvailableNumberObject`",
+     "location": "field `owner.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of \u2026 to which the ~~phone~~ number is assigned."
+    },
+    {
+     "where": "schema `WorkspaceECBNAvailableNumberObject`",
+     "location": "field `owner.lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of the~~phone~~ number's owner. This \u2026 `PEOPLE` or `VIRTUAL_LINE`."
+    },
+    {
+     "where": "schema `WorkspaceECBNAvailableNumberObject`",
+     "location": "field `owner.type` description",
+     "kind": "changed",
+     "snippet": "Type of the~~phone~~ number's owner. * `PLACE` - ~~Phone number's~~ **Number's** owner is a \u2026 * `PEOPLE` - ~~Phone number's~~ **Number's** owner is a \u2026 * `VIRTUAL_LINE` - ~~Phone number's~~ **Number's** owner is a \u2026 * `HUNT_GROUP` - ~~Phone number's~~ **Number's** owner is a Hunt Group."
+    }
+   ],
+   "descriptions_total": 83,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

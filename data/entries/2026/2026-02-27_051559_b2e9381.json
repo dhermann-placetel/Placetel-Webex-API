@@ -1,0 +1,38 @@
+{
+ "upstream_commit": "b2e93818133d48b0a5198d51987bd21b0d5b1647",
+ "upstream_date": "2026-02-27T05:15:59Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-27 05:15:59 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b2e93818133d48b0a5198d51987bd21b0d5b1647",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`GET /admin/meetings`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieves details for \u2026 in the array ~~is~~ **can be** a scheduled ~~meeting,~~ **meeting or a meeting series depending on whether the `current` parameter is `true` or `false`,** and each object \u2026 if not specified."
+    },
+    {
+     "where": "`GET /meetings`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "<div><Callout type=\"info\">The previous \u2026 in the array ~~is~~ **can be** a scheduled ~~meeting,~~ **meeting or a meeting series depending on whether the `current` parameter is `true` or `false`,** and each object \u2026 specified, parameters of~~`current`,~~ `from`, `to`, `meetingType`, \u2026 if not specified."
+    },
+    {
+     "where": "`GET /meetings`",
+     "location": "parameter `current` (query) description",
+     "kind": "changed",
+     "snippet": "Flag identifying to \u2026 to scenarios where~~`meetingNumber` is specified and~~ the meeting is \u2026 entire meeting series."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

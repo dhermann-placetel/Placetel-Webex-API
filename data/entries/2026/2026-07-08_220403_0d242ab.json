@@ -1,0 +1,51 @@
+{
+ "upstream_commit": "0d242ab5fd50a2358bf3f35270d3d4637cd490d8",
+ "upstream_date": "2026-07-08T22:04:03Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-07-08 22:04:03 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/0d242ab5fd50a2358bf3f35270d3d4637cd490d8",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/outboundBillingPlan",
+     "summary": "Retrieve a Person's Outbound Billing Plan"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/outboundBillingPlan",
+     "summary": "Modify a Person's Outbound Billing Plan"
+    },
+    {
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/outboundBillingPlan",
+     "summary": "Retrieve a Virtual Line's Outbound Billing Plan"
+    },
+    {
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/outboundBillingPlan",
+     "summary": "Modify a Virtual Line's Outbound Billing Plan"
+    },
+    {
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/outboundBillingPlan",
+     "summary": "Retrieve a Workspace's Outbound Billing Plan"
+    },
+    {
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/outboundBillingPlan",
+     "summary": "Modify a Workspace's Outbound Billing Plan"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "responses `Conflict`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Conflict: The request \u2026 of the system.**For example, a person may not be added to a room more than once.**"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

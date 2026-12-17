@@ -1,0 +1,19 @@
+{
+ "upstream_commit": "3490c6315ef07c384fc01c92d9f608fa6625f276",
+ "upstream_date": "2025-07-23T20:43:28Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-07-23 20:43:28 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/3490c6315ef07c384fc01c92d9f608fa6625f276",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "file": "webex-cloud-calling.json",
+   "status": "invalid",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0
+  }
+ ]
+}

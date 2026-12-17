@@ -1,0 +1,296 @@
+{
+ "upstream_commit": "d898f3e59d438a90a5915f2ba4b672bba8619dc4",
+ "upstream_date": "2026-04-15T15:37:34Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-15 15:37:34 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/d898f3e59d438a90a5915f2ba4b672bba8619dc4",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/config/textToSpeech/actions/generate/invoke",
+     "summary": "Generate a Text-to-Speech Prompt"
+    },
+    {
+     "endpoint": "GET /telephony/config/textToSpeech/usage",
+     "summary": "Get Text-to-Speech Usage"
+    },
+    {
+     "endpoint": "GET /telephony/config/textToSpeech/voices",
+     "summary": "Get Available Text-to-Speech Voices"
+    },
+    {
+     "endpoint": "GET /telephony/config/textToSpeech/{ttsId}",
+     "summary": "Get Text-to-Speech Generation Status"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-body-media-type-removed",
+     "endpoint": "POST /telephony/config/announcements",
+     "text": "removed the media type `multipart/form-data` from the request body"
+    },
+    {
+     "level": "breaking",
+     "id": "request-body-added-required",
+     "endpoint": "PUT /telephony/config/announcements/{announcementId}",
+     "text": "added required request body"
+    },
+    {
+     "level": "breaking",
+     "id": "request-body-media-type-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/announcements",
+     "text": "removed the media type `multipart/form-data` from the request body"
+    },
+    {
+     "level": "breaking",
+     "id": "request-body-added-required",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/announcements/{announcementId}",
+     "text": "added required request body"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/config/announcementLanguages",
+     "text": "added the new optional `query` request parameter `ttsLanguage`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/announcements",
+     "text": "added the optional property `announcements/items/isTextToSpeech` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "request-body-media-type-added",
+     "endpoint": "POST /telephony/config/announcements",
+     "text": "added the media type `application/json` to the request body"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/announcements/{announcementId}",
+     "text": "added the optional property `isTextToSpeech` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/announcements/{announcementId}",
+     "text": "added the optional property `language` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/announcements/{announcementId}",
+     "text": "added the optional property `text` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/announcements/{announcementId}",
+     "text": "added the optional property `voice` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "request-body-media-type-added",
+     "endpoint": "POST /telephony/config/locations/{locationId}/announcements",
+     "text": "added the media type `application/json` to the request body"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/announcements/{announcementId}",
+     "text": "added the optional property `isTextToSpeech` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/announcements/{announcementId}",
+     "text": "added the optional property `language` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/announcements/{announcementId}",
+     "text": "added the optional property `text` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/announcements/{announcementId}",
+     "text": "added the optional property `voice` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements",
+     "text": "added the required property `announcements/items/isTextToSpeech` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/announcements",
+     "text": "added the required property `announcements/items/isTextToSpeech` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/forcedForward",
+     "text": "added the required property `audioFiles/items/isTextToSpeech` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/holidayService",
+     "text": "added the required property `audioFiles/items/isTextToSpeech` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/nightService",
+     "text": "added the required property `audioFiles/items/isTextToSpeech` to the response with the `200` status (shared schema: `AudioAnnouncementFileFeatureGetObject`, also at `manualAudioFiles/items/isTextToSpeech`)"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/strandedCalls",
+     "text": "added the required property `audioFiles/items/isTextToSpeech` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/announcementLanguages`",
+     "location": "parameter `ttsLanguage` (query) description",
+     "kind": "added",
+     "snippet": "Filter languages by TTS support."
+    },
+    {
+     "where": "`POST /telephony/config/announcements`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Upload a binary \u2026 need to be ~~a~~ **an** ~~`multipart/form-data`~~ **`application/json`** request ~~rather than JSON, using the `audio/wav` Content-Type. **Note:** The `name` parameter is required as a form field and should contain~~ **with** the announcement ~~file~~ **details** ~~name~~ **including** ~~(e.g.,~~ **name,** ~~\"greeting.wav\").~~ **fileUri,** ~~Refer~~ **fileName,** ~~to~~ **and** ~ \u2026"
+    },
+    {
+     "where": "`POST /telephony/config/announcements`",
+     "location": "request body \u203a field `file` description",
+     "kind": "removed",
+     "snippet": "The binary audio file to upload. Must be in WAV format."
+    },
+    {
+     "where": "`POST /telephony/config/announcements`",
+     "location": "request body \u203a field `name` description",
+     "kind": "removed",
+     "snippet": "The announcement file name (e.g., \"greeting.wav\"). This is a required field."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/announcements`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Upload a binary \u2026 need to be ~~a~~ **an** ~~`multipart/form-data`~~ **`application/json`** request ~~rather than JSON, using the `audio/wav` Content-Type. **Note:** The `name` parameter is required as a form field and should contain~~ **with** the announcement ~~file~~ **details** ~~name~~ **including** ~~(e.g.,~~ **name,** ~~\"greeting.wav\").~~ **fileUri,** ~~Refer~~ **fileName,** ~~to~~ **and** ~ \u2026"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/announcements`",
+     "location": "request body \u203a field `file` description",
+     "kind": "removed",
+     "snippet": "The binary audio file to upload. Must be in WAV format."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/announcements`",
+     "location": "request body \u203a field `name` description",
+     "kind": "removed",
+     "snippet": "The announcement file name (e.g., \"greeting.wav\"). This is a required field."
+    },
+    {
+     "where": "`PUT /telephony/config/announcements/{announcementId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify an existing announcement greeting at ~~a~~ **an** organization level. An \u2026 existing file at ~~a~~ **an** ~~location~~ **organization** level. This file \u2026 need to be ~~a~~ **an** ~~`multipart/form-data`~~ **`application/json`** request ~~rather than JSON, using~~ **with** the ~~`audio/wav`~~ **announcement** ~~Content-Type.~~ **details including name, fileUri, fileName, and isTextToSpeech fi** \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/announcements/{announcementId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify an existing \u2026 need to be ~~a~~ **an** ~~`multipart/form-data`~~ **`application/json`** request ~~rather than JSON, using~~ **with** the ~~`audio/wav`~~ **announcement** ~~Content-Type.~~ **details including name, fileUri, fileName, and isTextToSpeech fields.** This API requires \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "schema `AnnouncementAudioFileGet`",
+     "location": "field `isTextToSpeech` description",
+     "kind": "added",
+     "snippet": "Indicates whether the announcement is a text-to-speech file."
+    },
+    {
+     "where": "schema `AnnouncementResponseWithPlaylist`",
+     "location": "field `isTextToSpeech` description",
+     "kind": "added",
+     "snippet": "Indicates whether the announcement is text-to-speech."
+    },
+    {
+     "where": "schema `AnnouncementResponseWithPlaylist`",
+     "location": "field `language` description",
+     "kind": "added",
+     "snippet": "Language code for the text-to-speech announcement."
+    },
+    {
+     "where": "schema `AnnouncementResponseWithPlaylist`",
+     "location": "field `text` description",
+     "kind": "added",
+     "snippet": "Text content for text-to-speech announcement."
+    },
+    {
+     "where": "schema `AnnouncementResponseWithPlaylist`",
+     "location": "field `voice` description",
+     "kind": "added",
+     "snippet": "Voice used for text-to-speech announcement."
+    },
+    {
+     "where": "schema `AnnouncementResponse`",
+     "location": "field `isTextToSpeech` description",
+     "kind": "added",
+     "snippet": "Indicates whether the announcement is text-to-speech."
+    },
+    {
+     "where": "schema `AnnouncementResponse`",
+     "location": "field `language` description",
+     "kind": "added",
+     "snippet": "Language code for the text-to-speech announcement."
+    },
+    {
+     "where": "schema `AnnouncementResponse`",
+     "location": "field `text` description",
+     "kind": "added",
+     "snippet": "Text content for text-to-speech announcement."
+    },
+    {
+     "where": "schema `AnnouncementResponse`",
+     "location": "field `voice` description",
+     "kind": "added",
+     "snippet": "Voice used for text-to-speech announcement."
+    },
+    {
+     "where": "schema `AnnouncementsListResponse`",
+     "location": "field `isTextToSpeech` description",
+     "kind": "added",
+     "snippet": "Indicates whether the announcement is text-to-speech."
+    },
+    {
+     "where": "schema `AudioAnnouncementFileFeatureGetObject`",
+     "location": "field `isTextToSpeech` description",
+     "kind": "added",
+     "snippet": "Indicates whether the announcement is a text-to-speech file."
+    },
+    {
+     "where": "schema `GetAnnouncementFileInfo`",
+     "location": "field `isTextToSpeech` description",
+     "kind": "added",
+     "snippet": "Indicates whether the announcement is a text-to-speech file."
+    }
+   ],
+   "descriptions_total": 21,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

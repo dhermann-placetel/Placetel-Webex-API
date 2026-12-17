@@ -1,0 +1,45 @@
+{
+ "upstream_commit": "aa0df7480a54f91b0bb6b8729b91eaf6baac09be",
+ "upstream_date": "2026-08-17T20:24:30Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-08-17 20:24:30 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/aa0df7480a54f91b0bb6b8729b91eaf6baac09be",
+ "areas": [
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /wholesale/customers",
+     "text": "added the new optional request property `customerInfo/adminFirstName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /wholesale/customers",
+     "text": "added the new optional request property `customerInfo/adminLastName`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /wholesale/customers`",
+     "location": "request body \u203a field `customerInfo.adminFirstName` description",
+     "kind": "added",
+     "snippet": "The first name of the customer administrator."
+    },
+    {
+     "where": "`POST /wholesale/customers`",
+     "location": "request body \u203a field `customerInfo.adminLastName` description",
+     "kind": "added",
+     "snippet": "The last name of the customer administrator."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

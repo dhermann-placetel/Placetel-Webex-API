@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "db031a30c2ba62be21dc9b06067384ff1ef2191e",
+ "upstream_date": "2026-07-01T14:30:51Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-07-01 14:30:51 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/db031a30c2ba62be21dc9b06067384ff1ef2191e",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /messages`",
+     "location": "request body \u203a field `attachments` description",
+     "kind": "changed",
+     "snippet": "Content attachments to \u2026 See the [Cards ~~Guide](/docs/api/guides/cards)~~ **Guide](/docs/buttons-and-cards)** for more information."
+    },
+    {
+     "where": "schema `ListMessage`",
+     "location": "field `attachments` description",
+     "kind": "changed",
+     "snippet": "Message content attachments \u2026 See the [Cards ~~Guide](/docs/api/guides/cards)~~ **Guide](/docs/buttons-and-cards)** for more information."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

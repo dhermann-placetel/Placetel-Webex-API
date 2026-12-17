@@ -1,0 +1,111 @@
+{
+ "upstream_commit": "5d5f3c9b235532a56a25804b64c26a4c3c10de17",
+ "upstream_date": "2026-04-24T18:38:47Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-24 18:38:47 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/5d5f3c9b235532a56a25804b64c26a4c3c10de17",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/features/emergencyCallbackNumber",
+     "text": "added the required property `elinExpiryTimeMinutes` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/features/emergencyCallbackNumber",
+     "text": "added the new optional request property `elinExpiryTimeMinutes`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "added the optional property `elinEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "added the optional property `elinForWebexAppEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "added the new optional request property `elinEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "added the new optional request property `elinForWebexAppEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "PUT /telephony/config/people/{personId}/emergencyCallbackNumber",
+     "text": "the request property `selected` became optional"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/emergencyCallbackNumber",
+     "text": "added the optional property `elinEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/emergencyCallbackNumber",
+     "text": "added the new optional request property `elinEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/emergencyCallbackNumber",
+     "text": "the request property `selected` became optional"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `GetLocationCallBackNumberObject`",
+     "location": "field `elinExpiryTimeMinutes` description",
+     "kind": "added",
+     "snippet": "ELIN (Emergency Location Identification Number) provides location-specific callback information to emergency responders. This field indicates the time in minutes that the ELIN association remains active after being established. The default value is 60 minutes, and the valid values range from 10 to 1440 minutes."
+    },
+    {
+     "where": "schema `GetPersonCallbackNumberObject`",
+     "location": "field `elinEnabled` description",
+     "kind": "added",
+     "snippet": "Indicates whether this person is allowed to use an Emergency Location Identification Number (ELIN) for emergency calls made from one of their devices."
+    },
+    {
+     "where": "schema `GetPersonCallbackNumberObject`",
+     "location": "field `elinForWebexAppEnabled` description",
+     "kind": "added",
+     "snippet": "Indicates whether this person is allowed to use an Emergency Location Identification Number (ELIN) for emergency calls made using Webex App."
+    },
+    {
+     "where": "schema `GetWorkspaceCallbackNumberObject`",
+     "location": "field `elinEnabled` description",
+     "kind": "added",
+     "snippet": "Indicates whether this workspace is allowed to use an Emergency Location Identification Number (ELIN) for emergency calls made from one of its devices."
+    },
+    {
+     "where": "schema `PutLocationCallBackNumberObject`",
+     "location": "field `elinExpiryTimeMinutes` description",
+     "kind": "added",
+     "snippet": "ELIN (Emergency Location Identification Number) provides location-specific callback information to emergency responders. This field indicates the time in minutes that the ELIN association remains active after being established. Valid values are between 10 and 1440 minutes."
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

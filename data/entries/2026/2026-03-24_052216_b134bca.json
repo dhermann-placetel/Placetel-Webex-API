@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "b134bcaf2cd02c624eba27108b72d2ca201b113c",
+ "upstream_date": "2026-03-24T05:22:16Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-03-24 05:22:16 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b134bcaf2cd02c624eba27108b72d2ca201b113c",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /convergedRecordings/{recordingId}/metadata",
+     "text": "added the optional property `serviceData/connectedParty` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /convergedRecordings/{recordingId}/metadata",
+     "text": "added the optional property `serviceData/managedBy` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

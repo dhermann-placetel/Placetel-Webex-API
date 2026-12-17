@@ -1,0 +1,26 @@
+{
+ "upstream_commit": "40bbf28975762e871708cc9539f1a5839ee88104",
+ "upstream_date": "2026-12-14T15:09:17Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-12-14 15:09:17 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/40bbf28975762e871708cc9539f1a5839ee88104",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-security-component-added",
+     "endpoint": "",
+     "text": "the component security scheme `bearerAuth` was added"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

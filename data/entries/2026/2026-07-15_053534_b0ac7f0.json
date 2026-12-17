@@ -1,0 +1,105 @@
+{
+ "upstream_commit": "b0ac7f04dcb61ac7378a962d91b09fb36bc89879",
+ "upstream_date": "2026-07-15T05:35:34Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-07-15 05:35:34 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b0ac7f04dcb61ac7378a962d91b09fb36bc89879",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-property-type-changed",
+     "endpoint": "PATCH /groups/{groupId}",
+     "text": "the `Operations/items/value` request property `type` changed from `array<object>` to `string`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-type-changed",
+     "endpoint": "PATCH /identity/scim/{orgId}/v2/Groups/{groupId}",
+     "text": "the `Operations/items/value` request property `type` changed from `array<object>` to `string`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "POST /groups",
+     "text": "removed the request property `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group/inheritances`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "POST /identity/scim/{orgId}/v2/Groups",
+     "text": "removed the request property `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group/inheritances`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "PUT /identity/scim/{orgId}/v2/Groups/{groupId}",
+     "text": "removed the request property `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group/inheritances`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `GroupInheritancesObject`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /identity/scim/{orgId}/v2/Groups",
+     "text": "removed the optional property `Resources/items/urn:scim:schemas:extension:cisco:webexidentity:2.0:Group/inheritances` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /identity/scim/{orgId}/v2/Groups",
+     "text": "removed the optional property `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group/inheritances` from the response with the `201` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /identity/scim/{orgId}/v2/Groups/{groupId}",
+     "text": "removed the optional property `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group/inheritances` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "PATCH /identity/scim/{orgId}/v2/Groups/{groupId}",
+     "text": "removed the optional property `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group/inheritances` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "PUT /identity/scim/{orgId}/v2/Groups/{groupId}",
+     "text": "removed the optional property `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group/inheritances` from the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `GetGroupResponse`",
+     "location": "field `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group.inheritances` description",
+     "kind": "removed",
+     "snippet": "An array of inheritances"
+    },
+    {
+     "where": "schema `PostGroup`",
+     "location": "field `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group.inheritances` description",
+     "kind": "removed",
+     "snippet": "An array of inheritances"
+    },
+    {
+     "where": "schema `PutGroup`",
+     "location": "field `urn:scim:schemas:extension:cisco:webexidentity:2.0:Group.inheritances` description",
+     "kind": "removed",
+     "snippet": "An array of inheritances"
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-admin.json"
+  }
+ ]
+}

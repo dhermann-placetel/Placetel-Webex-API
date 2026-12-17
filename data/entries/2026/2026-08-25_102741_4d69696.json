@@ -1,0 +1,105 @@
+{
+ "upstream_commit": "4d696967db69b3f41558f04003a909b5484d0f8f",
+ "upstream_date": "2026-08-25T10:27:41Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-08-25 10:27:41 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/4d696967db69b3f41558f04003a909b5484d0f8f",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/externalCallerId/availableNumbers",
+     "text": "added the optional property `phoneNumbers/items/owner/elinExpiryTime` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/externalCallerId/availableNumbers",
+     "text": "added the required property `phoneNumbers/items/elinEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "added the new optional `query` request parameter `assigned`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "added the new optional `query` request parameter `elinEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "added the optional property `count/elin` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "added the optional property `phoneNumbers/items/owner/elinExpiryTime` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "added the required property `phoneNumbers/items/elinEnabled` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/numbers`",
+     "location": "parameter `assigned` (query) description",
+     "kind": "added",
+     "snippet": "Return the list of phone numbers that are assigned to an owner when set to `true`. When set to `false`, returns the list of phone numbers that are unassigned. This parameter cannot be used along with the `numberType` parameter when set to `EXTENSION`."
+    },
+    {
+     "where": "`GET /telephony/config/numbers`",
+     "location": "parameter `available` (query) description",
+     "kind": "changed",
+     "snippet": "Search among the \u2026 used along with ~~`ownerType`~~ **the `numberType`** parameter when set to ~~`true`.~~ **`EXTENSION`.**"
+    },
+    {
+     "where": "`GET /telephony/config/numbers`",
+     "location": "parameter `elinEnabled` (query) description",
+     "kind": "added",
+     "snippet": "When true, returns the list of phone numbers that are used as an Emergency Location Identification Number (ELIN) in an emergency call scenario. When `false`, returns the list of phone numbers that are not used as an ELIN."
+    },
+    {
+     "where": "`GET /telephony/config/numbers`",
+     "location": "parameter `numberType` (query) description",
+     "kind": "changed",
+     "snippet": "Returns the filtered \u2026 type of number. ~~`available`~~ **`numberType` set to `EXTENSION` cannot be used along with the `available`, `assigned`,** or `state` query ~~parameters cannot be used when `numberType=EXTENSION`.~~ **parameters.** Possible input values:"
+    },
+    {
+     "where": "schema `NumberCount`",
+     "location": "field `elin` description",
+     "kind": "added",
+     "snippet": "Count of phone numbers that are used as Emergency Location Identification Number (ELIN). ELINs are used for callback purposes when an emergency call is made."
+    },
+    {
+     "where": "schema `NumberObject`",
+     "location": "field `elinEnabled` description",
+     "kind": "added",
+     "snippet": "If `true`, the phone number is used as an Emergency Location Identification Number (ELIN) for callback purposes when an emergency call is made."
+    },
+    {
+     "where": "schema `NumberObject`",
+     "location": "field `owner.elinExpiryTime` description",
+     "kind": "added",
+     "snippet": "UTC Timestamp indicating the date and time of expiration of the temporary Emergency Location Identification Number (ELIN) assignment set to this owner when an emergency call is made."
+    }
+   ],
+   "descriptions_total": 7,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

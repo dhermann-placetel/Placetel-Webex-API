@@ -1,0 +1,136 @@
+{
+ "upstream_commit": "ec0877eafd43448d805a802bebcd6ded9aa8ae01",
+ "upstream_date": "2026-05-27T09:35:01Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-05-27 09:35:01 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ec0877eafd43448d805a802bebcd6ded9aa8ae01",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /partner/reports",
+     "text": "added the optional property `Report Attributes/items/timezoneName` to the response with the `200` status",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /partner/reports/{reportId}",
+     "text": "added the optional property `timezoneName` to the response with the `200` status",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /reports",
+     "text": "added the optional property `Report Attributes/items/timezoneName` to the response with the `200` status",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /reports",
+     "text": "added the new optional request property `timezoneName`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /reports/{reportId}",
+     "text": "added the optional property `timezoneName` to the response with the `200` status",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /reports`",
+     "location": "request body \u203a field `timezoneName` description",
+     "kind": "added",
+     "snippet": "Time zone used for report date and time values. Use an IANA time zone name. This field is optional.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `timezoneName` description",
+     "kind": "added",
+     "snippet": "Time zone used for report date and time values. Use an IANA time zone name. The default value is `UTC` when not specified.",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /wholesale/customers/validate`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Allows the Partner \u2026 on: `webex_calling`, `webex_suite`, ~~`cx_essentials`~~ **`cx_essentials`, `webex_voice`** <div> <Callout type='info'> \u2026 information. </Callout> </div>"
+    },
+    {
+     "where": "`POST /wholesale/customers`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Provision a Wholesale \u2026 on: `webex_calling`, `webex_suite`, ~~`cx_essentials`~~ **`cx_essentials`, `webex_voice`** <div> <Callout type='info'>After \u2026 this customer.</Callout> </div>"
+    },
+    {
+     "where": "`POST /wholesale/subscribers/validate`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Allows the Partner \u2026 on: `webex_calling`, `webex_suite`, ~~`cx_essentials`~~ **`cx_essentials`, `webex_voice`** <div> <Callout type='info'> \u2026 both. </Callout> </div>"
+    },
+    {
+     "where": "`POST /wholesale/subscribers`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Provision a new \u2026 on: `webex_calling`, `webex_suite`, ~~`cx_essentials`~~ **`cx_essentials`, `webex_voice`** <div> <Callout type='info'> \u2026 both. </Callout> </div>"
+    },
+    {
+     "where": "`PUT /wholesale/customers/{customerId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Updates certain details \u2026 on: `webex_calling`, `webex_suite`, ~~`cx_essentials`~~ **`cx_essentials`, `webex_voice`** <div> <Callout type='info'>After \u2026 this customer.</Callout> </div>"
+    },
+    {
+     "where": "`PUT /wholesale/subscribers/{subscriberId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Updates certain details \u2026 on: `webex_calling`, `webex_suite`, ~~`cx_essentials`~~ **`cx_essentials`, `webex_voice`** <div> <Callout type='info'> \u2026 both. </Callout> </div>"
+    }
+   ],
+   "descriptions_total": 6,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

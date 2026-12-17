@@ -1,0 +1,1012 @@
+{
+ "upstream_commit": "da1c14fca107e253a138911847e50cab1bcc5ec6",
+ "upstream_date": "2026-02-24T10:44:19Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-24 10:44:19 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/da1c14fca107e253a138911847e50cab1bcc5ec6",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/guestCalling/numbers",
+     "summary": "Retrieve My Guest Calling Numbers"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/modeManagement/features",
+     "summary": "Get Mode Management Features"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/modeManagement/features/actions/switchMode/invoke",
+     "summary": "Switch Mode for Multiple Features"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/modeManagement/features/commonModes",
+     "summary": "Get Common Modes"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/modeManagement/features/{featureId}",
+     "summary": "Get Mode Management Feature"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/modeManagement/features/{featureId}/actions/extendMode/invoke",
+     "summary": "Extend Current Operating Mode Duration"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/modeManagement/features/{featureId}/actions/switchMode/invoke",
+     "summary": "Switch Mode for Single Feature"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/modeManagement/features/{featureId}/actions/switchToNormalOperation/invoke",
+     "summary": "Switch to Normal Operation"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/modeManagement/features/{featureId}/modes/{modeId}",
+     "summary": "Get Operating Mode"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/modeManagement/features/{featureId}/normalOperationMode",
+     "summary": "Get Normal Operation Mode"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/simultaneousRing",
+     "summary": "Retrieve My Simultaneous Ring Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/simultaneousRing",
+     "summary": "Modify My Simultaneous Ring Settings"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/simultaneousRing/criteria",
+     "summary": "Create My Simultaneous Ring Criteria"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/settings/simultaneousRing/criteria/{id}",
+     "summary": "Delete My Simultaneous Ring Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/simultaneousRing/criteria/{id}",
+     "summary": "Retrieve My Simultaneous Ring Criteria"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/simultaneousRing/criteria/{id}",
+     "summary": "Modify My Simultaneous Ring Criteria"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/voicemail/actions/busyGreetingUpload/invoke",
+     "summary": "Upload Voicemail Busy Greeting"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/voicemail/actions/noAnswerGreetingUpload/invoke",
+     "summary": "Upload Voicemail No Answer Greeting"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/location/assignedNumbers",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/location/assignedNumbers",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/locations/schedules/{scheduleType}/{scheduleId}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/locations/schedules/{scheduleType}/{scheduleId}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/schedules",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/schedules",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/people/me/schedules",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/people/me/schedules",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "DELETE /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "DELETE /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "DELETE /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "DELETE /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/anonymousCallReject",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/anonymousCallReject",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/anonymousCallReject",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/anonymousCallReject",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/callNotify",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/callNotify",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/callNotify",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/callNotify",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/people/me/settings/callNotify/criteria",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/callNotify/criteria",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "DELETE /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "DELETE /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/callNotify/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/callWaiting",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/callWaiting",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/callWaiting",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/callWaiting",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "DELETE /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "DELETE /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveAccept",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveAccept",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveAccept",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveAccept",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveAccept/criteria",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveAccept/criteria",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "DELETE /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "DELETE /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveAccept/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveForward",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveForward",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveForward",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveForward",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveForward/criteria",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveForward/criteria",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "DELETE /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "DELETE /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase2` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveForward/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase2` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveReject",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveReject",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveReject",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveReject",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveReject/criteria",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveReject/criteria",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "DELETE /telephony/config/people/me/settings/selectiveReject/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "DELETE /telephony/config/people/me/settings/selectiveReject/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveReject/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/selectiveReject/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveReject/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/selectiveReject/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/sequentialRing",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/sequentialRing",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/sequentialRing",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/sequentialRing",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/people/me/settings/sequentialRing/criteria",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/sequentialRing/criteria",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "DELETE /telephony/config/people/me/settings/sequentialRing/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "DELETE /telephony/config/people/me/settings/sequentialRing/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/people/me/settings/sequentialRing/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/sequentialRing/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/sequentialRing/criteria/{id}",
+     "text": "API tag `Call Settings For Me With UserHub Phase3` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/sequentialRing/criteria/{id}",
+     "text": "API tag `Beta Call Settings For Me With UserHub Phase3` removed"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`DELETE /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`DELETE /telephony/config/people/me/settings/callNotify/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`DELETE /telephony/config/people/me/settings/priorityAlert/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`DELETE /telephony/config/people/me/settings/selectiveAccept/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`DELETE /telephony/config/people/me/settings/selectiveForward/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`DELETE /telephony/config/people/me/settings/selectiveReject/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`DELETE /telephony/config/people/me/settings/sequentialRing/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/location/assignedNumbers`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/locations/schedules/{scheduleType}/{scheduleId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/schedules`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/anonymousCallReject`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/callNotify/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/callNotify`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/callWaiting`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/priorityAlert`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/selectiveAccept/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/selectiveAccept`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/selectiveForward/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/selectiveForward`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/selectiveReject/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/selectiveReject`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/sequentialRing/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/sequentialRing`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/schedules`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/callNotify/criteria`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/priorityAlert/criteria`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/selectiveAccept/criteria`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/selectiveForward/criteria`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/selectiveReject/criteria`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/sequentialRing/criteria`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events/{eventId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/anonymousCallReject`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/callNotify/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/callNotify`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/callWaiting`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/priorityAlert`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/selectiveAccept/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/selectiveAccept`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/selectiveForward/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/selectiveForward`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/selectiveReject/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/selectiveReject`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/sequentialRing/criteria/{id}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/sequentialRing`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served.~~An accompanying error message will explain further.~~"
+    }
+   ],
+   "descriptions_total": 51,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

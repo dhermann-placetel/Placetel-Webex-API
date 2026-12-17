@@ -1,0 +1,26 @@
+{
+ "upstream_commit": "3d95d96cdf914407ffbe802093860aae6c2776b9",
+ "upstream_date": "2026-02-24T08:09:09Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-24 08:09:08 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/3d95d96cdf914407ffbe802093860aae6c2776b9",
+ "areas": [
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /wholesale/customers/validate`",
+     "location": "request body \u203a field `provisioningParameters.calling.location.address.stateOrProvince` description",
+     "kind": "changed",
+     "snippet": "State or Province of the Wholesale ~~customer.~~ **customer in ISO 3166 format.** This attribute may \u2026 for more information."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

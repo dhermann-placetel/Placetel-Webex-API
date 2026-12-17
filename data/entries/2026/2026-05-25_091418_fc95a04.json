@@ -1,0 +1,117 @@
+{
+ "upstream_commit": "fc95a04a68d4f37761734e3687c794363142df9a",
+ "upstream_date": "2026-05-25T09:14:18Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-05-25 09:14:18 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/fc95a04a68d4f37761734e3687c794363142df9a",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /people/{personId}/features/voicemail",
+     "text": "added the optional property `notifications/smsDestination` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /people/{personId}/features/voicemail",
+     "text": "added the new optional request property `notifications/smsDestination`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/voicemail",
+     "text": "added the optional property `notifications/smsDestination` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/people/me/settings/secondaryLines/{lineownerId}/voicemail",
+     "text": "added the new optional request property `notifications/smsDestination`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/voicemail",
+     "text": "added the optional property `notifications/smsDestination` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/people/me/settings/voicemail",
+     "text": "added the new optional request property `notifications/smsDestination`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/voicemail",
+     "text": "added the optional property `notifications/smsDestination` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/voicemail",
+     "text": "added the new optional request property `notifications/smsDestination`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/voicemail",
+     "text": "added the optional property `notifications/smsDestination` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/voicemail",
+     "text": "added the new optional request property `notifications/smsDestination`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `VoicemailInfo`",
+     "location": "field `notifications.destination` description",
+     "kind": "changed",
+     "snippet": "Email address ~~to which the~~ **for** notification ~~will be sent.~~ **delivery.** For**US/Canada** text messages, use ~~an~~ **the** ~~email~~ **`smsDestination`** ~~to~~ **field** ~~text~~ **rather** ~~message~~ **than providing a SMS** gateway **address** like ~~`2025551212@txt.example.net`.~~ **`12025551212@txt.example.net` here.**"
+    },
+    {
+     "where": "schema `VoicemailInfo`",
+     "location": "field `notifications.enabled` description",
+     "kind": "changed",
+     "snippet": "~~Send~~ **Notifications** ~~of~~ **for** ~~unanswered~~ **voicemails** ~~calls~~ **will** ~~to~~ **be** ~~voicemail~~ **sent** ~~is~~ **if** ~~enabled or disabled.~~ **enabled.**"
+    },
+    {
+     "where": "schema `VoicemailInfo`",
+     "location": "field `notifications.smsDestination` description",
+     "kind": "added",
+     "snippet": "SMS destination for notification delivery. Must be a US or Canada phone number in E.164 format (e.g., +12025551212)."
+    },
+    {
+     "where": "schema `VoicemailPut`",
+     "location": "field `notifications.destination` description",
+     "kind": "changed",
+     "snippet": "Email address ~~to which the~~ **for** notification ~~will be sent.~~ **delivery.** For**US/Canada** text messages, use ~~an~~ **the** ~~email~~ **`smsDestination`** ~~to~~ **field** ~~text~~ **rather** ~~message~~ **than providing a SMS** gateway **address** like ~~`2025551212@txt.att.net`.~~ **`12025551212@txt.example.net` here.**"
+    },
+    {
+     "where": "schema `VoicemailPut`",
+     "location": "field `notifications.enabled` description",
+     "kind": "changed",
+     "snippet": "Notifications for voicemails will be ~~sent.~~ **sent if enabled. At least one of the destination or smsDestination fields must be configured when enabled.**"
+    },
+    {
+     "where": "schema `VoicemailPut`",
+     "location": "field `notifications.smsDestination` description",
+     "kind": "added",
+     "snippet": "SMS destination for notification delivery. Must be a US or Canada phone number in E.164 format (e.g., +12025551212)."
+    }
+   ],
+   "descriptions_total": 6,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

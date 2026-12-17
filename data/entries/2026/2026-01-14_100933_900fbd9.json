@@ -1,0 +1,51 @@
+{
+ "upstream_commit": "900fbd92067f1055d6f1f32f46c09c1a1339cb13",
+ "upstream_date": "2026-01-14T10:09:33Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-14 10:09:33 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/900fbd92067f1055d6f1f32f46c09c1a1339cb13",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /identity/organizations/{orgId}",
+     "text": "added the optional property `preferredLanguage` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PATCH /identity/organizations/{orgId}",
+     "text": "added the new optional request property `preferredLanguage`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PATCH /identity/organizations/{orgId}",
+     "text": "added the optional property `preferredLanguage` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `GetOrgResponse`",
+     "location": "field `preferredLanguage` description",
+     "kind": "added",
+     "snippet": "It is the default preferredLanguage for user creation in this org. It is set in ISO639 format."
+    },
+    {
+     "where": "schema `updateOrgObject`",
+     "location": "field `preferredLanguage` description",
+     "kind": "added",
+     "snippet": "It is the default preferredLanguage for user creation in this org. It is set in ISO639 format."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  }
+ ]
+}

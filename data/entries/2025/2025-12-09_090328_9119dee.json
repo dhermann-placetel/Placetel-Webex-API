@@ -1,0 +1,69 @@
+{
+ "upstream_commit": "9119dee8c03f1b4fbf2a396843b1fd987ece6100",
+ "upstream_date": "2025-12-09T09:03:28Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-09 09:03:27 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/9119dee8c03f1b4fbf2a396843b1fd987ece6100",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /meetings/{meetingId}/registrants",
+     "text": "added the optional property `items/items/id` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}/registrants",
+     "text": "removed the optional property `items/items/registrantId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /meetings/{meetingId}/registrants/query",
+     "text": "added the optional property `items/items/id` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "POST /meetings/{meetingId}/registrants/query",
+     "text": "removed the optional property `items/items/registrantId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /meetings/{meetingId}/registrants/{registrantId}",
+     "text": "added the optional property `id` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /meetings/{meetingId}/registrants/{registrantId}",
+     "text": "removed the optional property `registrantId` from the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `Registrant`",
+     "location": "field `id` description",
+     "kind": "added",
+     "snippet": "New registrant's ID."
+    },
+    {
+     "where": "schema `Registrant`",
+     "location": "field `registrantId` description",
+     "kind": "removed",
+     "snippet": "New registrant's ID."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

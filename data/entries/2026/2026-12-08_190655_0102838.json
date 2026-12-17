@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "010283894dfb38229f32f9fafad005e66939ccb3",
+ "upstream_date": "2026-12-08T19:06:55Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-12-08 19:06:55 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/010283894dfb38229f32f9fafad005e66939ccb3",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/webhookInterestRegistrations`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Adds or updates \u2026 in the organization. **The API accepts `Workspaces` and `Virtual Lines` as actor interests, but these values do not currently control webhook event delivery.** This API is \u2026 the `spark-admin:calls_read` scope."
+    },
+    {
+     "where": "schema `Interest`",
+     "location": "field `actor` description",
+     "kind": "changed",
+     "snippet": "Actor-based interest. Set \u2026 or `actor` per ~~interest~~ entry. - `Workspaces` - ~~Enables~~ **Reserved** ~~telephony~~ **for** ~~webhook~~ **future** ~~events~~ **use;** ~~associated~~ **currently** ~~with~~ **has** ~~workspace~~ **no** ~~actors.~~ **effect.** - `Virtual Lines` - ~~Enables~~ **Reserved** ~~telephony~~ **for** ~~webhook~~ **future** ~~events~~ **use;** ~~associated~~ **currently** \u2026"
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

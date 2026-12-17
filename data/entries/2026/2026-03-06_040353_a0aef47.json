@@ -1,0 +1,42 @@
+{
+ "upstream_commit": "a0aef47dfa4b7b31447ef905d7f65fe15b9e2fc1",
+ "upstream_date": "2026-03-06T04:03:53Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-03-06 04:03:52 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/a0aef47dfa4b7b31447ef905d7f65fe15b9e2fc1",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/devices/availableMembers/count",
+     "summary": "Get Count of Available Members",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /telephony/config/devices/{deviceId}/availableMembers/count",
+     "summary": "Get Count of Members",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /telephony/config/largeOrgStatus",
+     "summary": "Get Large Organization Status"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers/count",
+     "summary": "Get Count of Shared-Line Appearance Members"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

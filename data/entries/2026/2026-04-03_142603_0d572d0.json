@@ -1,0 +1,38 @@
+{
+ "upstream_commit": "0d572d0fb3201b86bcc66bcbcd7969b1f6d1cb87",
+ "upstream_date": "2026-04-03T14:26:03Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-03 14:26:03 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/0d572d0fb3201b86bcc66bcbcd7969b1f6d1cb87",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetingClosedCaptions",
+     "text": "API operation id `List Meeting Closed Captions` removed and replaced with `getMeetingClosedCaptions`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetingClosedCaptions/{closedCaptionId}/download",
+     "text": "API operation id `Download Meeting Closed Caption Snippets` removed and replaced with `downloadTranscript`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetingClosedCaptions/{closedCaptionId}/snippets",
+     "text": "API operation id `List Meeting Closed Caption Snippets` removed and replaced with `getMeetingClosedCaptionsSnippets`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

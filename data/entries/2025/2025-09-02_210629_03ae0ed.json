@@ -1,0 +1,39 @@
+{
+ "upstream_commit": "03ae0edc7f21ca21e4da18cca6d721b7d980389d",
+ "upstream_date": "2025-09-02T21:06:29Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-02 21:06:29 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/03ae0edc7f21ca21e4da18cca6d721b7d980389d",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /workspaces",
+     "text": "added the new optional `query` request parameter `customAttribute`",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /workspaces`",
+     "location": "parameter `customAttribute` (query) description",
+     "kind": "added",
+     "snippet": "List workspaces with given custom attribute key.",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

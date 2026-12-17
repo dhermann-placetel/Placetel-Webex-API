@@ -1,0 +1,31 @@
+{
+ "upstream_commit": "4e5e2016a317c93b84618c4b49902be8789867d1",
+ "upstream_date": "2026-12-02T06:11:08Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-12-02 06:11:08 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/4e5e2016a317c93b84618c4b49902be8789867d1",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`PUT /people/{personId}`",
+     "location": "request body \u203a field `addresses` description",
+     "kind": "changed",
+     "snippet": "A person's addresses.**Send an array of address objects, even for a single address.**",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

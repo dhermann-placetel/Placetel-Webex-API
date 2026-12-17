@@ -1,0 +1,105 @@
+{
+ "upstream_commit": "7cc10156279450b5f657e553ef0f3c3abc4a1147",
+ "upstream_date": "2026-06-30T20:50:22Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-06-30 20:50:22 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/7cc10156279450b5f657e553ef0f3c3abc4a1147",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "added the new optional request property `digitalInboxEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `businessTextingEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `digitalInboxEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `numberUsageType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the new optional request property `digitalInboxEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/config/queues",
+     "text": "added the new optional `query` request parameter `digitalInboxEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/queues",
+     "text": "added the optional property `queues/items/digitalInboxEnabled` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/queues`",
+     "location": "parameter `digitalInboxEnabled` (query) description",
+     "kind": "added",
+     "snippet": "Returns only the list of call queues with digital inbox enabled when `true`, or disabled when `false`. This query parameter is only valid when `hasCxEssentials` is `true`."
+    },
+    {
+     "where": "schema `CreateCallQueueEssentialsObject`",
+     "location": "field `digitalInboxEnabled` description",
+     "kind": "added",
+     "snippet": "Digital Inbox enabled for Queue. This field is applicable for queue which has `hasCxEssentials=true`."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `businessTextingEnabled` description",
+     "kind": "added",
+     "snippet": "Indicates whether business texting is enabled for the primary number assigned to the queue. This field is read-only and cannot be modified through the queue APIs."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `digitalInboxEnabled` description",
+     "kind": "added",
+     "snippet": "Digital Inbox enabled for Queue. This field is applicable for queue which has `hasCxEssentials=true`."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `numberUsageType` description",
+     "kind": "added",
+     "snippet": "Number type of primary number assigned to queue. * `PSTN_NUMBER` - Public Switched Telephone Network (PSTN) number. * `MOBILE_NUMBER` - Mobile number. * `SERVICE_NUMBER` - A number used in high-volume service. * `ELIN` - Emergency Location Identification Number (ELIN), numbers can be used to place emergency calls from a location."
+    },
+    {
+     "where": "schema `ListCallQueueEssentialsObject`",
+     "location": "field `digitalInboxEnabled` description",
+     "kind": "added",
+     "snippet": "Digital Inbox enabled for Queue. This field is applicable for queue which has `hasCxEssentials=true`."
+    },
+    {
+     "where": "schema `ModifyCallQueueObject`",
+     "location": "field `digitalInboxEnabled` description",
+     "kind": "added",
+     "snippet": "Digital Inbox enabled for Queue. This field is applicable for queue which has `hasCxEssentials=true`."
+    }
+   ],
+   "descriptions_total": 7,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

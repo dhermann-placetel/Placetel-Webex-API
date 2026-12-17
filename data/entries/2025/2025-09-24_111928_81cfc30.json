@@ -1,0 +1,129 @@
+{
+ "upstream_commit": "81cfc30acee34ae5b6bc1369e95693dd24c04f72",
+ "upstream_date": "2025-09-24T11:19:28Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-24 11:19:28 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/81cfc30acee34ae5b6bc1369e95693dd24c04f72",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/availableCallerIds",
+     "text": "the response property `availableCallerIds/items/name` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering",
+     "text": "the response property `enabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering",
+     "text": "the response property `filterType` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "the response property `callsFrom` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "the response property `filterEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "the response property `filterName` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/screening",
+     "text": "the response property `alertAnywhereLocationEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/screening",
+     "text": "the response property `alertMobilityLocationEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/screening",
+     "text": "the response property `alertSharedCallAppearanceLocationEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/screening",
+     "text": "the response property `alertType` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/screening",
+     "text": "the response property `enabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/queues",
+     "text": "the response property `queues/items/allowLogOffEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/availableCallerIds",
+     "text": "the response property `availableCallerIds/items/name` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/queues",
+     "text": "the response property `queues/items/allowLogOffEnabled` became required for the status `200`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `UserNumber`",
+     "location": "field `enterprise` description",
+     "kind": "changed",
+     "snippet": "Enterprise number of the user.**This always combines the location routing prefix with the user's extension, and is only present when both are present. That is, the location has a routing prefix and the user has an extension.**"
+    },
+    {
+     "where": "schema `UserNumber`",
+     "location": "field `esn` description",
+     "kind": "changed",
+     "snippet": "Enterprise Significant ~~Numbers~~ **Number.** ~~(Routing~~ **This combines the location routing** prefix ~~+~~ **and** extension ~~of~~ **when** ~~a~~ **both** ~~person~~ **are** ~~or~~ **set,** ~~workspace).~~ **and only the extension when the location routing prefix is not set. if the extension is not set, the esn is not present.**"
+    },
+    {
+     "where": "schema `UserNumber`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension of the user.**This is always the user's extension, only present if the user has an extension.**"
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "upstream_commit": "5581233451e1a7231ff589644b78892840353915",
+ "upstream_date": "2025-09-24T11:36:19Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-24 11:36:18 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/5581233451e1a7231ff589644b78892840353915",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements",
+     "summary": "Read the List of Auto Attendant Announcement Files"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements/{fileName}",
+     "summary": "Delete a Auto Attendant Announcement File"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants",
+     "text": "added the new optional request property `afterHoursMenu/callTreatment` (shared schema: `PostHoursMenuObject`, also at `businessHoursMenu/callTreatment`)"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the optional property `afterHoursMenu/callTreatment` to the response with the `200` status (shared schema: `HoursMenuGetObject`, also at `businessHoursMenu/callTreatment`)"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the new optional request property `afterHoursMenu/callTreatment` (shared schema: `HoursMenuObject`, also at `businessHoursMenu/callTreatment`)"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `HoursMenuGetObject`",
+     "location": "field `callTreatment` description",
+     "kind": "added",
+     "snippet": "Call treatment details."
+    },
+    {
+     "where": "schema `HoursMenuObject`",
+     "location": "field `callTreatment` description",
+     "kind": "added",
+     "snippet": "Call treatment details."
+    },
+    {
+     "where": "schema `PostHoursMenuObject`",
+     "location": "field `callTreatment` description",
+     "kind": "added",
+     "snippet": "Call treatment details."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

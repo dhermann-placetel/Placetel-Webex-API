@@ -1,0 +1,57 @@
+{
+ "upstream_commit": "d2f7bfd5b33026a996e1914eeac7e3ed5be5b3d3",
+ "upstream_date": "2025-07-25T20:24:48Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-07-25 20:24:47 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/d2f7bfd5b33026a996e1914eeac7e3ed5be5b3d3",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/numbers",
+     "text": "API operation id `Activate Phone Numbers in a location` removed and replaced with `Manage Number State in a location`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/numbers",
+     "text": "added the new optional request property `action`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/numbers`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Activate**or deactivate** the specified set \u2026 will not activate **or deactivate** mobile numbers. ~~Activating a~~ **Managing** phone number**state** in a location \u2026 (LGW) and Non-integrated ~~CPP. It should never be used for locations with integrated PSTN connection types like Cisco Calling Plans or Integrated CCP because backend data issues may occur.</Callout></div>~~ **CCP.</Callout></div>**"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/numbers`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Activate~~ **Manage** ~~Phone~~ **Number** ~~Numbers~~ **State** in a location"
+    },
+    {
+     "where": "schema `NumbersRequest`",
+     "location": "field `action` description",
+     "kind": "added",
+     "snippet": "Specifies the action to execute on the provided phone numbers. If no action is specified, the default is set to ACTIVATE. For DEACTIVATE action here are few limitations: 1) a maximum of 500 phone numbers can be processed, 2) the numbers must be unassigned, 3) the numbers cannot serve as ECBN (Emergency Callback Number), 4) the numbers must not be mobile numbers, and 5) this action is only applicab \u2026"
+    },
+    {
+     "where": "schema `NumbersRequest`",
+     "location": "field `phoneNumbers` description",
+     "kind": "changed",
+     "snippet": "List of phone numbers ~~that~~ **whose** ~~need~~ **activation state will be modified according** to ~~be~~ **the** ~~added.~~ **specified action.**"
+    }
+   ],
+   "descriptions_total": 4,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

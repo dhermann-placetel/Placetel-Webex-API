@@ -1,0 +1,86 @@
+{
+ "upstream_commit": "55caafd9bc833140554dcd4792a7a457bf674db8",
+ "upstream_date": "2026-03-12T03:58:43Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-03-12 03:58:43 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/55caafd9bc833140554dcd4792a7a457bf674db8",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `CustomerGroupPatchRequest`",
+     "location": "field `displayName` description",
+     "kind": "changed",
+     "snippet": "A human readable \u2026 the Customer Group.**Maximum length: 256 characters.**"
+    },
+    {
+     "where": "schema `CustomerGroupRequest`",
+     "location": "field `displayName` description",
+     "kind": "changed",
+     "snippet": "A human readable \u2026 unique per org.**Maximum length: 256 characters.**"
+    },
+    {
+     "where": "schema `PatchManagedBy`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Select schema for adding or deleting an admin."
+    },
+    {
+     "where": "schema `PatchManagedBy`",
+     "location": "field `id` description",
+     "kind": "removed",
+     "snippet": "Entryuuid of the user."
+    },
+    {
+     "where": "schema `PatchManagedBy`",
+     "location": "field `operation` description",
+     "kind": "removed",
+     "snippet": "Operation to perform on the admin."
+    },
+    {
+     "where": "schema `PatchManagedBy`",
+     "location": "field `orgId` description",
+     "kind": "removed",
+     "snippet": "The admin's organization ID."
+    },
+    {
+     "where": "schema `PatchManagedBy`",
+     "location": "field `roles` description",
+     "kind": "removed",
+     "snippet": "The roles assigned to the admin."
+    },
+    {
+     "where": "schema `PatchManagedBy`",
+     "location": "field `type` description",
+     "kind": "removed",
+     "snippet": "Type of administrator."
+    },
+    {
+     "where": "schema `PatchMember`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Select schema for adding or removing members."
+    },
+    {
+     "where": "schema `PatchMember`",
+     "location": "field `operation` description",
+     "kind": "removed",
+     "snippet": "Only \"delete\" operation is supported for removing members. No operation needs to be selected for adding new members."
+    },
+    {
+     "where": "schema `PatchMember`",
+     "location": "field `value` description",
+     "kind": "removed",
+     "snippet": "The entryuuid of customer org."
+    }
+   ],
+   "descriptions_total": 11,
+   "file": "webex-admin.json"
+  }
+ ]
+}

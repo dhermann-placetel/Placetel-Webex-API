@@ -1,0 +1,139 @@
+{
+ "upstream_commit": "1a04dbbaa9c9dec17ed590096353a2d64fafef5f",
+ "upstream_date": "2025-07-25T18:26:22Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-07-25 18:26:22 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/1a04dbbaa9c9dec17ed590096353a2d64fafef5f",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "summary": "Search Shared-Line Appearance Members New"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/applications/members",
+     "summary": "Get Shared-Line Appearance Members New"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/members",
+     "summary": "Put Shared-Line Appearance Members New"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [
+    {
+     "endpoint": "GET /people/{personId}/features/applications",
+     "summary": "Retrieve a person's Application Services Settings New",
+     "text": "endpoint deprecated"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "summary": "Search Shared-Line Appearance Members",
+     "text": "endpoint deprecated"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "summary": "Get Shared-Line Appearance Members",
+     "text": "endpoint deprecated"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "summary": "Put Shared-Line Appearance Members",
+     "text": "endpoint deprecated"
+    }
+   ],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "API operation id `Retrieve a person's Application Services Settings` removed and replaced with `Retrieve_A_Persons_Application_Services_Settings_New`"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "API tag `User Call Settings (2/2)` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "API tag `User Call Settings (1/2)` removed"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "added the optional property `mobileClientId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "added the optional property `tabletClientId` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /people/{personId}/features/applications`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**Gets mobile and PC applications settings for a user.** Application services let \u2026 Webex Calling app. ~~This API requires~~ **Requires** a full, user, \u2026 a scope of ~~spark-admin:people_read.~~ **`spark-admin:telephony_config_read`.**"
+    },
+    {
+     "where": "`GET /people/{personId}/features/applications`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Retrieve a person's Application Services Settings**New**"
+    },
+    {
+     "where": "schema `ApplicationsSetting`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Application services settings for a user. Application services let you determine the ringing behavior for calls made to people in certain scenarios. You can also specify which devices can download the Webex Calling app."
+    },
+    {
+     "where": "schema `ApplicationsSetting`",
+     "location": "field `browserClientEnabled` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates** ~~`true`,~~ **that** the browser Webex \u2026 enabled for use."
+    },
+    {
+     "where": "schema `ApplicationsSetting`",
+     "location": "field `desktopClientEnabled` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates** ~~`true`,~~ **that** the desktop Webex \u2026 enabled for use."
+    },
+    {
+     "where": "schema `ApplicationsSetting`",
+     "location": "field `mobileClientEnabled` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates** ~~`true`,~~ **that** the mobile Webex \u2026 enabled for use."
+    },
+    {
+     "where": "schema `ApplicationsSetting`",
+     "location": "field `mobileClientId` description",
+     "kind": "added",
+     "snippet": "Device ID of Mobile client. Returns only if `mobileClientEnabled` is true."
+    },
+    {
+     "where": "schema `ApplicationsSetting`",
+     "location": "field `tabletClientEnabled` description",
+     "kind": "changed",
+     "snippet": "~~If~~ **Indicates** ~~`true`,~~ **that** the tablet Webex \u2026 enabled for use."
+    },
+    {
+     "where": "schema `ApplicationsSetting`",
+     "location": "field `tabletClientId` description",
+     "kind": "added",
+     "snippet": "Device ID of Tablet client. Returns only if `tabletClientEnabled` is true."
+    }
+   ],
+   "descriptions_total": 9,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

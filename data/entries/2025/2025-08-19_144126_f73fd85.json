@@ -1,0 +1,28 @@
+{
+ "upstream_commit": "f73fd85c939ee9f077e549b4b135f6e8450e1ae2",
+ "upstream_date": "2025-08-19T14:41:26Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-19 14:41:26 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/f73fd85c939ee9f077e549b4b135f6e8450e1ae2",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/webexGoOverride",
+     "summary": "Get My WebexGoOverride Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/webexGoOverride",
+     "summary": "Update My WebexGoOverride Settings"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

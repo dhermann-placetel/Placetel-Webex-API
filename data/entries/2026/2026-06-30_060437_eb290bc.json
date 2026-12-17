@@ -1,0 +1,45 @@
+{
+ "upstream_commit": "eb290bc28eab1d42b0f8764793a4c900577347d0",
+ "upstream_date": "2026-06-30T06:04:37Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-06-30 06:04:37 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/eb290bc28eab1d42b0f8764793a4c900577347d0",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "DELETE /telephony/config/supervisors",
+     "text": "added the new optional request property `hasCxEssentials`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/config/supervisors`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Deletes~~ **Delete the Call Queue or Customer Assist** supervisors ~~in bulk from~~ **for** an organization.**Once you remove the supervisor, assigned agents will lose their supervisor assignments.** Supervisors are users \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`DELETE /telephony/config/supervisors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete ~~Bulk~~ **the Call Queue or Customer Assist** Supervisors"
+    },
+    {
+     "where": "schema `BulkSupervisorsDelete`",
+     "location": "field `hasCxEssentials` description",
+     "kind": "added",
+     "snippet": "Delete the Customer Assist supervisors, when `true`. Otherwise delete the Call Queue supervisors. The default value is `false`."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

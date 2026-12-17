@@ -1,0 +1,45 @@
+{
+ "upstream_commit": "0506ff4ec663b8f8616b6cc19e747d41a53f10a0",
+ "upstream_date": "2025-11-07T08:12:27Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-11-07 08:12:27 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/0506ff4ec663b8f8616b6cc19e747d41a53f10a0",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /cdr_feed",
+     "text": "for the `query` request parameter `max`, default value was changed from `500.00` to `5000.00`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /cdr_feed`",
+     "location": "parameter `endTime` (query) description",
+     "kind": "changed",
+     "snippet": "Time of the \u2026 48 hours, and ~~be~~ formatted as `YYYY-MM-DDTHH:MM:SS.mmmZ`."
+    },
+    {
+     "where": "`GET /cdr_feed`",
+     "location": "parameter `max` (query) description",
+     "kind": "changed",
+     "snippet": "Limit the maximum \u2026 The range is ~~1~~ **500** to ~~500.~~ **5000. Values below 500 are automatically adjusted up to 500, and values above 5000 are automatically adjusted down to 5000.** When the API \u2026 have been collected. ~~API~~ **For** ~~requests~~ **instance,** ~~for~~ **let's say** the ~~next pages can be requested immediately and do not count towards~~ **initial** API ~~rate~~ **request** ~~~~ \u2026"
+    },
+    {
+     "where": "`GET /cdr_feed`",
+     "location": "parameter `startTime` (query) description",
+     "kind": "changed",
+     "snippet": "Time of the \u2026 hours ago, and ~~be~~ formatted as `YYYY-MM-DDTHH:MM:SS.mmmZ`."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

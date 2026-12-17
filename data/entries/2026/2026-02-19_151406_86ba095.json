@@ -1,0 +1,57 @@
+{
+ "upstream_commit": "86ba095524d8be7d2eccfdbb7b3b440a52f9ef57",
+ "upstream_date": "2026-02-19T15:14:06Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-19 15:14:06 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/86ba095524d8be7d2eccfdbb7b3b440a52f9ef57",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-property-max-items-set",
+     "endpoint": "PUT /people/{personId}/features/monitoring",
+     "text": "the `monitoredElements` request property's maxItems was set to `50`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-max-items-set",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/monitoring",
+     "text": "the `monitoredElements` request property's maxItems was set to `50`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`PUT /people/{personId}/features/monitoring`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modifies the monitoring \u2026 on that extension. **The number of monitored elements is limited to 50.** This API requires \u2026 the `spark-admin:people_write` scope."
+    },
+    {
+     "where": "`PUT /workspaces/{workspaceId}/features/monitoring`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify Monitoring settings \u2026 call park extension. **The number of monitored elements is limited to 50.** This API requires \u2026 update workspace settings."
+    },
+    {
+     "where": "schema `MonitoringSettingsPut`",
+     "location": "field `monitoredElements` description",
+     "kind": "changed",
+     "snippet": "Identifiers of monitored \u2026 will be modified.**Maximum 50 elements.**"
+    },
+    {
+     "where": "schema `UserMonitoringPatch`",
+     "location": "field `monitoredElements` description",
+     "kind": "changed",
+     "snippet": "Array of ID strings of monitored elements.**Maximum 50 elements.**"
+    }
+   ],
+   "descriptions_total": 4,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

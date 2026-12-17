@@ -1,0 +1,108 @@
+{
+ "upstream_commit": "a3197a42438ba1e06197c2bba3caf34a5b8c9a78",
+ "upstream_date": "2026-01-19T07:33:41Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-19 07:33:40 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/a3197a42438ba1e06197c2bba3caf34a5b8c9a78",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /group/recordings",
+     "summary": "List Group Recordings",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "endpoint": "GET /group/recordings/{recordingId}",
+     "summary": "Get Group Recording Details",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /admin/recordings/{recordingId}",
+     "text": "API operation id `Delete a Recording By an Admin` removed and replaced with `adminDeleteRecordingById`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /recordings/purge",
+     "text": "API operation id `Purge Recordings from Recycle Bin` removed and replaced with `bulkPurgeRecordings`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /recordings/restore",
+     "text": "API operation id `Restore Recordings from Recycle Bin` removed and replaced with `bulkRestoreRecordings`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /recordings/softDelete",
+     "text": "API operation id `Move Recordings into the Recycle Bin` removed and replaced with `bulkSoftDeleteRecordings`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /recordings/{recordingId}",
+     "text": "API operation id `Delete a Recording` removed and replaced with `deleteRecordingByRecordId`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /recordings/{recordingId}",
+     "text": "API operation id `Get Recording Details` removed and replaced with `getRecordByRecordId`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /recordings/{recordingId}/accessList",
+     "text": "API operation id `Share a Recording` removed and replaced with `updateRecordingShare`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /admin/recordings`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "List Recordings For~~an~~ Admin or Compliance Officer",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

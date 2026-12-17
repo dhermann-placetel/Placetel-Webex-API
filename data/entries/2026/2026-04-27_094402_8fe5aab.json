@@ -1,0 +1,113 @@
+{
+ "upstream_commit": "8fe5aab68064ed14df96fa613b6cfc6164afc8c8",
+ "upstream_date": "2026-04-27T09:44:02Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-27 09:44:02 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/8fe5aab68064ed14df96fa613b6cfc6164afc8c8",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /hds/organizations/{organizationId}/database",
+     "summary": "Get database details for the HDS organization"
+    },
+    {
+     "endpoint": "GET /hds/organizations/{organizationId}/tenants",
+     "summary": "Get Multi-Tenant HDS organization details"
+    }
+   ],
+   "endpoints_removed": [
+    {
+     "endpoint": "GET /hds/organizations/{organizationId}/database/details",
+     "summary": "Get database details for the HDS organization",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /hds/organizations/{organizationId}/multiTenant",
+     "summary": "Get Multi-Tenant HDS organization details",
+     "deprecated_first": false
+    }
+   ],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `databaseDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `databaseDetailsItems`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `multiTenantHDSOrgDetailsItems`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `databaseDetailsResponse`",
+     "location": "field `context` description",
+     "kind": "added",
+     "snippet": "Context for the response payload."
+    },
+    {
+     "where": "schema `databaseDetailsResponse`",
+     "location": "field `context.orgId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the organization."
+    },
+    {
+     "where": "schema `databaseDetailsResponse`",
+     "location": "field `databaseType` description",
+     "kind": "added",
+     "snippet": "Type of the database."
+    },
+    {
+     "where": "schema `databaseDetailsResponse`",
+     "location": "field `databaseVersion` description",
+     "kind": "added",
+     "snippet": "Version of the database."
+    },
+    {
+     "where": "schema `databaseDetailsResponse`",
+     "location": "field `items` description",
+     "kind": "removed",
+     "snippet": "Response for database details API"
+    },
+    {
+     "where": "schema `multiTenantHDSOrgDetailsResponse`",
+     "location": "field `context` description",
+     "kind": "added",
+     "snippet": "Metadata information about the response payload."
+    },
+    {
+     "where": "schema `multiTenantHDSOrgDetailsResponse`",
+     "location": "field `context.partnerOrgId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the partner organization."
+    },
+    {
+     "where": "schema `multiTenantHDSOrgDetailsResponse`",
+     "location": "field `items` description",
+     "kind": "removed",
+     "snippet": "Response for multi-tenant HDS organization details API"
+    },
+    {
+     "where": "schema `multiTenantHDSOrgDetailsResponse`",
+     "location": "field `tenants` description",
+     "kind": "added",
+     "snippet": "List of tenant organizations under the partner organization."
+    }
+   ],
+   "descriptions_total": 9,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

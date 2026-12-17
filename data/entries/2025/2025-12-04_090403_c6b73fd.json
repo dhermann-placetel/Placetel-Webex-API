@@ -1,0 +1,483 @@
+{
+ "upstream_commit": "c6b73fd7839af8c055238aeb615ea01daecef034",
+ "upstream_date": "2025-12-04T09:04:03Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-04 09:04:03 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/c6b73fd7839af8c055238aeb615ea01daecef034",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`GET /admin/recordings`",
+     "location": "parameter `integrationTag` (query) description",
+     "kind": "changed",
+     "snippet": "External key of \u2026 Opportunity ID, etc.**An integrationTag created by one client cannot be accessed or used as a filtering parameter by another client. For example, if a meeting has an `integrationTag` of \"Sales\" which is created by the client behind the developer portal, then this integrationTag can't be accessed on the meeting or its recordings by another client. Neither can it be used to filter** \u2026",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /recordings`",
+     "location": "parameter `integrationTag` (query) description",
+     "kind": "changed",
+     "snippet": "External key of \u2026 Opportunity ID, etc.**An integrationTag created by one client cannot be accessed or used as a filtering parameter by another client. For example, if a meeting has an `integrationTag` of \"Sales\" which is created by the client behind the developer portal, then this integrationTag can't be accessed on the meeting or its recordings by another client. Neither can it be used to filter** \u2026",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /admin/meetings",
+     "text": "API operation id `List Meetings By an Admin` removed and replaced with `adminListMeetings`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /admin/meetings",
+     "text": "for the `query` request parameter `current`, default value was changed from `true` to `true`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /admin/meetings/{meetingId}",
+     "text": "API operation id `Get a Meeting By an Admin` removed and replaced with `adminGetMeetingById`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /admin/meetings/{meetingId}",
+     "text": "for the `query` request parameter `current`, default value was changed from `false` to `false`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings",
+     "text": "API operation id `List Meetings` removed and replaced with `listMeetings`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "GET /meetings",
+     "text": "for the `query` request parameter `from`, default value `When `meetingType` is `scheduledMeeting` by explicitly setting it or defaulting to this value, the `from` if not specified equals `to` minus 7 days; if `to` is also not specified, the default value for `from` is the current date and time.  When `meetingType` is `meeting`, the `from` if not specified equals `to` minus 7 days; if `to` is also not specified, the default value for `from` is 7 days before the current date and time.` was removed"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "GET /meetings",
+     "text": "for the `query` request parameter `max`, default value `10.00` was removed"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "GET /meetings",
+     "text": "for the `query` request parameter `meetingType`, default value `meetingSeries` was removed"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "GET /meetings",
+     "text": "for the `query` request parameter `to`, default value `When `meetingType` is `scheduledMeeting` by explicitly setting it or defaulting to this value, the `to` if not specified equals `from` plus 7 days; if `from` is also not specified, the default value for `to` is 7 days after current date and time.  When `meetingType` is `meeting`, the `to` if not specified equals `from` plus 7 days; if `from` is also not specified, the default value for `to` is the current date and time.` was removed"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings",
+     "text": "API operation id `Create a Meeting` removed and replaced with `createMeeting`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/controls",
+     "text": "API operation id `Get Meeting Control Status` removed and replaced with `getMeetingControl`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /meetings/controls",
+     "text": "API operation id `Update Meeting Control Status` removed and replaced with `updateMeetingControl`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/join",
+     "text": "API operation id `Join a Meeting` removed and replaced with `meetingJoin`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/reassignHost",
+     "text": "API operation id `Reassign Meetings to a New Host` removed and replaced with `reassignHost`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/sessionTypes",
+     "text": "API operation id `List Meeting Session Types` removed and replaced with `listMeetingSessionTypes`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/sessionTypes/{sessionTypeId}",
+     "text": "API operation id `Get a Meeting Session Type` removed and replaced with `getMeetingSessionTypeById`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/templates",
+     "text": "API operation id `List Meeting Templates` removed and replaced with `listTemplates`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "GET /meetings/templates",
+     "text": "for the `query` request parameter `locale`, default value `en_US` was removed"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/templates/{templateId}",
+     "text": "API operation id `Get a Meeting Template` removed and replaced with `getTemplateById`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/trackingCodes",
+     "text": "API operation id `List Meeting Tracking Codes` removed and replaced with `getMeetingHostTrackingCodes`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /meetings/{meetingId}",
+     "text": "API operation id `Delete a Meeting` removed and replaced with `deleteMeeting`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "DELETE /meetings/{meetingId}",
+     "text": "for the `query` request parameter `sendEmail`, default value was changed from `true` to `true`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "API operation id `Get a Meeting` removed and replaced with `getMeetingById`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /meetings/{meetingId}",
+     "text": "for the `query` request parameter `current`, default value was changed from `false` to `false`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PATCH /meetings/{meetingId}",
+     "text": "API operation id `Patch a Meeting` removed and replaced with `patchMeeting`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /meetings/{meetingId}",
+     "text": "API operation id `Update a Meeting` removed and replaced with `updateMeeting`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /meetings/{meetingId}/breakoutSessions",
+     "text": "API operation id `Delete Meeting Breakout Sessions` removed and replaced with `deleteBreakoutSessions`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}/breakoutSessions",
+     "text": "API operation id `List Meeting Breakout Sessions` removed and replaced with `listBreakoutSessions`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /meetings/{meetingId}/breakoutSessions",
+     "text": "API operation id `Update Meeting Breakout Sessions` removed and replaced with `updateBreakoutSessions`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/{meetingId}/end",
+     "text": "API operation id `End a Meeting` removed and replaced with `endMeeting`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}/interpreters",
+     "text": "API operation id `List Meeting Interpreters` removed and replaced with `listInterpreters`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/{meetingId}/interpreters",
+     "text": "API operation id `Create a Meeting Interpreter` removed and replaced with `createInterpreter`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /meetings/{meetingId}/interpreters/{interpreterId}",
+     "text": "API operation id `Delete a Meeting Interpreter` removed and replaced with `deleteInterpreterById`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "DELETE /meetings/{meetingId}/interpreters/{interpreterId}",
+     "text": "for the `query` request parameter `sendEmail`, default value was changed from `true` to `true`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}/interpreters/{interpreterId}",
+     "text": "API operation id `Get a Meeting Interpreter` removed and replaced with `getInterpreterById`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /meetings/{meetingId}/interpreters/{interpreterId}",
+     "text": "API operation id `Update a Meeting Interpreter` removed and replaced with `updateInterpreterById`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}/invitationSources",
+     "text": "API operation id `List Invitation Sources` removed and replaced with `listInvitationSources`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/{meetingId}/invitationSources",
+     "text": "API operation id `Create Invitation Sources` removed and replaced with `createInvitationSources`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}/registrants",
+     "text": "API operation id `List Meeting Registrants` removed and replaced with `listMeetingRegistrants`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /meetings/{meetingId}/registrants",
+     "text": "for the `query` request parameter `current`, default value was changed from `false` to `false`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "GET /meetings/{meetingId}/registrants",
+     "text": "for the `query` request parameter `max`, default value `10.00` was removed"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/{meetingId}/registrants",
+     "text": "API operation id `Register a Meeting Registrant` removed and replaced with `createRegistrant`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "POST /meetings/{meetingId}/registrants",
+     "text": "for the `query` request parameter `current`, default value was changed from `false` to `false`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/{meetingId}/registrants/bulkInsert",
+     "text": "API operation id `Batch register Meeting Registrants` removed and replaced with `createRegistrants`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "POST /meetings/{meetingId}/registrants/bulkInsert",
+     "text": "for the `query` request parameter `current`, default value was changed from `false` to `false`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/{meetingId}/registrants/query",
+     "text": "API operation id `Query Meeting Registrants` removed and replaced with `queryMeetingRegistrants`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "POST /meetings/{meetingId}/registrants/query",
+     "text": "for the `query` request parameter `current`, default value was changed from `false` to `false`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "POST /meetings/{meetingId}/registrants/query",
+     "text": "for the `query` request parameter `max`, default value `10.00` was removed"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /meetings/{meetingId}/registrants/{registrantId}",
+     "text": "API operation id `Delete a Meeting Registrant` removed and replaced with `deleteRegistrant`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "DELETE /meetings/{meetingId}/registrants/{registrantId}",
+     "text": "for the `query` request parameter `current`, default value was changed from `false` to `false`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}/registrants/{registrantId}",
+     "text": "API operation id `Get Detailed Information for a Meeting Registrant` removed and replaced with `getRegistrant`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /meetings/{meetingId}/registrants/{registrantId}",
+     "text": "for the `query` request parameter `current`, default value was changed from `false` to `false`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/{meetingId}/registrants/{statusOpType}",
+     "text": "API operation id `Batch Update Meeting Registrants status` removed and replaced with `batchUpdateMeetingRegistrantStatus`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /meetings/{meetingId}/registration",
+     "text": "API operation id `Delete Meeting Registration Form` removed and replaced with `deleteMeetingRegistration`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}/registration",
+     "text": "API operation id `Get registration form for a meeting` removed and replaced with `getMeetingRegistration`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-changed",
+     "endpoint": "GET /meetings/{meetingId}/registration",
+     "text": "for the `query` request parameter `current`, default value was changed from `false` to `false`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /meetings/{meetingId}/registration",
+     "text": "API operation id `Update Meeting Registration Form` removed and replaced with `updateMeetingRegistration`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /meetings/{meetingId}/simultaneousInterpretation",
+     "text": "API operation id `Update Meeting Simultaneous interpretation` removed and replaced with `updateMeetingSimultaneousInterpretation`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}/survey",
+     "text": "API operation id `Get a Meeting Survey` removed and replaced with `getSurveyByMeetingId`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /meetings/{meetingId}/surveyLinks",
+     "text": "API operation id `Get Meeting Survey Links` removed and replaced with `generateSurveyLink`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /meetings/{meetingId}/surveyResults",
+     "text": "API operation id `List Meeting Survey Results` removed and replaced with `listSurveyResultsByMeetingId`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-removed",
+     "endpoint": "GET /meetings/{meetingId}/surveyResults",
+     "text": "for the `query` request parameter `max`, default value `10.00` was removed"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /meetings/{meetingId}/registrants`",
+     "location": "parameter `max` (query) description",
+     "kind": "changed",
+     "snippet": "Limit the maximum \u2026 up to 100.**The default is 10.**"
+    },
+    {
+     "where": "`GET /meetings/{meetingId}/surveyResults`",
+     "location": "parameter `max` (query) description",
+     "kind": "changed",
+     "snippet": "Limit the maximum \u2026 up to 100.**The default is 10.**"
+    },
+    {
+     "where": "`GET /meetings`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "<div><Callout type=\"info\">The previous \u2026 range. * If **`meetingType` is specified and equals `meeting`, it lists ongoing and ended instances of the meeting series. The default value of `from` and `to` is: `from` equals the current date and time minus 7 days, and `to` equals the current date and time. * If** `meetingSeriesId`~~parameter~~ is specified, `meetingNumber`, \u2026 if not specified."
+    },
+    {
+     "where": "`GET /meetings`",
+     "location": "parameter `from` (query) description",
+     "kind": "changed",
+     "snippet": "Start date and \u2026 `roomId` is specified.**When `meetingType` is `meetingSeries`(either explicitly set or by default), if `to` is specified, the default value for `from` is `to` minus 7 days. If `to` is also not specified, the default value for `from` is the current date and time. When `meetingType` is `scheduledMeeting`, `from` is the same as above. When `meetingType` is `meeting`, if `to` is speci** \u2026"
+    },
+    {
+     "where": "`GET /meetings`",
+     "location": "parameter `integrationTag` (query) description",
+     "kind": "changed",
+     "snippet": "External key created \u2026 Opportunity ID, etc.**An integrationTag created by one client cannot be accessed or used as a filtering parameter by another client. For example, if a meeting has an `integrationTag` of \"Sales\" which is created by the client behind the developer portal, then this integrationTag can't be accessed on the meeting or its recordings by another client. Neither can it be used to fi** \u2026"
+    },
+    {
+     "where": "`GET /meetings`",
+     "location": "parameter `max` (query) description",
+     "kind": "changed",
+     "snippet": "Limit the maximum \u2026 `roomId` is specified.**The default value is 10.**"
+    },
+    {
+     "where": "`GET /meetings`",
+     "location": "parameter `meetingSeriesId` (query) description",
+     "kind": "changed",
+     "snippet": "Unique identifier for \u2026 is not supported.**If `meetingSeriesId` is specified, it lists all occurrences and instances of the meeting series by default; with `meetingType` of `scheduledMeeting`, it lists occurrences; with `meetingType` of `meeting`, it lists ongoing and ended instances.**"
+    },
+    {
+     "where": "`GET /meetings`",
+     "location": "parameter `to` (query) description",
+     "kind": "changed",
+     "snippet": "End date and \u2026 `roomId` is specified.**When `meetingType` is `meetingSeries`(either explicitly set or by default), if `from` is specified, the default value for `to` is `from` plus 7 days. If `from` is also not specified, the default value for `to` is 7 days after the current date and time. When `meetingType` is `scheduledMeeting`, `to` is the same as above. When `meetingType` is `meeting`, if `fr** \u2026"
+    },
+    {
+     "where": "`POST /meetings/reassignHost`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Reassigns a list \u2026 the new host.**After the reassignment, the original host will receive an email of meeting cancellation. However, the meeting in the original host's calendar will not necessarily be removed because user's calendar, e.g. Outlook calendar, is not managed by the meeting system directly.** **Note**: Only IDs \u2026 Site List](/docs/api/v1/meeting-preferences/get-site-list) API."
+    },
+    {
+     "where": "`POST /meetings/{meetingId}/registrants/query`",
+     "location": "parameter `max` (query) description",
+     "kind": "changed",
+     "snippet": "Limit the maximum \u2026 up to 100.**The default is 10.**"
+    }
+   ],
+   "descriptions_total": 10,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "upstream_commit": "1060bcfa4a77707fea93d58201c131c45a662468",
+ "upstream_date": "2026-02-17T12:24:39Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-17 12:24:39 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/1060bcfa4a77707fea93d58201c131c45a662468",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /people/{personId}/features/callerId",
+     "text": "removed the enum value `FIRST_NAME_LAST_NAME` of the request property `directLineCallerIdName/selection`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /people/{personId}/features/callerId",
+     "text": "removed the enum value `LAST_NAME_FIRST_NAME` of the request property `directLineCallerIdName/selection`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "removed the enum value `FIRST_NAME_LAST_NAME` of the request property `directLineCallerIdName/selection`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "removed the enum value `LAST_NAME_FIRST_NAME` of the request property `directLineCallerIdName/selection`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /people/{personId}/features/callerId",
+     "text": "added the new `FIRSTNAME_LASTNAME` enum value to the request property `directLineCallerIdName/selection`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /people/{personId}/features/callerId",
+     "text": "added the new `LASTNAME_FIRSTNAME` enum value to the request property `directLineCallerIdName/selection`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "added the new `FIRSTNAME_LASTNAME` enum value to the request property `directLineCallerIdName/selection`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "added the new `LASTNAME_FIRSTNAME` enum value to the request property `directLineCallerIdName/selection`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `UserSelectionObject`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `DISPLAY_NAME` - \u2026 virtual line. * ~~`FIRST_NAME_LAST_NAME`~~ **`FIRSTNAME_LASTNAME`** - When this \u2026 virtual line. * ~~`LAST_NAME_FIRST_NAME`~~ **`LASTNAME_FIRSTNAME`** - When this \u2026 this virtual line."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

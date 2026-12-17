@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "c69ff684d4eb6faf922819f5b1af1cad09245dab",
+ "upstream_date": "2025-08-22T04:59:07Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-22 04:59:07 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/c69ff684d4eb6faf922819f5b1af1cad09245dab",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /team/memberships",
+     "text": "API operation id `List Team Memberships` removed and replaced with `listTeamMemberships`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /team/memberships",
+     "text": "API operation id `Create a Team Membership` removed and replaced with `createTeamMembership`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

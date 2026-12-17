@@ -1,0 +1,123 @@
+{
+ "upstream_commit": "23959983cfbdcbd3f29f9e680bbb539ce145ec55",
+ "upstream_date": "2025-08-29T10:16:43Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-29 10:16:43 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/23959983cfbdcbd3f29f9e680bbb539ce145ec55",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/services",
+     "text": "added the new `Barge-in Exempt` enum value to the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/services",
+     "text": "added the new `Directed Call Pickup with Barge-in` enum value to the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/services",
+     "text": "added the new `N-Way Call` enum value to the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/services",
+     "text": "added the new `Three-Way Call` enum value to the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/services",
+     "text": "added the new `Barge-in Exempt` enum value to the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/services",
+     "text": "added the new `Directed Call Pickup with Barge-in` enum value to the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/services",
+     "text": "added the new `N-Way Call` enum value to the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/services",
+     "text": "added the new `Three-Way Call` enum value to the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/services",
+     "text": "removed the `Barge` enum value from the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/services",
+     "text": "removed the `Directed Call Pickup with Barge` enum value from the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/services",
+     "text": "removed the `N` enum value from the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/services",
+     "text": "removed the `Three` enum value from the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/services",
+     "text": "removed the `Barge` enum value from the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/services",
+     "text": "removed the `Directed Call Pickup with Barge` enum value from the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/services",
+     "text": "removed the `N` enum value from the `services/items` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/services",
+     "text": "removed the `Three` enum value from the `services/items` response property for the response status `200`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `ServicesEnum`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `Anonymous Call \u2026 Call Pickup with ~~Barge` - in (string)~~ **Barge-in`** - Allows the \u2026 another call. * ~~`Barge`~~ **`Barge-in** ~~- in Exempt (string)~~ **Exempt`** - Prevents other \u2026 user's phone. * ~~`Three`~~ **`Three-Way** ~~- Way Call (string)~~ **Call`** - Allows the \u2026 receive faxes. * ~~`N`~~ **`N-Way** ~~- Way Call (string)~~ **Call`** - Allows the \u2026 to block calls."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

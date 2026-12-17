@@ -1,0 +1,27 @@
+{
+ "upstream_commit": "0940103c20f7f688996d9d58f27ccf172432a031",
+ "upstream_date": "2026-09-15T08:01:33Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-15 08:01:33 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/0940103c20f7f688996d9d58f27ccf172432a031",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /v1/analytics/callQualityStats",
+     "summary": "Webex Calling Call Quality Stats",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  }
+ ]
+}

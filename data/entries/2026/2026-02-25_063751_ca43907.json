@@ -1,0 +1,140 @@
+{
+ "upstream_commit": "ca43907ba4fe6cabc463c2e091f880eff95cd78a",
+ "upstream_date": "2026-02-25T06:37:51Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-25 06:37:51 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ca43907ba4fe6cabc463c2e091f880eff95cd78a",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `PasswordPolicyObject`",
+     "location": "field `historyCount` description",
+     "kind": "changed",
+     "snippet": "The number of \u2026 one of them.**Must be between 1 and 5, inclusive.**"
+    },
+    {
+     "where": "schema `PasswordPolicyObject`",
+     "location": "field `lockoutDuration` description",
+     "kind": "removed",
+     "snippet": "The locked out user will be unlocked after \"X\" minutes, if is \"0\", the account must remain locked until administrator resets the password."
+    },
+    {
+     "where": "schema `PasswordPolicyObject`",
+     "location": "field `lockoutFailureCount` description",
+     "kind": "removed",
+     "snippet": "The number of times that a user may be allowed to attempt if failed to login. The user will be locked out on \"X\"+1 failed attempt."
+    },
+    {
+     "where": "schema `PasswordPolicyObject`",
+     "location": "field `maxPasswordAge` description",
+     "kind": "changed",
+     "snippet": "The password expired \u2026 every \"X\" days.**Must be between 90 and 1825, inclusive.**"
+    },
+    {
+     "where": "schema `PasswordPolicyObject`",
+     "location": "field `maximumLength` description",
+     "kind": "removed",
+     "snippet": "Maximum length of password, value of \"0\" means unlimited"
+    },
+    {
+     "where": "schema `PasswordPolicyObject`",
+     "location": "field `minPasswordAge` description",
+     "kind": "removed",
+     "snippet": "User can reset password after \"X\" hours."
+    },
+    {
+     "where": "schema `PasswordPolicyObject`",
+     "location": "field `minimumLength` description",
+     "kind": "changed",
+     "snippet": "Minimum length of ~~password~~ **password. Must be between 8 and 256, inclusive.**"
+    },
+    {
+     "where": "schema `PasswordPolicyObject`",
+     "location": "field `minimumSpecial` description",
+     "kind": "changed",
+     "snippet": "Minimum number of special ~~character~~ **characters** included \"~!@#$%^&*()-_=+[]{}|;:,.<>/?\" in password"
+    },
+    {
+     "where": "schema `PasswordPolicyObject`",
+     "location": "field `repeatCharCount` description",
+     "kind": "removed",
+     "snippet": "The password can not contain a substring in which the same character is repeated more than \"X\" times. For example: if value is \"3\", \"aaaa\" will not be acceptable."
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `filterString` description",
+     "kind": "removed",
+     "snippet": "If true, the password can not be user first name, last name and email."
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `historyCount` description",
+     "kind": "changed",
+     "snippet": "The number of \u2026 one of them.**Must be between 1 and 5, inclusive.**"
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `lockoutDuration` description",
+     "kind": "removed",
+     "snippet": "The locked out user will be unlocked after \"X\" minutes, if is \"0\", the account must remain locked until administrator resets the password."
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `lockoutFailureCount` description",
+     "kind": "removed",
+     "snippet": "The number of times that a user may be allowed to attempt to failed login , the user will be locked out on \"X\"+1 failed attempt."
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `maxPasswordAge` description",
+     "kind": "changed",
+     "snippet": "The password expired \u2026 every \"X\" days.**Must be between 90 and 1825, inclusive.**"
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `maximumLength` description",
+     "kind": "removed",
+     "snippet": "Maximum length of password, value of \"0\" means unlimited."
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `minPasswordAge` description",
+     "kind": "removed",
+     "snippet": "User can reset password after \"X\" hours."
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `minimumLength` description",
+     "kind": "changed",
+     "snippet": "Minimum length of password.**Must be between 8 and 256, inclusive.**"
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `repeatCharCount` description",
+     "kind": "removed",
+     "snippet": "The password can not contain a substring which the same character is repeated more than \"X\" times, for example: if value is \"3\", \"aaaa\" will not be acceptable."
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `schemas` description",
+     "kind": "removed",
+     "snippet": "Output JSON schemas."
+    },
+    {
+     "where": "schema `PasswordPolicyResponse`",
+     "location": "field `url` description",
+     "kind": "removed",
+     "snippet": "The password policy location."
+    }
+   ],
+   "descriptions_total": 20,
+   "file": "webex-admin.json"
+  }
+ ]
+}

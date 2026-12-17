@@ -1,0 +1,618 @@
+{
+ "upstream_commit": "4bafa2118b2dd1f03e7ad0296f136939e0b1e544",
+ "upstream_date": "2026-04-28T13:05:03Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-28 13:05:03 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/4bafa2118b2dd1f03e7ad0296f136939e0b1e544",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-body-added-required",
+     "endpoint": "POST /telephony/config/devices/{deviceId}/actions/backgroundImageUpload/invoke",
+     "text": "added required request body",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/supervisors",
+     "text": "the `supervisors/items/agentCount` response's property `type` changed from `string` to `integer` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding",
+     "text": "removed the request property `callForwarding/modes`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding",
+     "text": "removed the request property `callForwarding/modes`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding",
+     "text": "removed the request property `callForwarding/modes`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/autoAttendants",
+     "text": "API operation id `Read the List of Auto Attendants` removed and replaced with `listAutoAttendants`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/huntGroups",
+     "text": "API operation id `Read the List of Hunt Groups` removed and replaced with `listHuntGroups`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants",
+     "text": "API operation id `Create an Auto Attendant` removed and replaced with `createAutoAttendant`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/alternate/availableNumbers",
+     "text": "API operation id `Get Auto Attendant Alternate Available Phone Numbers` removed and replaced with `getAutoAttendantAlternateAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/availableNumbers",
+     "text": "API operation id `Get Auto Attendant Primary Available Phone Numbers` removed and replaced with `getAutoAttendantPrimaryAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/callForwarding/availableNumbers",
+     "text": "API operation id `Get Auto Attendant Call Forward Available Phone Numbers` removed and replaced with `getAutoAttendantCallForwardAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "API operation id `Delete an Auto Attendant` removed and replaced with `deleteAutoAttendant`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "API operation id `Get Details for an Auto Attendant` removed and replaced with `getAutoAttendant`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "API operation id `Update an Auto Attendant` removed and replaced with `updateAutoAttendant`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements",
+     "text": "API operation id `Read the List of Auto Attendant Announcement Files` removed and replaced with `listAutoAttendantAnnouncementFiles`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements/{fileName}",
+     "text": "API operation id `Delete a Auto Attendant Announcement File` removed and replaced with `deleteAutoAttendantAnnouncementFile`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding",
+     "text": "API operation id `Get Call Forwarding Settings for an Auto Attendant` removed and replaced with `getAutoAttendantCallForwardingSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding",
+     "text": "API operation id `Update Call Forwarding Settings for an Auto Attendant` removed and replaced with `updateAutoAttendantCallForwardingSettings`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding",
+     "text": "added the new optional request property `callForwarding/operatingModes`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/actions/switchMode/invoke",
+     "text": "API operation id `Switch Mode for Call Forwarding Settings for an Auto Attendant` removed and replaced with `switchAutoAttendantCallForwardingMode`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules",
+     "text": "API operation id `Create a Selective Call Forwarding Rule for an Auto Attendant` removed and replaced with `createAutoAttendantSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "API operation id `Delete a Selective Call Forwarding Rule for an Auto Attendant` removed and replaced with `deleteAutoAttendantSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "API operation id `Get Selective Call Forwarding Rule for an Auto Attendant` removed and replaced with `getAutoAttendantSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "API operation id `Update Selective Call Forwarding Rule for an Auto Attendant` removed and replaced with `updateAutoAttendantSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/huntGroups",
+     "text": "API operation id `Create a Hunt Group` removed and replaced with `createHuntGroup`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/alternate/availableNumbers",
+     "text": "API operation id `Get Hunt Group Alternate Available Phone Numbers` removed and replaced with `getHuntGroupAlternateAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/availableNumbers",
+     "text": "API operation id `Get Hunt Group Primary Available Phone Numbers` removed and replaced with `getHuntGroupPrimaryAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/callForwarding/availableNumbers",
+     "text": "API operation id `Get Hunt Group Call Forward Available Phone Numbers` removed and replaced with `getHuntGroupCallForwardAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}",
+     "text": "API operation id `Delete a Hunt Group` removed and replaced with `deleteHuntGroup`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}",
+     "text": "API operation id `Get Details for a Hunt Group` removed and replaced with `getHuntGroup`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}",
+     "text": "API operation id `Update a Hunt Group` removed and replaced with `updateHuntGroup`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding",
+     "text": "API operation id `Get Call Forwarding Settings for a Hunt Group` removed and replaced with `getHuntGroupCallForwardingSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding",
+     "text": "API operation id `Update Call Forwarding Settings for a Hunt Group` removed and replaced with `updateHuntGroupCallForwardingSettings`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding",
+     "text": "added the new optional request property `callForwarding/operatingModes`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/actions/switchMode/invoke",
+     "text": "API operation id `Switch Mode for Call Forwarding Settings for a Hunt Group` removed and replaced with `switchHuntGroupCallForwardingMode`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules",
+     "text": "API operation id `Create a Selective Call Forwarding Rule for a Hunt Group` removed and replaced with `createHuntGroupSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "POST /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules",
+     "text": "the request property `forwardTo/phoneNumber` became optional"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "API operation id `Delete a Selective Call Forwarding Rule for a Hunt Group` removed and replaced with `deleteHuntGroupSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "API operation id `Get Selective Call Forwarding Rule for a Hunt Group` removed and replaced with `getHuntGroupSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "API operation id `Update a Selective Call Forwarding Rule for a Hunt Group` removed and replaced with `updateHuntGroupSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "API operation id `Create a Call Queue with Customer Assist` removed and replaced with `createCallQueue`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/alternate/availableNumbers",
+     "text": "API operation id `Get Call Queue Alternate Available Phone Numbers` removed and replaced with `getCallQueueAlternateAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/availableNumbers",
+     "text": "API operation id `Get Call Queue Primary Available Phone Numbers` removed and replaced with `getCallQueuePrimaryAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/callForwarding/availableNumbers",
+     "text": "API operation id `Get Call Queue Call Forward Available Phone Numbers` removed and replaced with `getCallQueueCallForwardAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "API operation id `Delete a Call Queue` removed and replaced with `deleteCallQueue`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "API operation id `Get Details for a Call Queue with Customer Assist` removed and replaced with `getCallQueueWithCustomerAssist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "API operation id `Update a Call Queue` removed and replaced with `updateCallQueue`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/announcements",
+     "text": "API operation id `Read the List of Call Queue Announcement Files` removed and replaced with `listCallQueueAnnouncementFiles`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/queues/{queueId}/announcements/{fileName}",
+     "text": "API operation id `Delete a Call Queue Announcement File` removed and replaced with `deleteCallQueueAnnouncementFile`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding",
+     "text": "API operation id `Get Call Forwarding Settings for a Call Queue` removed and replaced with `getCallQueueCallForwardingSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding",
+     "text": "API operation id `Update Call Forwarding Settings for a Call Queue` removed and replaced with `updateCallQueueCallForwardingSettings`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding",
+     "text": "added the new optional request property `callForwarding/operatingModes`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/actions/switchMode/invoke",
+     "text": "API operation id `Switch Mode for Call Forwarding Settings for a Call Queue` removed and replaced with `switchCallQueueCallForwardingMode`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules",
+     "text": "API operation id `Create a Selective Call Forwarding Rule for a Call Queue` removed and replaced with `createCallQueueSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules",
+     "text": "the request property `forwardTo/phoneNumber` became optional"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "API operation id `Delete a Selective Call Forwarding Rule for a Call Queue` removed and replaced with `deleteCallQueueSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "API operation id `Get Selective Call Forwarding Rule for a Call Queue` removed and replaced with `getCallQueueSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/selectiveRules/{ruleId}",
+     "text": "API operation id `Update a Selective Call Forwarding Rule for a Call Queue` removed and replaced with `updateCallQueueSelectiveCallForwardingRule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/forcedForward",
+     "text": "API operation id `Get Details for a Call Queue Forced Forward` removed and replaced with `getCallQueueForcedForward`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/forcedForward",
+     "text": "API operation id `Update a Call Queue Forced Forward service` removed and replaced with `updateCallQueueForcedForward`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/holidayService",
+     "text": "API operation id `Get Details for a Call Queue Holiday Service` removed and replaced with `getCallQueueHolidayService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/holidayService",
+     "text": "API operation id `Update a Call Queue Holiday Service` removed and replaced with `updateCallQueueHolidayService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/nightService",
+     "text": "API operation id `Get Details for a Call Queue Night Service` removed and replaced with `getCallQueueNightService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/nightService",
+     "text": "API operation id `Update a Call Queue Night Service` removed and replaced with `updateCallQueueNightService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/strandedCalls",
+     "text": "API operation id `Get Details for a Call Queue Stranded Calls` removed and replaced with `getCallQueueStrandedCalls`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/strandedCalls",
+     "text": "API operation id `Update a Call Queue Stranded Calls service` removed and replaced with `updateCallQueueStrandedCalls`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/queues",
+     "text": "API operation id `Read the List of Call Queues with Customer Assist` removed and replaced with `listCallQueues`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/queues/agents",
+     "text": "API operation id `Read the List of Call Queue Agents with Customer Assist` removed and replaced with `listCallQueueAgents`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/queues/agents/availableAgents",
+     "text": "API operation id `Get Call Queue Available Agents` removed and replaced with `getCallQueueAvailableAgents`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/queues/agents/{id}",
+     "text": "API operation id `Get Details for a Call Queue Agent with Customer Assist` removed and replaced with `getCallQueueAgent`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/queues/agents/{id}/settings",
+     "text": "API operation id `Update an Agent's Settings of One or More Call Queues with Customer Assist` removed and replaced with `updateAgentCallQueueSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/supervisors",
+     "text": "API operation id `Delete Bulk supervisors` removed and replaced with `deleteBulkCallQueueSupervisors`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/supervisors",
+     "text": "API operation id `Get List of Supervisors with Customer Assist` removed and replaced with `listCallQueueSupervisors`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/supervisors",
+     "text": "API operation id `Create a Supervisor with Customer Assist` removed and replaced with `createCallQueueSupervisor`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/supervisors/availableAgents",
+     "text": "API operation id `List Available Agents with Customer Assist` removed and replaced with `listAvailableCallQueueAgents`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/supervisors/availableSupervisors",
+     "text": "API operation id `List Available Supervisors with Customer Assist` removed and replaced with `listAvailableCallQueueSupervisors`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/supervisors/{supervisorId}",
+     "text": "API operation id `Delete A Supervisor` removed and replaced with `deleteCallQueueSupervisor`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/supervisors/{supervisorId}",
+     "text": "API operation id `GET Supervisor Detail with Customer Assist` removed and replaced with `getCallQueueSupervisor`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/supervisors/{supervisorId}",
+     "text": "API operation id `Assign or Unassign Agents to Supervisor with Customer Assist` removed and replaced with `updateCallQueueSupervisorAgents`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/config/supervisors/{supervisorId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete ~~A~~ **a** Supervisor"
+    },
+    {
+     "where": "`DELETE /telephony/config/supervisors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete Bulk ~~supervisors~~ **Supervisors**"
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/{supervisorId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~GET~~ **Get** Supervisor Detail with Customer Assist"
+    },
+    {
+     "where": "`POST /telephony/config/devices/{deviceId}/actions/backgroundImageUpload/invoke`",
+     "location": "request body \u203a field `file` description",
+     "kind": "added",
+     "snippet": "The image file to upload. Must be in `.jpeg` or `.png` format. Maximum file size is 625 KB.",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "where": "`POST /telephony/config/devices/{deviceId}/actions/backgroundImageUpload/invoke`",
+     "location": "request body \u203a field `fileName` description",
+     "kind": "added",
+     "snippet": "The name of the image file being uploaded.",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/callForwarding/actions/switchMode/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Switches the current \u2026 per normal operations.**Operating modes allow call forwarding to be configured based on predefined schedules, enabling different routing behaviors during business hours, after hours, or holidays.** Switching operating mode \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/callForwarding/actions/switchMode/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Switches the current \u2026 per normal operations.**Operating modes allow call forwarding to be configured based on predefined schedules, enabling different routing behaviors during business hours, after hours, or holidays.** Switching operating mode \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/queues/{queueId}/callForwarding/actions/switchMode/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Switches the current \u2026 per normal operations.**Operating modes allow call forwarding to be configured based on predefined schedules, enabling different routing behaviors during business hours, after hours, or holidays.** Switching operating mode \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/queues/{queueId}/forcedForward`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Update a Call Queue Forced Forward ~~service~~ **Service**"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/queues/{queueId}/strandedCalls`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Update a Call Queue Stranded Calls ~~service~~ **Service**"
+    },
+    {
+     "where": "schema `AutoAttendantCallForwardSettingsModifyDetailsObject`",
+     "location": "field `modes` description",
+     "kind": "removed",
+     "snippet": "Configuration for forwarding via Operating modes (Schedule Based Routing)."
+    },
+    {
+     "where": "schema `AutoAttendantCallForwardSettingsModifyDetailsObject`",
+     "location": "field `operatingModes` description",
+     "kind": "added",
+     "snippet": "Configuration for forwarding via Operating modes (Schedule Based Routing)."
+    },
+    {
+     "where": "schema `AutoAttendantCallForwardSettingsModifyDetailsObject`",
+     "location": "field `operatingModes.enabled` description",
+     "kind": "added",
+     "snippet": "Indicates whether operating modes forwarding is enabled."
+    },
+    {
+     "where": "schema `AutoAttendantCallForwardSettingsModifyDetailsObject`",
+     "location": "field `operatingModes.modes` description",
+     "kind": "added",
+     "snippet": "List of operating mode configurations."
+    },
+    {
+     "where": "schema `CreateForwardingRuleObject`",
+     "location": "field `forwardTo.phoneNumber` description",
+     "kind": "changed",
+     "snippet": "Phone number ~~used~~ **to** ~~if~~ **forward calls to. Required when** selection is `FORWARD_TO_SPECIFIED_NUMBER`."
+    },
+    {
+     "where": "schema `ModifyCallForwardingObject`",
+     "location": "field `callForwarding.modes` description",
+     "kind": "removed",
+     "snippet": "Configuration for forwarding via Operating modes (Schedule Based Routing)."
+    },
+    {
+     "where": "schema `ModifyCallForwardingObject`",
+     "location": "field `callForwarding.operatingModes` description",
+     "kind": "added",
+     "snippet": "Configuration for forwarding via Operating modes (Schedule Based Routing)."
+    },
+    {
+     "where": "schema `ModifyCallForwardingObject`",
+     "location": "field `callForwarding.operatingModes.enabled` description",
+     "kind": "added",
+     "snippet": "Indicates whether operating modes forwarding is enabled."
+    },
+    {
+     "where": "schema `ModifyCallForwardingObject`",
+     "location": "field `callForwarding.operatingModes.modes` description",
+     "kind": "added",
+     "snippet": "List of operating mode configurations."
+    }
+   ],
+   "descriptions_total": 19,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

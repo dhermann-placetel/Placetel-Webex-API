@@ -1,0 +1,123 @@
+{
+ "upstream_commit": "c0e3cdffc854465c97e908484218af8330b2fbe9",
+ "upstream_date": "2025-09-22T16:03:32Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-22 16:03:31 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/c0e3cdffc854465c97e908484218af8330b2fbe9",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/people/me/settings/availableCallerIds",
+     "text": "the `availableCallerIds` response's property `type` changed from `object` to `array<object>` for status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/availableCallerIds",
+     "text": "removed the required property `availableCallerIds/type` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/availableCallerIds",
+     "text": "the `availableCallerIds` response's property `type` changed from `object` to `array<object>` for status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/availableCallerIds",
+     "text": "removed the required property `availableCallerIds/type` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/availableCallerIds",
+     "text": "removed the optional property `availableCallerIds/directNumber` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/availableCallerIds",
+     "text": "removed the optional property `availableCallerIds/extension` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/availableCallerIds",
+     "text": "removed the optional property `availableCallerIds/id` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/availableCallerIds",
+     "text": "removed the optional property `availableCallerIds/name` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/availableCallerIds",
+     "text": "removed the optional property `availableCallerIds/directNumber` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/availableCallerIds",
+     "text": "removed the optional property `availableCallerIds/extension` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/availableCallerIds",
+     "text": "removed the optional property `availableCallerIds/id` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineownerId}/availableCallerIds",
+     "text": "removed the optional property `availableCallerIds/name` from the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `AvailableCallerIdSettingsGet`",
+     "location": "field `availableCallerIds` description",
+     "kind": "changed",
+     "snippet": "~~Available~~ **A List of available** caller IDs."
+    },
+    {
+     "where": "schema `AvailableCallerIdSettingsGet`",
+     "location": "field `availableCallerIds.directNumber` description",
+     "kind": "removed",
+     "snippet": "Direct number of the available caller ID."
+    },
+    {
+     "where": "schema `AvailableCallerIdSettingsGet`",
+     "location": "field `availableCallerIds.extension` description",
+     "kind": "removed",
+     "snippet": "Extension of the available caller ID."
+    },
+    {
+     "where": "schema `AvailableCallerIdSettingsGet`",
+     "location": "field `availableCallerIds.id` description",
+     "kind": "removed",
+     "snippet": "Unique identifier of the available caller ID."
+    },
+    {
+     "where": "schema `AvailableCallerIdSettingsGet`",
+     "location": "field `availableCallerIds.name` description",
+     "kind": "removed",
+     "snippet": "Name of the available caller ID."
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

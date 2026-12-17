@@ -1,0 +1,37 @@
+{
+ "upstream_commit": "804abb1e4e3984647665c5a2a1bcad8ef4e9cb59",
+ "upstream_date": "2026-07-24T21:13:31Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-07-24 21:13:31 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/804abb1e4e3984647665c5a2a1bcad8ef4e9cb59",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /identity/organizations/{orgId}/v1/ArchivedUser",
+     "summary": "Query Archive User"
+    }
+   ],
+   "endpoints_removed": [
+    {
+     "endpoint": "GET /identity/organizations/{orgId}/v1/ArchivedUser/{useruuid}",
+     "summary": "Get Archive User",
+     "deprecated_first": false
+    }
+   ],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `ArchiveUser`",
+     "location": "field `schemas` description",
+     "kind": "removed",
+     "snippet": "An array of schema URNs that define the structure of the SCIM resource."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

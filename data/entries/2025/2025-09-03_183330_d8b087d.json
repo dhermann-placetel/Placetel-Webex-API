@@ -1,0 +1,165 @@
+{
+ "upstream_commit": "d8b087d7ae25593ad169cd659ccb3dcef2739282",
+ "upstream_date": "2025-09-03T18:33:30Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-03 18:33:29 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/d8b087d7ae25593ad169cd659ccb3dcef2739282",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /contacts/organizations/{orgId}/contacts",
+     "text": "added the optional property `addressInfo` to the response with the `201` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /contacts/organizations/{orgId}/contacts",
+     "text": "added the optional property `contactId` to the response with the `201` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /contacts/organizations/{orgId}/contacts",
+     "text": "added the optional property `isMigration` to the response with the `201` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /contacts/organizations/{orgId}/contacts",
+     "text": "added the optional property `orgId` to the response with the `201` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /contacts/organizations/{orgId}/contacts/bulk",
+     "text": "added the optional property `contacts/items/addressInfo` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /contacts/organizations/{orgId}/contacts/bulk",
+     "text": "added the optional property `contacts/items/contactId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /contacts/organizations/{orgId}/contacts/bulk",
+     "text": "added the optional property `contacts/items/isMigration` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /contacts/organizations/{orgId}/contacts/bulk",
+     "text": "added the optional property `contacts/items/orgId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /contacts/organizations/{orgId}/contacts/search",
+     "text": "added the optional property `result/items/addressInfo` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /contacts/organizations/{orgId}/contacts/search",
+     "text": "added the optional property `result/items/contactId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /contacts/organizations/{orgId}/contacts/search",
+     "text": "added the optional property `result/items/isMigration` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /contacts/organizations/{orgId}/contacts/search",
+     "text": "added the optional property `result/items/orgId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /contacts/organizations/{orgId}/contacts/{contactId}",
+     "text": "added the optional property `addressInfo` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /contacts/organizations/{orgId}/contacts/{contactId}",
+     "text": "added the optional property `contactId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /contacts/organizations/{orgId}/contacts/{contactId}",
+     "text": "added the optional property `isMigration` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /contacts/organizations/{orgId}/contacts/{contactId}",
+     "text": "added the optional property `orgId` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `ContactResponse`",
+     "location": "field `addressInfo` description",
+     "kind": "added",
+     "snippet": "Structured address information."
+    },
+    {
+     "where": "schema `ContactResponse`",
+     "location": "field `addressInfo.city` description",
+     "kind": "added",
+     "snippet": "The city."
+    },
+    {
+     "where": "schema `ContactResponse`",
+     "location": "field `addressInfo.country` description",
+     "kind": "added",
+     "snippet": "The country."
+    },
+    {
+     "where": "schema `ContactResponse`",
+     "location": "field `addressInfo.street` description",
+     "kind": "added",
+     "snippet": "The street address."
+    },
+    {
+     "where": "schema `ContactResponse`",
+     "location": "field `addressInfo.zipCode` description",
+     "kind": "added",
+     "snippet": "The ZIP code."
+    },
+    {
+     "where": "schema `ContactResponse`",
+     "location": "field `contactId` description",
+     "kind": "added",
+     "snippet": "The unique identifier for the contact."
+    },
+    {
+     "where": "schema `ContactResponse`",
+     "location": "field `isMigration` description",
+     "kind": "added",
+     "snippet": "Indicates if this contact is part of a migration."
+    },
+    {
+     "where": "schema `ContactResponse`",
+     "location": "field `orgId` description",
+     "kind": "added",
+     "snippet": "The organization ID that the contact belongs to."
+    }
+   ],
+   "descriptions_total": 8,
+   "file": "webex-admin.json"
+  }
+ ]
+}

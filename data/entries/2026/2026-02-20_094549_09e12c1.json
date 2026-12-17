@@ -1,0 +1,44 @@
+{
+ "upstream_commit": "09e12c155a1e25ce675e4fb608bdbbbf99504b80",
+ "upstream_date": "2026-02-20T09:45:49Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-20 09:45:49 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/09e12c155a1e25ce675e4fb608bdbbbf99504b80",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /hds/clusters/{clusterId}/availability",
+     "summary": "Get availability details for HDS cluster"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `items/items/clusters/items/nodes/items/ntpSync` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get the latest \u2026 HTTPS Connectivity Test. **The results from the latest test run are provided, covering up to the past 90 days if available.** To obtain the \u2026 cluster details API](</docs/api/v1/hds/get-cluster-details>)"
+    },
+    {
+     "where": "schema `nodeDetails`",
+     "location": "field `ntpSync` description",
+     "kind": "added",
+     "snippet": "NTP sync status of the HDS node"
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

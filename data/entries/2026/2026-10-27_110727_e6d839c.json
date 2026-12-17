@@ -1,0 +1,33 @@
+{
+ "upstream_commit": "e6d839c35191e1531825a60ece97dc5839dfd204",
+ "upstream_date": "2026-10-27T11:07:27Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-10-27 11:07:26 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/e6d839c35191e1531825a60ece97dc5839dfd204",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ParticipantID`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /meetingParticipants/admit`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Admit~~ **To** ~~multiple~~ **admit** participants ~~to~~ **into** a **live** meeting**or its breakout sessions** in ~~progress.~~ **bulk. If `breakoutSessionId` is null for all the requested participants, they are admitted into the main session of the meeting. If `breakoutSessionId` is not null for all the requested participants, they are admitted into the breakout sessions specified by each `b** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

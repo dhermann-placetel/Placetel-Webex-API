@@ -1,0 +1,69 @@
+{
+ "upstream_commit": "8b5270c4ad6d5877ae9982200e91e59fc19ffd86",
+ "upstream_date": "2026-09-23T10:23:34Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-23 10:23:34 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/8b5270c4ad6d5877ae9982200e91e59fc19ffd86",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "PUT /telephony/config/voicemail/settings",
+     "text": "removed the request property `voicePortalAccessVmDepositEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/voicemail/settings",
+     "text": "added the optional property `voicePortalAccessVMDepositEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/voicemail/settings",
+     "text": "removed the optional property `voicePortalAccessVmDepositEnabled` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/voicemail/settings",
+     "text": "added the new optional request property `voicePortalAccessVMDepositEnabled`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `GetVoicemailSettingsObject`",
+     "location": "field `voicePortalAccessVMDepositEnabled` description",
+     "kind": "added",
+     "snippet": "This field allows the callers to access the voice portal by pressing the * key during the voicemail deposit or after sending a message."
+    },
+    {
+     "where": "schema `GetVoicemailSettingsObject`",
+     "location": "field `voicePortalAccessVmDepositEnabled` description",
+     "kind": "removed",
+     "snippet": "This field allows the callers to access the voice portal by pressing the * key during the voicemail deposit or after sending a message."
+    },
+    {
+     "where": "schema `PutVoicemailSettingsObject`",
+     "location": "field `voicePortalAccessVMDepositEnabled` description",
+     "kind": "added",
+     "snippet": "This field allows the callers to access the voice portal by pressing the * key during the voicemail deposit or after sending a message."
+    },
+    {
+     "where": "schema `PutVoicemailSettingsObject`",
+     "location": "field `voicePortalAccessVmDepositEnabled` description",
+     "kind": "removed",
+     "snippet": "This field allows the callers to access the voice portal by pressing the * key during the voicemail deposit or after sending a message."
+    }
+   ],
+   "descriptions_total": 4,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

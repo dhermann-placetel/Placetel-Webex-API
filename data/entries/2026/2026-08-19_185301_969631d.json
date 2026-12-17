@@ -1,0 +1,36 @@
+{
+ "upstream_commit": "969631d666c489339f426f24030f5fcd9d798f58",
+ "upstream_date": "2026-08-19T18:53:01Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-08-19 18:53:01 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/969631d666c489339f426f24030f5fcd9d798f58",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/queues/{queueId}/calls",
+     "summary": "List Call Queue Calls"
+    },
+    {
+     "endpoint": "DELETE /telephony/webhookInterestRegistrations",
+     "summary": "Delete Webhook Interest Registration"
+    },
+    {
+     "endpoint": "GET /telephony/webhookInterestRegistrations",
+     "summary": "Get Webhook Interest Registration"
+    },
+    {
+     "endpoint": "POST /telephony/webhookInterestRegistrations",
+     "summary": "Create a Webhook Interest Registration"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "upstream_commit": "b27e30779503efdcd532db7d1013f3e6f84049c3",
+ "upstream_date": "2025-12-05T18:35:26Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-05 18:35:26 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b27e30779503efdcd532db7d1013f3e6f84049c3",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `Webhook`",
+     "location": "field `resource` description",
+     "kind": "changed",
+     "snippet": "Resource type for \u2026 Transcripts](/docs/api/v1/meeting-transcripts) resource. * **`telephony_calls` - [Webex Calling](/docs/webex-calling-overview) call resources. * `telephony_conference` - [Webex Calling](/docs/webex-calling-overview) conference controls resource. * `telephony_mwi` - [Webex Calling](/docs/webex-calling-overview) voicemail message waiting indicator resource. *** `uc_counters` - Pe \u2026",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /webhooks",
+     "text": "added the new `telephony_calls` enum value to the `items/items/resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /webhooks",
+     "text": "added the new `telephony_conference` enum value to the `items/items/resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /webhooks",
+     "text": "added the new `telephony_mwi` enum value to the `items/items/resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /webhooks",
+     "text": "added the new `telephony_calls` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /webhooks",
+     "text": "added the new `telephony_conference` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "POST /webhooks",
+     "text": "added the new `telephony_mwi` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /webhooks/{webhookId}",
+     "text": "added the new `telephony_calls` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /webhooks/{webhookId}",
+     "text": "added the new `telephony_conference` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /webhooks/{webhookId}",
+     "text": "added the new `telephony_mwi` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /webhooks/{webhookId}",
+     "text": "added the new `telephony_calls` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /webhooks/{webhookId}",
+     "text": "added the new `telephony_conference` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "PUT /webhooks/{webhookId}",
+     "text": "added the new `telephony_mwi` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /webhooks",
+     "text": "added the new `telephony_calls` enum value to the request property `resource`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /webhooks",
+     "text": "added the new `telephony_conference` enum value to the request property `resource`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /webhooks",
+     "text": "added the new `telephony_mwi` enum value to the request property `resource`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /webhooks`",
+     "location": "request body \u203a field `resource` description",
+     "kind": "changed",
+     "snippet": "Resource type for \u2026 Transcripts](/docs/api/v1/meeting-transcripts) resource. * **`telephony_calls` - [Webex Calling](/docs/webex-calling-overview) call resources. * `telephony_conference` - [Webex Calling](/docs/webex-calling-overview) conference controls resource. * `telephony_mwi` - [Webex Calling](/docs/webex-calling-overview) voicemail message waiting indicator resource. *** `uc_counters` - Pe \u2026",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

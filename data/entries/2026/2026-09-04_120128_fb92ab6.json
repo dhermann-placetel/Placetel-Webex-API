@@ -1,0 +1,72 @@
+{
+ "upstream_commit": "fb92ab65ec64d6cfb79ed630f77355016630cea7",
+ "upstream_date": "2026-09-04T12:01:28Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-04 12:01:28 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/fb92ab65ec64d6cfb79ed630f77355016630cea7",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `lineKeyTypeExcludeList` description",
+     "kind": "added",
+     "snippet": "List of `lineKeyType` values not supported by the device layout and templates.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `numberOfLineKeyButtonColumns` description",
+     "kind": "added",
+     "snippet": "Number of columns in the device's line key layout. If not specified, it defaults to 2.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Device",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "added the optional property `devices/items/lineKeyTypeExcludeList` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "added the optional property `devices/items/numberOfLineKeyButtonColumns` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-device.json"
+  }
+ ]
+}

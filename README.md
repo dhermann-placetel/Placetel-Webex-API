@@ -1,2 +1,62 @@
-# Placetel-Webex-API
-Testing Webex API
+# Placetel Webex API changelog
+
+Our own changelog of the public Webex APIs. Webex publishes its OpenAPI specs in
+[webex/webex-openapi-specs](https://github.com/webex/webex-openapi-specs), but
+the commit messages there don't say what changed and the official changelog
+doesn't cover everything. This repository compares every upstream update with
+the previous one and writes down what changed.
+
+**→ [CHANGELOG.md](CHANGELOG.md)**: the last 30 days, plus links to the monthly archive in [`changelog/`](changelog/).
+
+## What is covered
+
+Every spec in `public-spec/` **except**:
+
+- **Contact Center** (`webex-contact-center.json`)
+- **AI Receptionist**: every operation tagged "AI Receptionist…" (this includes the
+  knowledge base endpoints) and every path containing `aiReceptionist`
+
+Exclusions are applied before comparing, so they never show up. Change them in
+[`config.json`](config.json).
+
+For each upstream update the changelog lists:
+
+- new, removed and deprecated endpoints
+- technical changes (parameters, request and response fields, enums, types, security), sorted into
+  🔴 breaking, 🟡 may affect clients, and other. The severity comes from [oasdiff](https://github.com/oasdiff/oasdiff)
+- documentation text changes (summaries and descriptions) as a word diff, folded away under each area
+
+If an endpoint appears in several spec files (e.g. `/workspaces` in Admin and
+Cloud Calling), each change is listed once with "also in …".
+
+## How it works
+
+| Part | What it does |
+|---|---|
+| `scripts/build_changelog.py` | Fetches the upstream repo, processes each new upstream commit with `oasdiff` plus a description comparison, writes one JSON file per commit to `data/entries/` and renders the Markdown |
+| `data/state.json` | The last upstream commit processed |
+| `data/entries/YYYY/*.json` | Structured changes, one file per upstream commit. Use these for your own tooling |
+| `.github/workflows/changelog.yml` | Runs every 6 hours (and on demand) and commits any new changes |
+
+No AI or API keys are involved. The run is deterministic and only needs public data.
+
+## Running locally
+
+```sh
+brew install oasdiff                       # once
+python3 scripts/build_changelog.py         # process new upstream commits
+python3 scripts/build_changelog.py --render-only   # only regenerate Markdown
+python3 scripts/build_changelog.py --rebuild       # start again from the baseline
+```
+
+Python 3.10+ with only the standard library.
+
+## Running on GitHub
+
+The workflow runs on its own. To run it by hand, go to **Actions → Update Webex
+API changelog → Run workflow**. Tick *rebuild* to regenerate everything, e.g.
+after changing `config.json` or the script.
+
+Note: GitHub pauses scheduled workflows in repositories with no activity for 60
+days. The workflow's own commits count as activity, but if Webex stops
+publishing for two months, re-enable the workflow in the Actions tab.

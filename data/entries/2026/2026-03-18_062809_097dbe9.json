@@ -1,0 +1,81 @@
+{
+ "upstream_commit": "097dbe9fb7b70298079e9ae6f23bb61e46e9c70b",
+ "upstream_date": "2026-03-18T06:28:09Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-03-18 06:28:08 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/097dbe9fb7b70298079e9ae6f23bb61e46e9c70b",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /events",
+     "text": "added the new `convergedRecordings` enum value to the `items/items/resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /events/{eventId}",
+     "text": "added the new `convergedRecordings` enum value to the `resource` response property for the response status `200`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /events",
+     "text": "added the new optional `query` request parameter `serviceType`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-enum-value-added",
+     "endpoint": "GET /events",
+     "text": "added the new enum value `convergedRecordings` to the `query` request parameter `resource`",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /events`",
+     "location": "parameter `serviceType` (query) description",
+     "kind": "added",
+     "snippet": "List events for a specific service type. This parameter is only applicable and mandatory when resource is set to `convergedRecordings`.",
+     "also_in": [
+      "Webex Messaging"
+     ]
+    },
+    {
+     "where": "schema `EventResourceEnum`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `attachmentActions` - \u2026 was made to/from**a user * `convergedRecordings` - A Webex call was recorded for** a user * \u2026 in a space",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  }
+ ]
+}

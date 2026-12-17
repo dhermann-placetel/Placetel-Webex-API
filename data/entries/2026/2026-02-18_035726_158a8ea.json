@@ -1,0 +1,171 @@
+{
+ "upstream_commit": "158a8ea027d49091cd876e4cd25cffc79cdfedd0",
+ "upstream_date": "2026-02-18T03:57:26Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-18 03:57:26 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/158a8ea027d49091cd876e4cd25cffc79cdfedd0",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/answer",
+     "text": "for the `path` request parameter `memberId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/answer",
+     "text": "for the `query` request parameter `orgId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/answer",
+     "text": "for the `path` request parameter `memberId`, the minLength was unset from `1`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/answer",
+     "text": "for the `query` request parameter `orgId`, the minLength was unset from `1`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls",
+     "text": "for the `path` request parameter `memberId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls",
+     "text": "for the `query` request parameter `orgId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls",
+     "text": "for the `path` request parameter `memberId`, the minLength was unset from `1`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls",
+     "text": "for the `query` request parameter `orgId`, the minLength was unset from `1`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls/{callId}",
+     "text": "for the `path` request parameter `memberId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls/{callId}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls/{callId}",
+     "text": "for the `path` request parameter `memberId`, the minLength was unset from `1`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls/{callId}",
+     "text": "for the `query` request parameter `orgId`, the minLength was unset from `1`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/dial",
+     "text": "for the `path` request parameter `memberId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/dial",
+     "text": "for the `query` request parameter `orgId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/dial",
+     "text": "for the `path` request parameter `memberId`, the minLength was unset from `1`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/dial",
+     "text": "for the `query` request parameter `orgId`, the minLength was unset from `1`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/hangup",
+     "text": "for the `path` request parameter `memberId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-max-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/hangup",
+     "text": "for the `query` request parameter `orgId`, the maxLength was unset from `128`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/hangup",
+     "text": "for the `path` request parameter `memberId`, the minLength was unset from `1`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-min-length-unset",
+     "endpoint": "POST /telephony/calls/members/{memberId}/hangup",
+     "text": "for the `query` request parameter `orgId`, the minLength was unset from `1`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/calls/members/{memberId}/calls/{callId}`",
+     "location": "parameter `memberId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique identifier for \u2026 one of the ~~following~~ **following:** ~~types:~~ **person,** ~~PEOPLE, PLACE,~~ **workspace,** or ~~VIRTUAL_LINE~~ **virtual line**"
+    },
+    {
+     "where": "`GET /telephony/calls/members/{memberId}/calls`",
+     "location": "parameter `memberId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique identifier for \u2026 one of the ~~following~~ **following:** ~~types:~~ **person,** ~~PEOPLE, PLACE,~~ **workspace,** or ~~VIRTUAL_LINE~~ **virtual line**"
+    },
+    {
+     "where": "`POST /telephony/calls/members/{memberId}/answer`",
+     "location": "parameter `memberId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique identifier for \u2026 one of the ~~following~~ **following:** ~~types:~~ **person,** ~~PEOPLE, PLACE,~~ **workspace,** or ~~VIRTUAL_LINE~~ **virtual line**"
+    },
+    {
+     "where": "`POST /telephony/calls/members/{memberId}/dial`",
+     "location": "parameter `memberId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique identifier for \u2026 one of the ~~following~~ **following:** ~~types:~~ **person,** ~~PEOPLE, PLACE,~~ **workspace,** or ~~VIRTUAL_LINE~~ **virtual line**"
+    },
+    {
+     "where": "`POST /telephony/calls/members/{memberId}/hangup`",
+     "location": "parameter `memberId` (path) description",
+     "kind": "changed",
+     "snippet": "Unique identifier for \u2026 one of the ~~following~~ **following:** ~~types:~~ **person,** ~~PEOPLE, PLACE,~~ **workspace,** or ~~VIRTUAL_LINE~~ **virtual line**"
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

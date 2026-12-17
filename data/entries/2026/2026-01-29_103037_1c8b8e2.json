@@ -1,0 +1,69 @@
+{
+ "upstream_commit": "1c8b8e2ebec220f5ef01b3e5660711d331c35f57",
+ "upstream_date": "2026-01-29T10:30:37Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-29 10:30:37 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/1c8b8e2ebec220f5ef01b3e5660711d331c35f57",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /licenses",
+     "text": "API operation id `List Licenses` removed and replaced with `List_Licenses`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PATCH /licenses/users",
+     "text": "API operation id `Assign Licenses to Users` removed and replaced with `Assign_Licenses_to_Users`"
+    },
+    {
+     "level": "info",
+     "id": "response-media-type-added",
+     "endpoint": "PATCH /licenses/users",
+     "text": "added the media type `application/json` for the response with the status `400`"
+    },
+    {
+     "level": "info",
+     "id": "response-success-status-added",
+     "endpoint": "PATCH /licenses/users",
+     "text": "added the success response with the status `206`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /licenses/{licenseId}",
+     "text": "API operation id `Get License Details` removed and replaced with `Get_License_Details`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`PATCH /licenses/users`",
+     "location": "response 206 description",
+     "kind": "added",
+     "snippet": "Partial Content: Some licenses were successfully assigned, but others could not be assigned due to various constraints or errors. Compare the returned licenses with the requested licenses to determine which ones failed."
+    },
+    {
+     "where": "`PATCH /licenses/users`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 be otherwise served. ~~An accompanying~~ **Specific** error ~~message~~ **codes** ~~will~~ **indicate** ~~explain~~ **license** ~~further.~~ **assignment issues.**"
+    },
+    {
+     "where": "schema `LicenseRequest`",
+     "location": "field `properties` description",
+     "kind": "removed",
+     "snippet": "Properties for the license. Either `phoneNumber` or `extension` are mandatory for assigning Webex Calling licenses. If `phoneNumber` is not provided then `locationId` is mandatory."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-admin.json"
+  }
+ ]
+}

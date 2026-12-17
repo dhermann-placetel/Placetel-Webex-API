@@ -1,0 +1,158 @@
+{
+ "upstream_commit": "b7377ccc6bf47ef0b90f3d16487235159be66c36",
+ "upstream_date": "2026-01-07T11:09:32Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-07 11:09:32 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b7377ccc6bf47ef0b90f3d16487235159be66c36",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`GET /people/{personId}/features/callerId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a person's \u2026 a scope of ~~`spark-admin:people_read`.~~ **`spark-admin:people_read`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, `dialByFirstName`, and `dialByLastName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both call** \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve an Auto \u2026 a scope of ~~`spark-admin:telephony_config_read`.~~ **`spark-admin:telephony_config_read`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both caller ID** \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve Hunt Group \u2026 a scope of ~~`spark-admin:telephony_config_read`.~~ **`spark-admin:telephony_config_read`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both caller** \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/paging/{pagingId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve Paging Group \u2026 a scope of ~~`spark-admin:telephony_config_read`.~~ **`spark-admin:telephony_config_read`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both calle** \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/queues/{queueId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve Call Queue \u2026 a scope of ~~`spark-admin:telephony_config_read`.~~ **`spark-admin:telephony_config_read`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both caller** \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/voicePortal`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve Voice portal \u2026 a scope of ~~`spark-admin:telephony_config_read`.~~ **`spark-admin:telephony_config_read`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both calle** \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/voicemailGroups/{voicemailGroupId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve voicemail group \u2026 a scope of ~~`spark-admin:telephony_config_read`.~~ **`spark-admin:telephony_config_read`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both ca** \u2026"
+    },
+    {
+     "where": "`GET /telephony/config/virtualLines/{virtualLineId}/callerId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a virtual \u2026 a scope of ~~`spark-admin:telephony_config_read`.~~ **`spark-admin:telephony_config_read`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, `dialByFirstName`, and `dialByLastName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure** \u2026"
+    },
+    {
+     "where": "`GET /workspaces/{workspaceId}/features/callerId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve a workspace's \u2026 to read workspace ~~settings.~~ **settings.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `displayName` and `displayDetail` fields to configure and view both caller ID and dial-by-name settings.</Callou** \u2026"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/autoAttendants`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create new Auto \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both caller ID** \u2026"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/huntGroups`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create new Hunt \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both caller ID** \u2026"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/paging`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a new \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both caller ID an** \u2026"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/queues`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create new Call \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both caller ID** \u2026"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/voicemailGroups`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a new \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both caller ID an** \u2026"
+    },
+    {
+     "where": "`PUT /people/{personId}/features/callerId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a person's \u2026 with the `spark-admin:people_write` ~~scope.~~ **scope.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, `dialByFirstName`, and `dialByLastName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both caller ID and dial** \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update the designated \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both cal** \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update the designated \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both cal** \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/paging/{pagingId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update the designated \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both cal** \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/queues/{queueId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update the designated \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both cal** \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/voicePortal`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update Voice portal \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both calle** \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/voicemailGroups/{voicemailGroupId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modifies the voicemail \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to configure and view both ca** \u2026"
+    },
+    {
+     "where": "`PUT /telephony/config/virtualLines/{virtualLineId}/callerId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure a virtual \u2026 a scope of ~~`spark-admin:telephony_config_write`.~~ **`spark-admin:telephony_config_write`.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, `dialByFirstName`, and `dialByLastName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `firstName` and `lastName` fields to config** \u2026"
+    },
+    {
+     "where": "`PUT /workspaces/{workspaceId}/features/callerId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Configure workspace's Caller \u2026 to update workspace ~~settings.~~ **settings.<div><Callout type=\"warning\">The fields `directLineCallerIdName.selection`, `directLineCallerIdName.customName`, and `dialByName` are not supported in Webex for Government (FedRAMP). Instead, administrators must use the `displayName` and `displayDetail` fields to configure and view both caller ID and dial-by-name settings.** \u2026"
+    }
+   ],
+   "descriptions_total": 23,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "upstream_commit": "7c40241cbb49de959e6f1126c7418803265db793",
+ "upstream_date": "2025-09-16T10:29:23Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-16 10:29:23 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/7c40241cbb49de959e6f1126c7418803265db793",
+ "areas": [
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /wholesale/billing/reports",
+     "text": "added the new optional request property `internal`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /wholesale/billing/reports`",
+     "location": "request body \u203a field `internal` description",
+     "kind": "added",
+     "snippet": "If true or selected, internal orgs will be included in the billing report. Default: false."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

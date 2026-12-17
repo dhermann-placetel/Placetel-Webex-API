@@ -1,0 +1,26 @@
+{
+ "upstream_commit": "8b6e5f75af82880b1a441f3c9603219986e214b0",
+ "upstream_date": "2026-01-16T19:36:33Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-16 19:36:32 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/8b6e5f75af82880b1a441f3c9603219986e214b0",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`GET /report/templates`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "List all the \u2026 any Webex reports.**#### Validation Fields Each template includes validation rules that specify which fields are required when generating a report using the [Reports API](/docs/api/v1/reports). The possible validation field values are: - **templateId**: The unique identifier of the report template to use. This is always required when creating a report. - **siteList**: A comma-separa** \u2026"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

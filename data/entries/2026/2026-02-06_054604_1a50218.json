@@ -1,0 +1,47 @@
+{
+ "upstream_commit": "1a50218cca899b7350de070066b6114a6414ad86",
+ "upstream_date": "2026-02-06T05:46:04Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-06 05:46:04 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/1a50218cca899b7350de070066b6114a6414ad86",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/answer",
+     "summary": "Answer by Member ID"
+    },
+    {
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls",
+     "summary": "List Calls by Member ID"
+    },
+    {
+     "endpoint": "GET /telephony/calls/members/{memberId}/calls/{callId}",
+     "summary": "Get Call Details by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/dial",
+     "summary": "Dial by Member ID"
+    },
+    {
+     "endpoint": "POST /telephony/calls/members/{memberId}/hangup",
+     "summary": "Hangup by Member ID"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `Call`",
+     "location": "field `muteCapable` description",
+     "kind": "changed",
+     "snippet": "Indicates whether the \u2026 [mute](/docs/api/v1/call-controls/mute) and [unmute](/docs/api/v1/call-controls/unmute) ~~APIs.~~ **APIs.\u200b**"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

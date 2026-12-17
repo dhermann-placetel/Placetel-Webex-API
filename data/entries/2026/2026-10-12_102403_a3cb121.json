@@ -1,0 +1,45 @@
+{
+ "upstream_commit": "a3cb12107a82856898d5103be8d564b199a5011e",
+ "upstream_date": "2026-10-12T10:24:03Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-10-12 10:24:02 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/a3cb12107a82856898d5103be8d564b199a5011e",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/supervisors/{supervisorId}",
+     "text": "added the optional property `agents/items/location` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `ListSupervisorAgentObject`",
+     "location": "field `location` description",
+     "kind": "added",
+     "snippet": "Location of the agent."
+    },
+    {
+     "where": "schema `ListSupervisorAgentObject`",
+     "location": "field `location.id` description",
+     "kind": "added",
+     "snippet": "Agent's location ID."
+    },
+    {
+     "where": "schema `ListSupervisorAgentObject`",
+     "location": "field `location.name` description",
+     "kind": "added",
+     "snippet": "Agent's location name."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

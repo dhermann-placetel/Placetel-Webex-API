@@ -1,0 +1,224 @@
+{
+ "upstream_commit": "53be4670449057acb2e724d26d18da52f1c7cb5a",
+ "upstream_date": "2026-04-07T22:53:52Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-07 22:53:52 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/53be4670449057acb2e724d26d18da52f1c7cb5a",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [
+    {
+     "endpoint": "GET /workspaceLocations",
+     "summary": "List Workspace Locations",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "POST /workspaceLocations",
+     "summary": "Create a Workspace Location",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "DELETE /workspaceLocations/{locationId}",
+     "summary": "Delete a Workspace Location",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /workspaceLocations/{locationId}",
+     "summary": "Get a Workspace Location Details",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "PUT /workspaceLocations/{locationId}",
+     "summary": "Update a Workspace Location",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /workspaceLocations/{locationId}/floors",
+     "summary": "List Workspace Location Floors",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "POST /workspaceLocations/{locationId}/floors",
+     "summary": "Create a Workspace Location Floor",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "DELETE /workspaceLocations/{locationId}/floors/{floorId}",
+     "summary": "Delete a Workspace Location Floor",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /workspaceLocations/{locationId}/floors/{floorId}",
+     "summary": "Get a Workspace Location Floor Details",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "PUT /workspaceLocations/{locationId}/floors/{floorId}",
+     "summary": "Update a Workspace Location Floor",
+     "text": "endpoint deprecated",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /locations",
+     "text": "API operation id `List Locations` removed and replaced with `listLocations`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /locations",
+     "text": "API operation id `Create a Location` removed and replaced with `createLocation`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /locations/{locationId}",
+     "text": "API operation id `Delete Location` removed and replaced with `deleteLocation`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /locations/{locationId}",
+     "text": "API operation id `Get Location Details` removed and replaced with `getLocationDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /locations/{locationId}",
+     "text": "API operation id `Update a Location` removed and replaced with `updateLocation`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /locations/{locationId}/floors",
+     "text": "API operation id `List Location Floors` removed and replaced with `listLocationFloors`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /locations/{locationId}/floors",
+     "text": "API operation id `Create a Location Floor` removed and replaced with `createLocationFloor`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /locations/{locationId}/floors/{floorId}",
+     "text": "API operation id `Delete a Location Floor` removed and replaced with `deleteLocationFloor`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /locations/{locationId}/floors/{floorId}",
+     "text": "API operation id `Get Location Floor Details` removed and replaced with `getLocationFloorDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /locations/{locationId}/floors/{floorId}",
+     "text": "API operation id `Update a Location Floor` removed and replaced with `updateLocationFloor`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  },
+  {
+   "area": "Webex Device",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /locations",
+     "summary": "List Locations"
+    },
+    {
+     "endpoint": "POST /locations",
+     "summary": "Create a Location"
+    },
+    {
+     "endpoint": "DELETE /locations/{locationId}",
+     "summary": "Delete Location"
+    },
+    {
+     "endpoint": "GET /locations/{locationId}",
+     "summary": "Get Location Details"
+    },
+    {
+     "endpoint": "PUT /locations/{locationId}",
+     "summary": "Update a Location"
+    },
+    {
+     "endpoint": "GET /locations/{locationId}/floors",
+     "summary": "List Location Floors"
+    },
+    {
+     "endpoint": "POST /locations/{locationId}/floors",
+     "summary": "Create a Location Floor"
+    },
+    {
+     "endpoint": "DELETE /locations/{locationId}/floors/{floorId}",
+     "summary": "Delete a Location Floor"
+    },
+    {
+     "endpoint": "GET /locations/{locationId}/floors/{floorId}",
+     "summary": "Get Location Floor Details"
+    },
+    {
+     "endpoint": "PUT /locations/{locationId}/floors/{floorId}",
+     "summary": "Update a Location Floor"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-device.json"
+  }
+ ]
+}

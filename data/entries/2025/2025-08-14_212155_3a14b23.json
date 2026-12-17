@@ -1,0 +1,438 @@
+{
+ "upstream_commit": "3a14b233d30640f55b92de8770949d01a21d6593",
+ "upstream_date": "2025-08-14T21:21:55Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-14 21:21:55 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/3a14b233d30640f55b92de8770949d01a21d6593",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [
+    {
+     "endpoint": "POST /telephony/config/actions/validateExtensions/invoke",
+     "summary": "Validate the List of Extensions",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix",
+     "summary": "Get a List of Update Routing Prefix jobs",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}",
+     "summary": "Get the job status of Update Routing Prefix job",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}/errors",
+     "summary": "Get job errors for update routing prefix job",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations",
+     "summary": "List Locations Webex Calling Details",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "POST /telephony/config/locations",
+     "summary": "Enable a Location for Webex Calling",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}",
+     "summary": "Get Location Webex Calling Details",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}",
+     "summary": "Update Location Webex Calling Details",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/actions/modifyAnnouncementLanguage/invoke",
+     "summary": "Change Announcement Language",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/actions/validateExtensions/invoke",
+     "summary": "Validate Extensions",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/availableNumbers",
+     "summary": "Get Available Phone Numbers for a Location with Given Criteria",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/callIntercept/availableNumbers",
+     "summary": "Get Location Call Intercept Available Phone Numbers",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/emergencyCallbackNumber/availableNumbers",
+     "summary": "Get Location ECBN Available Phone Numbers",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/externalCallerId/availableNumbers",
+     "summary": "Get the List of Phone Numbers Available for External Caller ID",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/features/emergencyCallbackNumber",
+     "summary": "Get a Location Emergency callback number",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/features/emergencyCallbackNumber",
+     "summary": "Update a Location Emergency callback number",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/musicOnHold",
+     "summary": "Get Music On Hold",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/musicOnHold",
+     "summary": "Update Music On Hold",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/privateNetworkConnect",
+     "summary": "Get Private Network Connect",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/privateNetworkConnect",
+     "summary": "Update Private Network Connect",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/receptionistContacts/directories",
+     "summary": "Read list of Receptionist Contact Directories",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/receptionistContacts/directories",
+     "summary": "Create a Receptionist Contact Directory",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/receptionistContacts/directories/{directoryId}",
+     "summary": "Delete a Receptionist Contact Directory",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/receptionistContacts/directories/{directoryId}",
+     "summary": "Get details for a Receptionist Contact Directory",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/receptionistContacts/directories/{directoryId}",
+     "summary": "Modify a Receptionist Contact Directory",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/webexGo/availableNumbers",
+     "summary": "Get Webex Go Available Phone Numbers",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/premisePstn/dialPlans/{dialPlanId}/dialPatterns",
+     "summary": "Read the List of Dial Patterns",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /telephony/config/routeChoices",
+     "summary": "Read the List of Routing Choices",
+     "deprecated_first": false
+    }
+   ],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ArrayOfExtensionsObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `BatchJobError`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `BatchResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `CallBackEffectiveLevel`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `CallBackMemberType`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `CallBackQuality`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `CallBackSelected`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ContactDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ContactPayload`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ContactPayloadForModify`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `Counts`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `Directory`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `Error`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ErrorMessage`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ExtensionStatusObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ExternalCallerIdNumberListGet`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `GetLocationCallBackNumberObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `GetPrivateNetworkConnectObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `GetTelephonyLocationObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ListLocationObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `LocationAvailableNumberListGetObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `LocationAvailableNumberObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `LocationCallInterceptAvailableNumberListGetObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `LocationCallInterceptAvailableNumberObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `LocationCallingResponseWithId`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `LocationECBNAvailableNumberListGetObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `LocationECBNAvailableNumberObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `LocationPUTResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PersonId`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PlayListObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PostLocationAnnouncementLanguageObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PostLocationCallingRequest`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PostValidateExtension`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PostValidateExtensionResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PutLocationCallBackNumberObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PutPrivateNetworkConnectObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `PutTelephonyLocationObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `StatusOfExtensionsObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `StepExecutionStatuses`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `WebexGoAvailableNumberListGetObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `WebexGoAvailableNumberObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `extentionStatusObject`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/premisePstn/trunks",
+     "text": "added the new optional request property `pChargeInfoSupportPolicy`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}",
+     "text": "added the required property `pChargeInfoSupportPolicy` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/premisePstn/trunks/{trunkId}",
+     "text": "added the new optional request property `pChargeInfoSupportPolicy`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/config/premisePstn/trunks`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "changed",
+     "snippet": "Organization to which **the** trunk belongs."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

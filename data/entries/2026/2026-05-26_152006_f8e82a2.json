@@ -1,0 +1,126 @@
+{
+ "upstream_commit": "f8e82a2f87bdbe2bf5d9d39cf88c33f609af5c77",
+ "upstream_date": "2026-05-26T15:20:06Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-05-26 15:20:06 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/f8e82a2f87bdbe2bf5d9d39cf88c33f609af5c77",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/queues/settings",
+     "summary": "Get Call Queue Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/queues/settings",
+     "summary": "Update Call Queue Settings"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "added the new optional request property `queueSettings/playToneToAgentForBargeInEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "added the new optional request property `queueSettings/playToneToAgentForSilentMonitoringEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "added the new optional request property `queueSettings/playToneToAgentForSupervisorCoachingEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "added the new optional request property `queueSettings/useEnterprisePlayToneToAgentSettingsEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the new optional request property `queueSettings/playToneToAgentForBargeInEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the new optional request property `queueSettings/playToneToAgentForSilentMonitoringEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the new optional request property `queueSettings/playToneToAgentForSupervisorCoachingEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the new optional request property `queueSettings/useEnterprisePlayToneToAgentSettingsEnabled`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `CallQueueQueueSettingsGetObject`",
+     "location": "field `playToneToAgentForBargeInEnabled` description",
+     "kind": "added",
+     "snippet": "Queue-specific setting that plays a tone to agents when a supervisor joins an active call using barge in. Applies only when `useEnterprisePlayToneToAgentSettingsEnabled` is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueSettingsGetObject`",
+     "location": "field `playToneToAgentForSilentMonitoringEnabled` description",
+     "kind": "added",
+     "snippet": "Queue-specific setting that plays a tone to agents when a supervisor monitors their active call without joining. Applies only when `useEnterprisePlayToneToAgentSettingsEnabled` is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueSettingsGetObject`",
+     "location": "field `playToneToAgentForSupervisorCoachingEnabled` description",
+     "kind": "added",
+     "snippet": "Queue-specific setting that plays a tone to agents when a supervisor coaches an agent during an active call. Applies only when `useEnterprisePlayToneToAgentSettingsEnabled` is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueSettingsGetObject`",
+     "location": "field `useEnterprisePlayToneToAgentSettingsEnabled` description",
+     "kind": "added",
+     "snippet": "When `true`, the call queue uses the organization-level play tone settings and ignores the queue-level `playToneToAgent*` values. When `false`, the queue-level `playToneToAgent*` values are used."
+    },
+    {
+     "where": "schema `CallQueueQueueSettingsObject`",
+     "location": "field `playToneToAgentForBargeInEnabled` description",
+     "kind": "added",
+     "snippet": "Queue-specific setting that plays a tone to agents when a supervisor joins an active call using barge in. Applies only when `useEnterprisePlayToneToAgentSettingsEnabled` is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueSettingsObject`",
+     "location": "field `playToneToAgentForSilentMonitoringEnabled` description",
+     "kind": "added",
+     "snippet": "Queue-specific setting that plays a tone to agents when a supervisor monitors their active call without joining. Applies only when `useEnterprisePlayToneToAgentSettingsEnabled` is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueSettingsObject`",
+     "location": "field `playToneToAgentForSupervisorCoachingEnabled` description",
+     "kind": "added",
+     "snippet": "Queue-specific setting that plays a tone to agents when a supervisor coaches an agent during an active call. Applies only when `useEnterprisePlayToneToAgentSettingsEnabled` is `false`."
+    },
+    {
+     "where": "schema `CallQueueQueueSettingsObject`",
+     "location": "field `useEnterprisePlayToneToAgentSettingsEnabled` description",
+     "kind": "added",
+     "snippet": "When `true`, the call queue uses the organization-level play tone settings and ignores the queue-level `playToneToAgent*` values. When `false`, the queue-level `playToneToAgent*` values are used."
+    }
+   ],
+   "descriptions_total": 8,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

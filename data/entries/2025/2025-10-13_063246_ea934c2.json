@@ -1,0 +1,156 @@
+{
+ "upstream_commit": "ea934c2cef0b17fcbe86e5c424705f7751efbde6",
+ "upstream_date": "2025-10-13T06:32:46Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-10-13 06:32:46 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ea934c2cef0b17fcbe86e5c424705f7751efbde6",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /partner/reports",
+     "text": "API operation id `List Reports` removed and replaced with `listReports`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /partner/reports",
+     "text": "API operation id `Create a Report` removed and replaced with `createAReport`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /partner/reports/templates",
+     "text": "API operation id `List Report Templates` removed and replaced with `listReportTemplates`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /partner/reports/{reportId}",
+     "text": "API operation id `Delete a Report` removed and replaced with `deleteAReport`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /partner/reports/{reportId}",
+     "text": "API operation id `Get Report Details` removed and replaced with `getReportDetails`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /reports",
+     "text": "API operation id `List Reports` removed and replaced with `listReports`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /reports",
+     "text": "API operation id `Create a Report` removed and replaced with `createaReport`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /reports/{reportId}",
+     "text": "API operation id `Delete a Report` removed and replaced with `deleteAReport`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /reports/{reportId}",
+     "text": "API operation id `Get Report Details` removed and replaced with `getReportDetails`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /reports/{reportId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Remove a report \u2026 CSV reports for ~~Teams~~ **Webex suite** services are only \u2026 any Teams reports.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "`GET /partner/reports`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Lists all reports \u2026 type=\"info\">CSV reports for ~~Teams~~ **Webex suite** services are only \u2026 .zip file extension.</Callout></div>",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "`GET /reports/{reportId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Shows details for \u2026 CSV reports for ~~Teams~~ **Webex suite** services are only \u2026 .zip file extension.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "`GET /reports`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Lists all reports. \u2026 CSV reports for ~~Teams~~ **Webex suite** services are only \u2026 .zip file extension.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "`POST /partner/reports`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a new \u2026 type=\"info\">CSV reports for ~~Teams~~ **Webex suite** services are only \u2026 blank CSV files.</Callout></div>",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "`POST /reports`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a new \u2026 CSV reports for ~~Teams~~ **Webex suite** services are only \u2026 any Teams reports.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    }
+   ],
+   "descriptions_total": 6,
+   "file": "webex-admin.json"
+  }
+ ]
+}

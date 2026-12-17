@@ -1,0 +1,24 @@
+{
+ "upstream_commit": "26f86a498988bd54619c432c7372a056962909c2",
+ "upstream_date": "2025-07-22T03:33:34Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-07-22 03:33:33 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/26f86a498988bd54619c432c7372a056962909c2",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/contactCenterExtensions",
+     "summary": "Read the Contact Center Extensions"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "upstream_commit": "69e9f3228854d9f49291700a351a41c54cc59348",
+ "upstream_date": "2026-07-22T14:51:57Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-07-22 14:51:57 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/69e9f3228854d9f49291700a351a41c54cc59348",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/config/announcements/uploadUrls/actions/generate/invoke",
+     "summary": "Generate Upload URL"
+    },
+    {
+     "endpoint": "GET /telephony/config/announcements/{announcementId}/fileUri",
+     "summary": "Get Announcement File URI"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/announcements/{announcementId}/fileUri",
+     "summary": "Get Location Announcement File URI"
+    },
+    {
+     "endpoint": "GET /telephony/config/media/urls/{s3Path}",
+     "summary": "Get Media Download URL"
+    },
+    {
+     "endpoint": "PUT /telephony/config/virtualExtensionRanges/{extensionRangeId}",
+     "summary": "Modify Virtual Extension Range"
+    }
+   ],
+   "endpoints_removed": [
+    {
+     "endpoint": "PUT /telephony/config/virtualExtensionRanges/{extensionRangeId}/",
+     "summary": "Modify Virtual Extension Range",
+     "deprecated_first": false
+    }
+   ],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/announcements",
+     "text": "the response property `announcements/items/location` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/announcements",
+     "text": "added the new `ORGANIZATION` enum value to the `announcements/items/level` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "the response property `firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "the response property `lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callParks/availableUsers",
+     "text": "the response property `agents/items/displayName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callParks/availableUsers",
+     "text": "the response property `agents/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callParks/availableUsers",
+     "text": "the response property `agents/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callParks/{callParkId}",
+     "text": "the response property `agents/items/displayName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callParks/{callParkId}",
+     "text": "the response property `agents/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callParks/{callParkId}",
+     "text": "the response property `agents/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callPickups/availableUsers",
+     "text": "the response property `agents/items/displayName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callPickups/availableUsers",
+     "text": "the response property `agents/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callPickups/availableUsers",
+     "text": "the response property `agents/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callPickups/{callPickupId}",
+     "text": "the response property `agents/items/displayName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callPickups/{callPickupId}",
+     "text": "the response property `agents/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callPickups/{callPickupId}",
+     "text": "the response property `agents/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/paging/{pagingId}",
+     "text": "the response property `firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/paging/{pagingId}",
+     "text": "the response property `lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/paging/{pagingId}",
+     "text": "the response property `originators/items/firstName` became optional for the status `200` (shared schema: `GetPagingGroupAgentObject`, also at `targets/items`)"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/paging/{pagingId}",
+     "text": "the response property `originators/items/lastName` became optional for the status `200` (shared schema: `GetPagingGroupAgentObject`, also at `targets/items`)"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/receptionistContacts/directories/{directoryId}",
+     "text": "the response property `contacts/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/receptionistContacts/directories/{directoryId}",
+     "text": "the response property `contacts/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/voicemailGroups/{voicemailGroupId}",
+     "text": "the response property `firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/locations/{locationId}/voicemailGroups/{voicemailGroupId}",
+     "text": "the response property `lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/queues/agents",
+     "text": "the response property `agents/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/queues/agents",
+     "text": "the response property `agents/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/queues/agents/availableAgents",
+     "text": "the response property `agents/items/displayName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/queues/agents/availableAgents",
+     "text": "the response property `agents/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/queues/agents/availableAgents",
+     "text": "the response property `agents/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/queues/agents/{id}",
+     "text": "the response property `agent/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/queues/agents/{id}",
+     "text": "the response property `agent/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualExtensions",
+     "text": "the response property `virtualExtensions/items/displayName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/virtualExtensions/{extensionId}",
+     "text": "the response property `displayName` became optional for the status `200`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "changed",
+     "snippet": "Retrieve**the** auto attendant details from this organization."
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}`",
+     "location": "parameter `huntGroupId` (path) description",
+     "kind": "changed",
+     "snippet": "Retrieve**the** settings for the \u2026 with this identifier."
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "changed",
+     "snippet": "Retrieve**the** hunt group settings from this organization."
+    },
+    {
+     "where": "schema `AlternateNumbersObject`",
+     "location": "field `ringPattern` description",
+     "kind": "changed",
+     "snippet": "Ring pattern that \u2026 the alternate number.*** `NORMAL` - Normal incoming ring pattern. * `LONG_LONG` - Incoming ring pattern of two long rings. * `SHORT_SHORT_LONG` - Incoming ring pattern of two short rings, followed by a short ring. * `SHORT_LONG_SHORT` - Incoming ring pattern of a short ring, followed by a long ring, followed by a short ring.**"
+    },
+    {
+     "where": "schema `CallTreatmentObject`",
+     "location": "field `noInputTimer` description",
+     "kind": "changed",
+     "snippet": "Interval the Auto \u2026 Min value is ~~1~~ **1,** and max value is 60."
+    },
+    {
+     "where": "schema `GetAutoAttendantObject`",
+     "location": "field `enabled` description",
+     "kind": "changed",
+     "snippet": "~~Flag~~ **If** ~~to indicate if~~ **`true`** auto attendant ~~number~~ is ~~enabled or not.~~ **enabled.**"
+    },
+    {
+     "where": "schema `GetAutoAttendantObject`",
+     "location": "field `extensionDialing` description",
+     "kind": "changed",
+     "snippet": "Extension dialing setting. \u2026 set as `ENTERPRISE`.*** `ENTERPRISE` - Enterprise (organization) level extension dialing. * `GROUP` - Group (location) level extension dialing.**"
+    },
+    {
+     "where": "schema `GetAutoAttendantObject`",
+     "location": "field `nameDialing` description",
+     "kind": "changed",
+     "snippet": "Name dialing setting. \u2026 set as `ENTERPRISE`.*** `ENTERPRISE` - Enterprise (organization) level name dialing. * `GROUP` - Group (location) level name dialing.**"
+    },
+    {
+     "where": "schema `GetAvailableAgentsCallQueueObject`",
+     "location": "field `displayName` description",
+     "kind": "changed",
+     "snippet": "~~(string, optional) -~~ Display name of the agent."
+    },
+    {
+     "where": "schema `GetAvailableAgentsCallQueueObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name of \u2026 the particular location.~~Defaults to \".\".~~"
+    },
+    {
+     "where": "schema `GetHuntGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name to \u2026 this hunt group. ~~Defaults to `.`.~~ This field has \u2026 and `dialByName` instead."
+    },
+    {
+     "where": "schema `GetLocationCallBackNumberObject`",
+     "location": "field `locationMemberInfo.lastName` description",
+     "kind": "changed",
+     "snippet": "The member last name.~~Always contains `.` if the member is a place.~~"
+    },
+    {
+     "where": "schema `GetLocationVoicemailGroupObject`",
+     "location": "field `notifications.destination` description",
+     "kind": "changed",
+     "snippet": "Notifications to be sent to **the** provided email to SMS gateway."
+    },
+    {
+     "where": "schema `GetPagingGroupAgentObject`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Agent's extension. Minimum \u2026 is 10. Either ~~`phoneNumber`~~ **phoneNumber** or ~~`extension`~~ **extension** is mandatory."
+    },
+    {
+     "where": "schema `GetPagingGroupAgentObject`",
+     "location": "field `phoneNumber` description",
+     "kind": "changed",
+     "snippet": "Agent's phone number. \u2026 is 23. Either ~~`phoneNumber`~~ **phoneNumber** or ~~`extension`~~ **extension** is mandatory."
+    },
+    {
+     "where": "schema `GetPersonPlaceVirtualLineHuntGroupObject`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension of**a** person, workspace or virtual line."
+    },
+    {
+     "where": "schema `GetPersonPlaceVirtualLineHuntGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name of**a** person, workspace or virtual line."
+    },
+    {
+     "where": "schema `GetPersonPlaceVirtualLineHuntGroupObject`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "ID of**a** person, workspace or virtual line."
+    },
+    {
+     "where": "schema `GetPersonPlaceVirtualLineHuntGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of**a** person, workspace or virtual line."
+    },
+    {
+     "where": "schema `GetPersonPlaceVirtualLineHuntGroupObject`",
+     "location": "field `phoneNumber` description",
+     "kind": "changed",
+     "snippet": "Phone number of**a** person, workspace or virtual line."
+    },
+    {
+     "where": "schema `GetPersonPlaceVirtualLineHuntGroupObject`",
+     "location": "field `weight` description",
+     "kind": "changed",
+     "snippet": "Weight of**a** person, workspace or \u2026 policy is `WEIGHTED`."
+    },
+    {
+     "where": "schema `HoursMenuGetObject`",
+     "location": "field `extensionEnabled` description",
+     "kind": "changed",
+     "snippet": "~~Flag~~ **If** ~~to indicate if auto attendant~~ **`true`,** extension **dialing without requiring a menu item** is ~~enabled or not.~~ **enabled.**"
+    },
+    {
+     "where": "schema `HoursMenuGetObject`",
+     "location": "field `greeting` description",
+     "kind": "changed",
+     "snippet": "Greeting type defined for the auto attendant.*** `DEFAULT` - Play default greeting. * `CUSTOM` - Play custom greeting.**"
+    },
+    {
+     "where": "schema `KeyConfigurationsGetObject`",
+     "location": "field `action` description",
+     "kind": "changed",
+     "snippet": "Action assigned to \u2026 * `TRANSFER_WITH_PROMPT` - **Plays the message and then transfers the call to the specified number. * `TRANSFER_WITHOUT_PROMPT` -** Transfers the call \u2026 a transfer prompt.~~* `TRANSFER_WITHOUT_PROMPT` - Plays the message and then transfers the call to the specified number.~~ * `TRANSFER_TO_OPERATOR` - \u2026 * `TRANSFER_TO_MAILBOX` - ~~Prompts~~ **Transfers** the ~~user~~ **call** \u2026"
+    },
+    {
+     "where": "schema `KeyConfigurationsGetObject`",
+     "location": "field `key` description",
+     "kind": "changed",
+     "snippet": "Key assigned to specific menu configuration.*** `0` - When the 0 key is pressed, perform the operation specified by the `action` field. * `1` - When the 1 key is pressed, perform the operation specified by the `action` field. * `2` - When the 2 key is pressed, perform the operation specified by the `action` field. * `3` - When the 3 key is pressed, perform the operation specified by the `action` f** \u2026"
+    },
+    {
+     "where": "schema `ListCallQueueAgentObject`",
+     "location": "field `unjoinCount` description",
+     "kind": "changed",
+     "snippet": "Denotes**the** unjoin count for call queue agent."
+    },
+    {
+     "where": "schema `Members`",
+     "location": "field `type` description",
+     "kind": "changed",
+     "snippet": "Type of **the** member."
+    }
+   ],
+   "descriptions_total": 27,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

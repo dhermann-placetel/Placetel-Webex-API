@@ -1,0 +1,26 @@
+{
+ "upstream_commit": "f37ee0b42c32d347260f686dd8949d40af0b33bf",
+ "upstream_date": "2026-09-04T19:47:55Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-04 19:47:55 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/f37ee0b42c32d347260f686dd8949d40af0b33bf",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/redSky/building`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update a RedSky \u2026 a specified location.**This endpoint is intended for use by online customers who have a single location setup.** The Enhanced Emergency \u2026 scope of `spark-admin:telephony_config_write`."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

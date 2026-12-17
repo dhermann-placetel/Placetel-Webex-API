@@ -1,0 +1,31 @@
+{
+ "upstream_commit": "ee6e155fbe11d1c155c6c671e1c23018aa8aac86",
+ "upstream_date": "2026-01-26T15:26:26Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-26 15:26:26 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ee6e155fbe11d1c155c6c671e1c23018aa8aac86",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "summary": "Retrieve details for a specific HDS cluster"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "~~Returns the~~ **Retrieve** test results for a specific HDS node"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

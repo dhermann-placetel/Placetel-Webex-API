@@ -1,0 +1,27 @@
+{
+ "upstream_commit": "2dfb6dd48c0854483f761b0676d9e7d169732e31",
+ "upstream_date": "2025-09-30T08:10:42Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-30 08:10:42 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/2dfb6dd48c0854483f761b0676d9e7d169732e31",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /recordings/{recordingId}/accessList",
+     "summary": "Share a Recording",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  }
+ ]
+}

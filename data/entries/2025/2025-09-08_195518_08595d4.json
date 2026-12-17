@@ -1,0 +1,2427 @@
+{
+ "upstream_commit": "08595d41b4f3d12c70a66504f70796c53dedf2a8",
+ "upstream_date": "2025-09-08T19:55:18Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-08 19:55:18 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/08595d41b4f3d12c70a66504f70796c53dedf2a8",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /people/{personId}/features/applications",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}",
+     "text": "for the `path` request parameter `jobId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}",
+     "text": "for the `path` request parameter `jobId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/pause/invoke",
+     "text": "for the `path` request parameter `jobId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/pause/invoke",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/pause/invoke",
+     "text": "for the `path` request parameter `jobId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/pause/invoke",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/resume/invoke",
+     "text": "for the `path` request parameter `jobId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/resume/invoke",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/resume/invoke",
+     "text": "for the `path` request parameter `jobId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/resume/invoke",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}/errors",
+     "text": "for the `path` request parameter `jobId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}/errors",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}/errors",
+     "text": "for the `path` request parameter `jobId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}/errors",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}/errors",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/primary/availableNumbers",
+     "text": "for the `query` request parameter `locationId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/primary/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/primary/availableNumbers",
+     "text": "for the `query` request parameter `locationId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/primary/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/primary/availableNumbers",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/primary/availableNumbers",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/agent/availableCallerIds",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/agent/availableCallerIds",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/agent/availableCallerIds",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/agent/availableCallerIds",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/agent/callerId",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/agent/callerId",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/agent/callerId",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/agent/callerId",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `extension`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `location`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `name`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `order`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `phoneNumber`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `extension`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `location`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `name`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `order`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `phoneNumber`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/members",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/members",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/members",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/members",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-min-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/members",
+     "text": "the `members/items/lineWeight` request property's min was set to `1.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `path` request parameter `applicationId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `extension`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `location`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `name`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `number`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `order`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `path` request parameter `applicationId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `extension`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `location`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `name`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `number`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `order`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/availableMembers",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "for the `path` request parameter `applicationId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "for the `path` request parameter `applicationId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "for the `path` request parameter `applicationId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "for the `path` request parameter `applicationId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-min-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "the `members/items/lineWeight` request property's min was set to `1.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `query` request parameter `extension`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `query` request parameter `ownerName`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `query` request parameter `extension`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `query` request parameter `ownerName`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callForwarding/availableNumbers",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `query` request parameter `extension`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `query` request parameter `ownerName`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `query` request parameter `extension`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `query` request parameter `ownerName`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber/availableNumbers",
+     "text": "for the `query` request parameter `ownerName`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber/availableNumbers",
+     "text": "for the `query` request parameter `ownerName`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber/availableNumbers",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber/availableNumbers",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/faxMessage/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/faxMessage/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/faxMessage/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/faxMessage/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/faxMessage/availableNumbers",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/faxMessage/availableNumbers",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/features/callBridge",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/features/callBridge",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/features/callBridge",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/features/callBridge",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/callBridge",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/callBridge",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/callBridge",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/callBridge",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/features/personalAssistant",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `extension`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `name`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `order`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `phoneNumber`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `extension`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `name`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `order`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `phoneNumber`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/features",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/features",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/features",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/features",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/modeManagement/features",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/modeManagement/features",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/modeManagement/features",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/modeManagement/features",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/musicOnHold",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/musicOnHold",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/musicOnHold",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/musicOnHold",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/musicOnHold",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/musicOnHold",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/musicOnHold",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/musicOnHold",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/numbers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/numbers",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/numbers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/numbers",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `digitPatternId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `digitPatternId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `digitPatternId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `digitPatternId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `digitPatternId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `digitPatternId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/secondary/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/secondary/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/secondary/availableNumbers",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/secondary/availableNumbers",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/secondary/availableNumbers",
+     "text": "for the `query` request parameter `max`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/secondary/availableNumbers",
+     "text": "for the `query` request parameter `start`, the min was set to `0.00`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveAccept/criteria",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveAccept/criteria",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveAccept/criteria",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveAccept/criteria",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveForward/criteria",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveForward/criteria",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveForward/criteria",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveForward/criteria",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveReject/criteria",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveReject/criteria",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveReject/criteria",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveReject/criteria",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `id`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/settings/msTeams",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/settings/msTeams",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/settings/msTeams",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "GET /telephony/config/people/{personId}/settings/msTeams",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/settings/msTeams",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/settings/msTeams",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/settings/msTeams",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/settings/msTeams",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/voicemail/passcode",
+     "text": "for the `path` request parameter `personId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/voicemail/passcode",
+     "text": "for the `query` request parameter `orgId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/voicemail/passcode",
+     "text": "for the `path` request parameter `personId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "PUT /telephony/config/people/{personId}/voicemail/passcode",
+     "text": "for the `query` request parameter `orgId`, the minLength was set to `1`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-max-length-set",
+     "endpoint": "DELETE /telephony/voiceMessages/{messageId}",
+     "text": "for the `path` request parameter `messageId`, the maxLength was set to `128`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-min-length-set",
+     "endpoint": "DELETE /telephony/voiceMessages/{messageId}",
+     "text": "for the `path` request parameter `messageId`, the minLength was set to `1`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation",
+     "text": "API operation id `List Move Users Jobs` removed and replaced with `listMoveUsersJobs`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation",
+     "text": "API operation id `Validate or Initiate Move Users Job` removed and replaced with `validateOrInitiateMoveUsersJob`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}",
+     "text": "API operation id `Get Move Users Job Status` removed and replaced with `getMoveUsersJobStatus`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/pause/invoke",
+     "text": "API operation id `Pause the Move Users Job` removed and replaced with `pauseMoveUsersJob`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/jobs/person/moveLocation/{jobId}/actions/resume/invoke",
+     "text": "API operation id `Resume the Move Users Job` removed and replaced with `resumeMoveUsersJob`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/person/moveLocation/{jobId}/errors",
+     "text": "API operation id `List Move Users Job errors` removed and replaced with `listMoveUsersJobErrors`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/agent/callerId",
+     "text": "API operation id `Modify Agent's Caller ID Information` removed and replaced with `modifyAgentCallerIdInformation`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "added the optional property `members/items/esn` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/availableMembers",
+     "text": "added the optional property `members/items/routingPrefix` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/members",
+     "text": "the `maxLineCount` response property's min was set to `1.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/members",
+     "text": "the `members/items/lineWeight` response property's min was set to `1.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/members",
+     "text": "the `members/items/port` response property's min was set to `1.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "the `maxLineCount` response property's min was set to `1.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "the `members/items/lineWeight` response property's min was set to `1.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/config/people/{personId}/applications/{applicationId}/members",
+     "text": "the `members/items/port` response property's min was set to `1.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/callIntercept/availableNumbers",
+     "text": "API operation id `Get Person Call Intercept Available Phone Numbers` removed and replaced with `getPersonCallInterceptAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/emergencyCallbackNumber/availableNumbers",
+     "text": "API operation id `Get Person ECBN Available Phone Numbers` removed and replaced with `getPersonEcbnAvailablePhoneNumbers`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/musicOnHold",
+     "text": "API operation id `Retrieve Music On Hold Settings for a Person` removed and replaced with `retrieveMusicOnHoldSettingsForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/musicOnHold",
+     "text": "API operation id `Configure Music On Hold Settings for a Person` removed and replaced with `configureMusicOnHoldSettingsForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "API operation id `Delete Access Codes for a Person` removed and replaced with `deleteAccessCodesForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "API operation id `Retrieve Access Codes for a Person` removed and replaced with `retrieveAccessCodesForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "API operation id `Create Access Codes for a Person` removed and replaced with `createAccessCodesForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/accessCodes",
+     "text": "API operation id `Modify Access Codes for a Person` removed and replaced with `modifyAccessCodesForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "API operation id `Retrieve Transfer Numbers for a Person` removed and replaced with `retrieveTransferNumbersForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/autoTransferNumbers",
+     "text": "API operation id `Modify Transfer Numbers for a Person` removed and replaced with `modifyTransferNumbersForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "API operation id `Retrieve Digit Patterns for a Person` removed and replaced with `retrieveDigitPatternsForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "API operation id `Create Digit Patterns for a Person` removed and replaced with `createDigitPatternsForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns",
+     "text": "API operation id `Modify the Digit Pattern Category Control Settings for a Person` removed and replaced with `modifyDigitPatternCategoryControlSettingsForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/outgoingPermission/digitPatterns/{digitPatternId}",
+     "text": "API operation id `Modify a Digit Pattern for a Person` removed and replaced with `modifyDigitPatternForPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/preferredAnswerEndpoint",
+     "text": "API operation id `Modify Preferred Answer Endpoint` removed and replaced with `modifyPreferredAnswerEndpoint`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept",
+     "text": "API operation id `Get the User\u2019s Selective Call Accept Criteria List` removed and replaced with `getUserSelectiveCallAcceptCriteriaList`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept",
+     "text": "API operation id `Update User\u2019s Selective Call Accept Criteria` removed and replaced with `updateUserSelectiveCallAcceptCriteria`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveAccept/criteria",
+     "text": "API operation id `Create a Criteria to the User\u2019s Selective Call Accept Service` removed and replaced with `createCriteriaToUserSelectiveCallAcceptService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "API operation id `Delete a Criteria From the User\u2019s Selective Call Accept service` removed and replaced with `deleteCriteriaFromUserSelectiveCallAcceptService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "API operation id `Get a Criteria for the User\u2019s Selective Call Accept Service` removed and replaced with `getCriteriaForUserSelectiveCallAcceptService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveAccept/criteria/{id}",
+     "text": "API operation id `Modify a Criteria From the User\u2019s Selective Call Accept Service` removed and replaced with `modifyCriteriaFromUserSelectiveCallAcceptService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward",
+     "text": "API operation id `Get the User\u2019s Selective Call Forwarding` removed and replaced with `getUserSelectiveCallForwarding`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward",
+     "text": "API operation id `Update User\u2019s Selective Call Forwarding Criteria List` removed and replaced with `updateUserSelectiveCallForwardingCriteriaList`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "API operation id `Delete a Criteria From the User\u2019s Selective Call Forwarding Service` removed and replaced with `deleteCriteriaFromUserSelectiveCallForwardingService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "API operation id `Get a Criteria for the User\u2019s Selective Call Forwarding Service` removed and replaced with `getCriteriaForUserSelectiveCallForwardingService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveForward/criteria/{id}",
+     "text": "API operation id `Modify a Criteria for the User\u2019s Selective Call Forwarding Service` removed and replaced with `modifyCriteriaForUserSelectiveCallForwardingService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject",
+     "text": "API operation id `Get the User\u2019s Selective Call Rejection Criteria Listing` removed and replaced with `getUserSelectiveCallRejectionCriteriaListing`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject",
+     "text": "API operation id `Update User\u2019s Selective Call Rejection Criteria List` removed and replaced with `updateUserSelectiveCallRejectionCriteriaList`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/people/{personId}/selectiveReject/criteria",
+     "text": "API operation id `Create a Criteria to the User\u2019s Selective Call Rejection Service` removed and replaced with `createCriteriaToUserSelectiveCallRejectionService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "API operation id `Delete a Criteria From the User\u2019s Selective Call Rejection Service` removed and replaced with `deleteCriteriaFromUserSelectiveCallRejectionService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "API operation id `Get a Criteria for the User\u2019s Selective Call Rejection Service` removed and replaced with `getCriteriaForUserSelectiveCallRejectionService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/selectiveReject/criteria/{id}",
+     "text": "API operation id `Modify a Criteria for the User\u2019s Selective Call Rejection Service` removed and replaced with `modifyCriteriaForUserSelectiveCallRejectionService`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/voicemail/passcode",
+     "text": "API operation id `Modify a person's voicemail passcode` removed and replaced with `modifyPersonVoicemailPasscode`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/voiceMessages/summary",
+     "text": "the `newMessages` response property's min was set to `0.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/voiceMessages/summary",
+     "text": "the `newUrgentMessages` response property's min was set to `0.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/voiceMessages/summary",
+     "text": "the `oldMessages` response property's min was set to `0.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-min-set",
+     "endpoint": "GET /telephony/voiceMessages/summary",
+     "text": "the `oldUrgentMessages` response property's min was set to `0.00` for the response status `200`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/people/{personId}/musicOnHold`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Music On Hold API Documentation"
+    },
+    {
+     "where": "`POST /telephony/config/jobs/person/moveLocation`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "This API allows \u2026 attribute value: * ~~400~~ **BATCH-400** - Attribute 'User \u2026 is required. * ~~400~~ **BATCH-400** - Users list \u2026 be empty. * ~~400~~ **BATCH-400** - Users should \u2026 be empty. * ~~400~~ **1026006** - Attribute 'Validate' \u2026 `spark-admin:people_write`, and `identity:groups_rw`."
+    },
+    {
+     "where": "schema `ApplicationAvailableSharedLineMemberItem`",
+     "location": "field `esn` description",
+     "kind": "added",
+     "snippet": "Routing prefix + extension of a person or workspace."
+    },
+    {
+     "where": "schema `ApplicationAvailableSharedLineMemberItem`",
+     "location": "field `routingPrefix` description",
+     "kind": "added",
+     "snippet": "Routing prefix of location."
+    }
+   ],
+   "descriptions_total": 4,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

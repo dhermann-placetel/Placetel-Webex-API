@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "c3600e82e46151bb8feac221a87412113360829e",
+ "upstream_date": "2025-11-14T08:10:23Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-11-14 08:10:23 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/c3600e82e46151bb8feac221a87412113360829e",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `Resource`",
+     "location": "field `description` description",
+     "kind": "added",
+     "snippet": "A human-readable description of a role."
+    },
+    {
+     "where": "schema `Resource`",
+     "location": "field `enabled` description",
+     "kind": "removed",
+     "snippet": "A boolean type that indicates if the role is enabled and usable in the SCIM service provider's system."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  }
+ ]
+}

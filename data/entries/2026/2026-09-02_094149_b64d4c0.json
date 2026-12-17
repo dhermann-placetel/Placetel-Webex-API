@@ -1,0 +1,92 @@
+{
+ "upstream_commit": "b64d4c0f21b2cc937df2f6fc219537f0d5e79955",
+ "upstream_date": "2026-09-02T09:41:49Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-02 09:41:49 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b64d4c0f21b2cc937df2f6fc219537f0d5e79955",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/cxEssentials/agents/availableAgents",
+     "summary": "Get Available Agents"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/queues/agents/availableAgents",
+     "text": "removed the `PLACE` enum value from the `agents/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/queues/agents/availableAgents",
+     "text": "removed the `VIRTUAL_LINE` enum value from the `agents/items/type` response property for the response status `200`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `AvailableAgentObject`",
+     "location": "field `displayName` description",
+     "kind": "changed",
+     "snippet": "Display name of a ~~person, workspace or virtual line.~~ **person.**"
+    },
+    {
+     "where": "schema `AvailableAgentObject`",
+     "location": "field `email` description",
+     "kind": "changed",
+     "snippet": "Email of a ~~person, workspace or virtual line.~~ **person.**"
+    },
+    {
+     "where": "schema `AvailableAgentObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name of a ~~person, workspace or virtual line.~~ **person.**"
+    },
+    {
+     "where": "schema `AvailableAgentObject`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "ID of a ~~person, workspace or virtual line.~~ **person.**"
+    },
+    {
+     "where": "schema `AvailableAgentObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name of a ~~person, workspace or virtual line.~~ **person.**"
+    },
+    {
+     "where": "schema `AvailableAgentObject`",
+     "location": "field `phoneNumbers` description",
+     "kind": "changed",
+     "snippet": "List of phone numbers of a ~~person, workspace or virtual line.~~ **person.**"
+    },
+    {
+     "where": "schema `AvailableAgentObject`",
+     "location": "field `type` description",
+     "kind": "changed",
+     "snippet": "Type of the ~~person, workspace or virtual line.~~ **person.** * `PEOPLE` - Object is a user.~~* `PLACE` - Object is a place. * `VIRTUAL_LINE` - Object is a virtual line.~~"
+    },
+    {
+     "where": "schema `GetUserNumberItemObject`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension of a ~~person, workspace or virtual line.~~ **person.**"
+    },
+    {
+     "where": "schema `GetUserNumberItemObject`",
+     "location": "field `external` description",
+     "kind": "changed",
+     "snippet": "Phone number of a ~~person, workspace or virtual line.~~ **person.**"
+    }
+   ],
+   "descriptions_total": 9,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

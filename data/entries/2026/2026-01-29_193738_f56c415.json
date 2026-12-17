@@ -1,0 +1,69 @@
+{
+ "upstream_commit": "f56c415bec503e495fd70dd34bbc7c1a50562c0b",
+ "upstream_date": "2026-01-29T19:37:38Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-29 19:37:38 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/f56c415bec503e495fd70dd34bbc7c1a50562c0b",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-body-added-required",
+     "endpoint": "POST /telephony/config/announcements",
+     "text": "added required request body"
+    },
+    {
+     "level": "breaking",
+     "id": "request-body-added-required",
+     "endpoint": "POST /telephony/config/locations/{locationId}/announcements",
+     "text": "added required request body"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/config/announcements`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Upload a binary \u2026 the `audio/wav` Content-Type. ****Note:** The `name` parameter is required as a form field and should contain the announcement file name (e.g., \"greeting.wav\"). Refer to the example below for the complete request structure.** This API requires \u2026 of `spark-admin:telephony_config_write` ."
+    },
+    {
+     "where": "`POST /telephony/config/announcements`",
+     "location": "request body \u203a field `file` description",
+     "kind": "added",
+     "snippet": "The binary audio file to upload. Must be in WAV format."
+    },
+    {
+     "where": "`POST /telephony/config/announcements`",
+     "location": "request body \u203a field `name` description",
+     "kind": "added",
+     "snippet": "The announcement file name (e.g., \"greeting.wav\"). This is a required field."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/announcements`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Upload a binary \u2026 the `audio/wav` Content-Type. ****Note:** The `name` parameter is required as a form field and should contain the announcement file name (e.g., \"greeting.wav\"). Refer to the example below for the complete request structure.** This API requires \u2026 of `spark-admin:telephony_config_write` ."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/announcements`",
+     "location": "request body \u203a field `file` description",
+     "kind": "added",
+     "snippet": "The binary audio file to upload. Must be in WAV format."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/announcements`",
+     "location": "request body \u203a field `name` description",
+     "kind": "added",
+     "snippet": "The announcement file name (e.g., \"greeting.wav\"). This is a required field."
+    }
+   ],
+   "descriptions_total": 6,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

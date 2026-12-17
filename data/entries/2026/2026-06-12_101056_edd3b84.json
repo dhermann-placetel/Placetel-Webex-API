@@ -1,0 +1,850 @@
+{
+ "upstream_commit": "edd3b84536579a4957c5f31abae0ccd707e032f0",
+ "upstream_date": "2026-06-12T10:10:56Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-06-12 10:10:56 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/edd3b84536579a4957c5f31abae0ccd707e032f0",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/me/organization/largeOrgStatus",
+     "summary": "Get Large Organization Status"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/organization/locations",
+     "summary": "Get Location List for My Organization"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/speedDials",
+     "summary": "Get Speed Dials"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/speedDials",
+     "summary": "Modify Speed Dials"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/speedDials/availableMembers",
+     "summary": "Get Speed Dial Available Members"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/monitoring/availableMembers",
+     "summary": "Get Available Members for Person Monitoring"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/monitoring/speedDials/availableMembers",
+     "summary": "Get Available Speed Dials for Person Monitoring"
+    },
+    {
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/monitoring/availableMembers",
+     "summary": "Get Available Members for Workspace Monitoring"
+    },
+    {
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/monitoring/speedDials/availableMembers",
+     "summary": "Get Available Speed Dials for Workspace Monitoring"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "the response property `monitoredElements/items/member/displayName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "the response property `monitoredElements/items/member/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "the response property `monitoredElements/items/member/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/announcements",
+     "text": "the response property `announcements/items/location/id` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/announcements",
+     "text": "the response property `announcements/items/location/name` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/announcements/playlists/{playlistId}/locations",
+     "text": "the response property `locations/items/id` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/announcements/playlists/{playlistId}/locations",
+     "text": "the response property `locations/items/name` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/operatingModes",
+     "text": "the response property `operatingModes/items/location/id` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/operatingModes",
+     "text": "the response property `operatingModes/items/location/name` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/operatingModes/{modeId}",
+     "text": "the response property `location/id` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/operatingModes/{modeId}",
+     "text": "the response property `location/name` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me",
+     "text": "the response property `location/id` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me",
+     "text": "the response property `location/name` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "the response property `monitoredElements/items/member/displayName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "the response property `monitoredElements/items/member/email` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "the response property `monitoredElements/items/member/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "the response property `monitoredElements/items/member/id` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "the response property `monitoredElements/items/member/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "the response property `monitoredElements/items/member/location` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "the response property `monitoredElements/items/member/locationId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "the response property `monitoredElements/items/member/numbers` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "the response property `monitoredElements/items/member/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /workspaces/{workspaceId}/features/monitoring",
+     "text": "the `monitoredElements` response's property `type` changed from `object` to `array<object>` for status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-type-changed",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/monitoring",
+     "text": "the `monitoredElements/items` request property `type` changed from `string` to `object`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /people/{personId}/features/applications",
+     "text": "API operation id `Modify a person's Application Services Settings` removed and replaced with `Modify Application Services Settings of a person`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /people/{personId}/features/callingBehavior",
+     "text": "API operation id `Read Person's Calling Behavior` removed and replaced with `Read Calling Behavior for a Person`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /people/{personId}/features/callingBehavior",
+     "text": "API operation id `Configure a person's Calling Behavior` removed and replaced with `Configure Calling Behavior for a person`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "API operation id `Retrieve a person's Monitoring Settings` removed and replaced with `getMonitoringSettingsPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "API tag `Person Call Settings` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "API tag `User Call Settings (1/2)` removed"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "added the optional property `monitoredElements/items/callparkextension/lineKeyLabel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "added the optional property `monitoredElements/items/member/lineKeyLabel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "added the optional property `monitoredElements/items/speedDial` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /people/{personId}/features/monitoring",
+     "text": "added the required property `availableEntriesCount` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /people/{personId}/features/monitoring",
+     "text": "API operation id `Modify a person's Monitoring Settings` removed and replaced with `modifyMonitoringSettingsPerson`"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /people/{personId}/features/monitoring",
+     "text": "API tag `Person Call Settings` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /people/{personId}/features/monitoring",
+     "text": "API tag `User Call Settings (1/2)` removed"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "PUT /people/{personId}/features/monitoring",
+     "text": "the request property `enableCallParkNotification` became optional"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-optional",
+     "endpoint": "PUT /people/{personId}/features/monitoring",
+     "text": "the request property `monitoredElements` became optional"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /people/{personId}/features/outgoingPermission",
+     "text": "API operation id `Retrieve a person's Outgoing Calling Permissions Settings` removed and replaced with `Retrieve Outgoing Calling Permissions Settings for a Person`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /people/{personId}/features/outgoingPermission",
+     "text": "API operation id `Modify a person's Outgoing Calling Permissions Settings` removed and replaced with `Modify Outgoing Calling Permissions Settings for a Person`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /people/{personId}/features/privacy",
+     "text": "API operation id `Get a person's Privacy Settings` removed and replaced with `Get Privacy Settings for a Person`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /people/{personId}/features/privacy",
+     "text": "API operation id `Configure a person's Privacy Settings` removed and replaced with `Configure Privacy Settings for a Person`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /people/{personId}/features/schedules/{scheduleType}/{scheduleId}/events",
+     "text": "API operation id `Add a New Event for Person's Schedule` removed and replaced with `Add a New Event for Person Schedule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /people/{personId}/features/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "text": "API operation id `Delete an Event for a person's Schedule` removed and replaced with `Delete an Event for Person Schedule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /people/{personId}/features/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "text": "API operation id `Fetch Event for a person's Schedule` removed and replaced with `Fetch Event for Person Schedule`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /people/{personId}/features/schedules/{scheduleType}/{scheduleId}/events/{eventId}",
+     "text": "API operation id `Update an Event for a person's Schedule` removed and replaced with `Update an Event for Person Schedule`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "added the optional property `monitoredElements/items/callparkextension/lineKeyLabel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "added the optional property `monitoredElements/items/member/lineKeyLabel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/monitoring",
+     "text": "added the optional property `monitoredElements/items/speedDial` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /workspaces/{workspaceId}/features/monitoring",
+     "text": "API operation id `Retrieve Monitoring Settings for a Workspace` removed and replaced with `getMonitoringSettingsWorkspace`"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /workspaces/{workspaceId}/features/monitoring",
+     "text": "API tag `Workspace Call Settings` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /workspaces/{workspaceId}/features/monitoring",
+     "text": "API tag `Workspace Call Settings (1/2)` removed"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces/{workspaceId}/features/monitoring",
+     "text": "added the optional property `availableEntriesCount` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /workspaces/{workspaceId}/features/monitoring",
+     "text": "removed the optional property `monitoredElements/callparkextension` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /workspaces/{workspaceId}/features/monitoring",
+     "text": "removed the optional property `monitoredElements/member` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/monitoring",
+     "text": "API operation id `Modify Monitoring Settings for a Workspace` removed and replaced with `modifyMonitoringSettingsWorkspace`"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/monitoring",
+     "text": "API tag `Workspace Call Settings` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/monitoring",
+     "text": "API tag `Workspace Call Settings (1/2)` removed"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/monitoring",
+     "text": "added the new optional request property `monitoredElements/items/id`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/monitoring",
+     "text": "added the new optional request property `monitoredElements/items/lineKeyLabel`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/monitoring",
+     "text": "added the new optional request property `monitoredElements/items/phoneNumber`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/monitoring",
+     "text": "added the new optional request property `monitoredElements/items/type`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /people/{personId}/features/monitoring`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Retrieves~~ **Retrieve** the monitoring settings ~~of~~ **for** ~~the~~ **a** person, which ~~shows~~ **show** specified people, places, virtual ~~lines~~ **lines,** or call park ~~extenions~~ **extensions** that are being \u2026 Monitors the line ~~status~~ **status,** ~~which indicates~~ **indicating** if a person, ~~place~~ **place,** or virtual line \u2026 scope of `spark-admin:people_read`."
+    },
+    {
+     "where": "`GET /people/{personId}/features/monitoring`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "changed",
+     "snippet": "ID of the \u2026 may use this ~~parameter~~ **parameter,** as the default \u2026 used to access **the** API."
+    },
+    {
+     "where": "`GET /people/{personId}/features/monitoring`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Retrieve a ~~person's~~ **Person's** Monitoring Settings"
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/monitoring`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieves the monitoring settings ~~of~~ **for** the ~~logged in~~ **authenticated** person, which shows \u2026 scope of `spark:telephony_config_read`."
+    },
+    {
+     "where": "`GET /workspaces/{workspaceId}/features/monitoring`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Retrieves~~ **Retrieve** ~~Monitoring~~ **the monitoring** settings for a ~~Workspace.~~ **workspace,** ~~Allow~~ **which** ~~workspaces to monitor the line status of~~ **show** specified ~~agents,~~ **people,** ~~workspaces,~~ **places, virtual lines,** or call park ~~extensions.~~ **extensions** ~~The~~ **that are being monitored. Monitors the** line ~~status~~ **status,** ~~indicates~~ **indi** \u2026"
+    },
+    {
+     "where": "`PUT /people/{personId}/features/monitoring`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modifies the monitoring \u2026 on that extension. ~~The~~ **Maximum** ~~number of~~ **50** monitored ~~elements is limited to 50.~~ **elements.** This API requires \u2026 the `spark-admin:people_write` scope."
+    },
+    {
+     "where": "`PUT /people/{personId}/features/monitoring`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "changed",
+     "snippet": "ID of the \u2026 may use this ~~parameter~~ **parameter,** as the default \u2026 used to access **the** API."
+    },
+    {
+     "where": "`PUT /people/{personId}/features/monitoring`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Modify~~a person's~~ Monitoring Settings**for a Person**"
+    },
+    {
+     "where": "`PUT /workspaces/{workspaceId}/features/monitoring`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Modify~~ **Modifies** ~~Monitoring~~ **the monitoring** settings ~~for~~ **of** ~~a~~ **the** ~~Workspace.~~ **workspace.** ~~Allow workspaces to monitor~~ **Monitors** the line status of specified ~~agents,~~ **people,** ~~workspaces,~~ **places, virtual lines** or call park ~~extensions.~~ **extension.** The line status indicates if a ~~monitored~~ **person,** ~~agent~~ **place** or ~~a~~ **vi** \u2026"
+    },
+    {
+     "where": "schema `ApplicationsSettingPut`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request body for modifying application services settings for a person."
+    },
+    {
+     "where": "schema `DoNotDisturbInfo`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Do Not Disturb settings for a person."
+    },
+    {
+     "where": "schema `DoNotDisturbPut`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request body for configuring Do Not Disturb settings for a person."
+    },
+    {
+     "where": "schema `EventLongDetails`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Detailed event information for a schedule."
+    },
+    {
+     "where": "schema `EventPutResponseWithId`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response body for updating an event, containing the event identifier."
+    },
+    {
+     "where": "schema `EventResponseWithId`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response body for creating an event, containing the event identifier."
+    },
+    {
+     "where": "schema `GetCallingBehaviorObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Calling behavior settings for a person."
+    },
+    {
+     "where": "schema `GetEvent`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Event details for a schedule, including event identifier."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Monitored element details, which can be a member, call park extension, or speed dial."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `callparkextension` description",
+     "kind": "added",
+     "snippet": "Monitored call park extension."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `callparkextension.esn` description",
+     "kind": "changed",
+     "snippet": "Routing prefix ~~+~~ **plus** extension of the ~~call~~ **Call** ~~park~~ **Park Extension. If routing prefix is not configured for the location, esn will be same as** extension."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `callparkextension.lineKeyLabel` description",
+     "kind": "added",
+     "snippet": "This is a custom line key label configured for the Call Park Extension."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `callparkextension.locationId` description",
+     "kind": "changed",
+     "snippet": "The ID ~~for~~ **of** the location."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `callparkextension.routingPrefix` description",
+     "kind": "changed",
+     "snippet": "Routing prefix of **the** location."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member` description",
+     "kind": "added",
+     "snippet": "Monitored person, workspace, or virtual line."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member.displayName` description",
+     "kind": "changed",
+     "snippet": "The display name of the monitored person, ~~workspace~~ **workspace,** or virtual line."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member.firstName` description",
+     "kind": "changed",
+     "snippet": "~~The first~~ **First** name of the monitored ~~person,~~ **member** ~~workspace~~ **(Virtual Line** or ~~virtual~~ **User).** ~~line.~~ **For Workspace, this field is not applicable.**"
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member.id` description",
+     "kind": "changed",
+     "snippet": "The identifier of the monitored person, ~~workspace~~ **workspace,** or virtual line."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member.lastName` description",
+     "kind": "changed",
+     "snippet": "~~The last~~ **Last** name of the monitored ~~person,~~ **member** ~~workspace~~ **(Virtual Line** or ~~virtual~~ **User).** ~~line.~~ **For Workspace, this field is not applicable.**"
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member.lineKeyLabel` description",
+     "kind": "added",
+     "snippet": "This is a custom line key label configured for the Member."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member.locationId` description",
+     "kind": "changed",
+     "snippet": "The ID ~~for~~ **of** the location."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member.numbers` description",
+     "kind": "changed",
+     "snippet": "The list of \u2026 the monitored person, ~~workspace,~~ **workspace** or virtual line."
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member.type` description",
+     "kind": "changed",
+     "snippet": "Indicates whether the ~~type~~ **monitored element** is ~~`PEOPLE`,~~ **a** ~~`PLACE`~~ **person, workspace,** or ~~`VIRTUAL_LINE`.~~ **virtual line.**"
+    },
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `speedDial` description",
+     "kind": "added",
+     "snippet": "Speed dial configured as a monitored element."
+    },
+    {
+     "where": "schema `GetNumbers`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Phone numbers and alternate numbers for a person."
+    },
+    {
+     "where": "schema `GetNumbers`",
+     "location": "field `phoneNumbers[]` description",
+     "kind": "added",
+     "snippet": "Phone number details."
+    },
+    {
+     "where": "schema `HotelingInfo`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Hoteling settings for a person."
+    },
+    {
+     "where": "schema `LocationObject`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "~~Unique~~ **The** ~~identifier~~ **ID** of the location."
+    },
+    {
+     "where": "schema `LocationObject`",
+     "location": "field `name` description",
+     "kind": "changed",
+     "snippet": "~~Name~~ **The name** of the location."
+    },
+    {
+     "where": "schema `MonitoredElementCallParkExtension`",
+     "location": "field `lineKeyLabel` description",
+     "kind": "added",
+     "snippet": "Customizable line key label for monitored call park extension."
+    },
+    {
+     "where": "schema `MonitoredElementItem`",
+     "location": "field `speedDial` description",
+     "kind": "added",
+     "snippet": "Monitored Speed Dial."
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `displayName` description",
+     "kind": "changed",
+     "snippet": "~~Display~~ **The display** name of ~~person~~ **the monitored person, place,** or ~~workspace.~~ **virtual line.**"
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `email` description",
+     "kind": "changed",
+     "snippet": "~~Email~~ **The email address** of the ~~person~~ **monitored person, place,** or ~~workspace.~~ **virtual line.**"
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **The first** name of ~~person~~ **the monitored person, place,** or ~~workspace.~~ **virtual line.**"
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "~~ID~~ **The identifier** of**the monitored** person or workspace."
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **The last** name of ~~person~~ **the monitored person, place,** or ~~workspace.~~ **virtual line.**"
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `lineKeyLabel` description",
+     "kind": "added",
+     "snippet": "Customizable line key label for monitored member."
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `location` description",
+     "kind": "changed",
+     "snippet": "~~Name of~~ **The** location ~~for~~ **name** ~~call~~ **where** ~~park.~~ **the line is.**"
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `locationId` description",
+     "kind": "changed",
+     "snippet": "**The** ID ~~of~~ **for** the ~~location for call park.~~ **location.**"
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `numbers` description",
+     "kind": "changed",
+     "snippet": "The list of phone numbers ~~containing only the primary number for~~ **of** the monitored person, ~~workspace.~~ **place, or virtual line.**"
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `type` description",
+     "kind": "changed",
+     "snippet": "~~Type~~ **The type** of the ~~person~~ **monitored person, place,** or ~~workspace.~~ **virtual line.** * `PEOPLE` - \u2026 is a workspace."
+    },
+    {
+     "where": "schema `MonitoredMemberObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Details of a monitored person, workspace, or virtual line."
+    },
+    {
+     "where": "schema `MonitoredNumberObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Phone number details of a monitored person, workspace, or virtual line."
+    },
+    {
+     "where": "schema `MonitoringSettingsPut`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request body for modifying monitoring settings for a person."
+    },
+    {
+     "where": "schema `MonitoringSettings`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Monitoring settings for a person including monitored elements."
+    },
+    {
+     "where": "schema `PatchCallingBehaviorObject`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request body for configuring calling behavior for a person."
+    },
+    {
+     "where": "schema `PutEvent`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request body for updating an event in a schedule."
+    },
+    {
+     "where": "schema `ReceptionInfo`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Receptionist Client settings for a person."
+    },
+    {
+     "where": "schema `ReceptionPut`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request body for configuring Receptionist Client settings for a person."
+    },
+    {
+     "where": "schema `ScheduleCollectionRequest`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request body for creating a schedule for a person."
+    },
+    {
+     "where": "schema `ScheduleCollectionResponse`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response body containing a list of schedules for a person."
+    },
+    {
+     "where": "schema `ScheduleLongDetails`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Detailed schedule information including events."
+    },
+    {
+     "where": "schema `SchedulePutResponseWithId`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response body for updating a schedule, containing the schedule identifier."
+    },
+    {
+     "where": "schema `ScheduleResponseWithId`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response body for creating a schedule, containing the schedule identifier."
+    },
+    {
+     "where": "schema `ScheduleShortDetails`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Summary schedule information."
+    },
+    {
+     "where": "schema `ScheduleUpdateRequest`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request body for updating a schedule for a person."
+    },
+    {
+     "where": "schema `UserMonitoringGet`",
+     "location": "field `availableEntriesCount` description",
+     "kind": "added",
+     "snippet": "Number of available entries for monitoring."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsGetDefault`",
+     "location": "field `speedDial` description",
+     "kind": "added",
+     "snippet": "Set whether end users have access to make changes to their `Speed Dial` feature via User Hub, or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPutDefault`",
+     "location": "field `speedDial` description",
+     "kind": "added",
+     "snippet": "Set whether end users have access to make changes to their `Speed Dial` feature via User Hub, or other clients (Webex, IP phone, etc.)."
+    },
+    {
+     "where": "schema `UserSettingsPermissionsPut`",
+     "location": "field `speedDial` description",
+     "kind": "added",
+     "snippet": "Set whether end users have access to make changes to their `Speed Dial` feature via User Hub, or other clients (Webex, IP phone, etc.)."
+    }
+   ],
+   "descriptions_total": 69,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

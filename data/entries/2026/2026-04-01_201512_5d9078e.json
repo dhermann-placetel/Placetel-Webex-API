@@ -1,0 +1,1011 @@
+{
+ "upstream_commit": "5d9078ed0cbde7b171406e5c3dbfc2052c4d230b",
+ "upstream_date": "2026-04-01T20:15:12Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-01 20:15:12 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/5d9078ed0cbde7b171406e5c3dbfc2052c4d230b",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #10 -> subschema #8]/pollAnswerId` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #10 -> subschema #8]/pollId` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #10 -> subschema #8]/pollResultId` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #10 -> subschema #8]/questions` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #11 -> subschema #9]/activePollId` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #4]/isAnonymous` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #4]/user` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #6]/activePollResultId` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #6]/hideNames` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #6]/isLocked` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #6]/maxAnswers` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #6]/pollId` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #6]/pollType` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #6]/questionType` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #6]/questions` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #8 -> subschema #7]/pollAnswerId` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #8 -> subschema #7]/pollId` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #8 -> subschema #7]/pollResultId` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #8 -> subschema #7]/questionAnswers` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the optional property `items/items/data/anyOf[subschema #8 -> subschema #7]/text` to the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #10 -> subschema #8]/createdAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #10 -> subschema #8]/modifiedAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #10 -> subschema #8]/sessionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #10 -> subschema #8]/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #11 -> subschema #9]/createdAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #11 -> subschema #9]/modifiedAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #11 -> subschema #9]/sessionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #11 -> subschema #9]/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #1]/createdAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #1]/modifiedAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #1]/sessionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #1]/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #2]/createdAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #2]/modifiedAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #2]/sessionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #2]/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #3]/createdAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #3]/modifiedAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #3]/questionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #3]/sessionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #3]/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #4]/createdAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #4]/modifiedAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #4]/questionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #4]/sessionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #4]/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #5]/createdAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #5]/modifiedAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #5]/questionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #5]/sessionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #5]/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #6]/createdAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #6]/modifiedAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #6]/options/additionalProperties/isCorrect` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #6]/options/additionalProperties/order` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #6]/options/additionalProperties/title` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #6]/sessionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #6]/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #8 -> subschema #7]/createdAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #8 -> subschema #7]/modifiedAtMs` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #8 -> subschema #7]/sessionId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #8 -> subschema #7]/type` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the response property `items/items/data/anyOf[subschema #8 -> subschema #7]/userId` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the new `poll` enum value to the `items/items/data/anyOf[subschema #6]/type` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the new `pollAnswer` enum value to the `items/items/data/anyOf[subschema #8 -> subschema #7]/type` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the new `pollAnswerReview` enum value to the `items/items/data/anyOf[subschema #10 -> subschema #8]/type` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `items/items/data/anyOf[subschema #3]/replyCount` response's property `type` changed from `object` to `number` for status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `items/items/data/anyOf[subschema #8 -> subschema #7]/options` response's property `type` changed from `array<object>` to `object` for status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the required property `items/items/data/anyOf[subschema #10 -> subschema #8]/questionId` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the required property `items/items/data/anyOf[subschema #10 -> subschema #8]/resultId` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the required property `items/items/data/anyOf[subschema #10 -> subschema #8]/textAnswerId` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the required property `items/items/data/anyOf[subschema #3]/replyCount/public` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the required property `items/items/data/anyOf[subschema #3]/user/id` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the required property `items/items/data/anyOf[subschema #6]/options/additionalProperties/id` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the required property `items/items/data/anyOf[subschema #6]/questionId` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the required property `items/items/data/anyOf[subschema #8 -> subschema #7]/questionId` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the required property `items/items/data/anyOf[subschema #8 -> subschema #7]/resultId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "API operation id `List Compliance Events` removed and replaced with `listComplianceEvents`"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "API tag `slidoSecurePremium` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "API tag `Slido Secure Premium` removed"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the optional property `items/items/data/anyOf[subschema #11 -> subschema #9]/activePollRef` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the optional property `items/items/data/anyOf[subschema #3]/replyCount/private` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the optional property `items/items/data/anyOf[subschema #4]/isPublic` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the optional property `items/items/data/anyOf[subschema #4]/userId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the optional property `items/items/data/anyOf[subschema #4]/userName` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the optional property `items/items/data/anyOf[subschema #6]/activeResultId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the optional property `items/items/data/anyOf[subschema #6]/isOpen` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the optional property `items/items/data/anyOf[subschema #8 -> subschema #7]/userName` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-additional-properties-narrowed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "narrowed 'additionalProperties' of the `items/items/data/anyOf[subschema #8 -> subschema #7]/options` response property from `true` to `schema` for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-any-of-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed `subschema #7, subschema #9` from the `items/items/data` response property `anyOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-default-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `first` response's property default value `0.00` was removed for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-default-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `isCorrect` response's property default value `false` was removed for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-default-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `isEmoji` response's property default value `false` was removed for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-default-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `last` response's property default value `0.00` was removed for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-default-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `name` response's property default value `` was removed for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-default-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `order` response's property default value `0.00` was removed for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-default-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `sessionId` response's property default value `` was removed for the status `200`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-default-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `title` response's property default value `` was removed for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the `choiceAnswer` enum value from the `items/items/data/anyOf[subschema #8 -> subschema #7]/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the `choiceQuestion` enum value from the `items/items/data/anyOf[subschema #6]/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "removed the `textReview` enum value from the `items/items/data/anyOf[subschema #10 -> subschema #8]/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-max-length-set",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `items/items/data/anyOf[subschema #3]/user/name` response property's maxLength was set to `512` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-max-properties-set",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `items/items/data/anyOf[subschema #8 -> subschema #7]/options` response property's maxProperties was set to `50` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-max-set",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "the `items/items/data/anyOf[subschema #6]/maxOptions` response property's max was set to `50.00` for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the required property `items/items/data/anyOf[subschema #3]/user/unverifiedName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /slido/compliance/events",
+     "text": "added the required property `items/items/data/anyOf[subschema #3]/user/userId` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data` description",
+     "kind": "removed",
+     "snippet": "Reference to an active poll question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.activePollRef.sessionId` description",
+     "kind": "removed",
+     "snippet": "Webex meeting instance ID (`{meetingSeriesId}_I_{conferenceId}`)."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.createdAtMs` description",
+     "kind": "removed",
+     "snippet": "Timestamp when the resource was created.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.isDeleted` description",
+     "kind": "removed",
+     "snippet": "If `true` the resource was deleted.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.modifiedAtMs` description",
+     "kind": "removed",
+     "snippet": "Timestamp when the resource was last modified.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.sessionId` description",
+     "kind": "removed",
+     "snippet": "Webex meeting instance ID (`{meetingSeriesId}_I_{conferenceId}`).",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.type` description",
+     "kind": "removed",
+     "snippet": "Reference to an active poll question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data` description",
+     "kind": "changed",
+     "snippet": "~~Multiple~~ **Poll** ~~choice~~ **is** ~~question.~~ **a basic unit of interaction for participants. Poll can be either a single question like text / poll or a composed interaction like quiz, survey. Owned by admins.**"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.activePollResultId` description",
+     "kind": "added",
+     "snippet": "Poll carries `activePollResultId` and answers embed this `pollResultId`. Answers are aggregated into results by the `pollResultId`. Reset of question results is implemented as new `activePollResultId` assignment to the question, making new clean space for the result."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.activeResultId` description",
+     "kind": "removed",
+     "snippet": "A question carries an `activeResultId`, and answers embed this `resultId`. Answers are aggregated into results based on the `resultId`. Resetting the question's results is achieved by assigning a new `activeResultId` to the question, which creates a fresh space for the new result.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.enableCorrectOptions` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:choice"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.isLocked` description",
+     "kind": "added",
+     "snippet": "If `true`, participants can not interact with the question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.isOpen` description",
+     "kind": "removed",
+     "snippet": "If `true`, participants can interact with the question.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.maxAnswers` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:text"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.maxOptions` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:choice"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.options.id` description",
+     "kind": "removed",
+     "snippet": "Generated by the client. The ids must be unique only locally for this question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.options` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:choice",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.pollType` description",
+     "kind": "added",
+     "snippet": "Poll type determines structure and behavior: - `simple`: Single question poll (choice, text). Question content is at poll level. - `survey`: Multiple questions answered in sequence. Questions are in `questions` record."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions.enableCorrectOptions` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:choice"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions.isLocked` description",
+     "kind": "added",
+     "snippet": "If `true`, participants can not interact with the question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions.maxAnswers` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:text"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions.maxOptions` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:choice"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions.options.isCorrect` description",
+     "kind": "added",
+     "snippet": "Meaningful only when `enableCorrectOptions` setting is `true`."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions.options` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:choice"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions.revealCorrectOptions` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:choice"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions` description",
+     "kind": "added",
+     "snippet": "Poll questions for survey. Questions are part of the poll body\u2014fetched, created, and patched atomically with the poll. No separate pagination; all questions returned in single response (max: 50)."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.revealCorrectOptions` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:choice"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.type` description",
+     "kind": "changed",
+     "snippet": "~~Multiple~~ **Poll** ~~choice~~ **is** ~~question.~~ **a basic unit of interaction for participants. Poll can be either a single question like text / poll or a composed interaction like quiz, survey. Owned by admins.**"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data` description",
+     "kind": "changed",
+     "snippet": "~~Open~~ **Answer** ~~text~~ **is** ~~question.~~ **a participant's response to a poll. Owned by participants. For simple polls, answer content is at root level. For surveys, content is in questionAnswers.**"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.isAnonymous` description",
+     "kind": "added",
+     "snippet": "If `true`, the answer was posted anonymously.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.order` description",
+     "kind": "removed",
+     "snippet": "Overrides default sorting by `createdAtMs`."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.pollResultId` description",
+     "kind": "added",
+     "snippet": "Poll carries `activePollResultId` and answers embed this `pollResultId`. Answers are aggregated into results by the `pollResultId`. Reset of question results is implemented as new `activePollResultId` assignment to the question, making new clean space for the result.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questionAnswers` description",
+     "kind": "added",
+     "snippet": "Answer content for a single question in a survey."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questionAnswers.options` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:choice"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questionAnswers.text` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:text"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questionAnswers` description",
+     "kind": "added",
+     "snippet": "Answer content for each question in a survey. Keyed by questionId matching poll.questions keys. Not used for simple polls."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.text` description",
+     "kind": "added",
+     "snippet": "Applicable for questionType:text"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.type` description",
+     "kind": "changed",
+     "snippet": "~~Open~~ **Answer** ~~text~~ **is** ~~question.~~ **a participant's response to a poll. Owned by participants. For simple polls, answer content is at root level. For surveys, content is in questionAnswers.**"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data` description",
+     "kind": "changed",
+     "snippet": "~~Participant's~~ **Poll** answer ~~to~~ **review is admin review of** a ~~multiple~~ **participant** ~~choice~~ **answer.** ~~question.~~ **Owned by admin.**"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.approval` description",
+     "kind": "added",
+     "snippet": "Neither approved, nor rejected.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.approval` description",
+     "kind": "added",
+     "snippet": "Answer is rejected.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.options[].id` description",
+     "kind": "removed",
+     "snippet": "Generated by the client. The ids must be unique only locally for this question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions.approval` description",
+     "kind": "added",
+     "snippet": "Neither approved, nor rejected."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions.approval` description",
+     "kind": "added",
+     "snippet": "Answer is rejected."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.questions` description",
+     "kind": "added",
+     "snippet": "Applicable for survey polls. Maps questionId to review decision for that question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.resultId` description",
+     "kind": "removed",
+     "snippet": "A question carries an `activeResultId`, and answers embed this `resultId`. Answers are aggregated into results based on the `resultId`. Resetting the question's results is achieved by assigning a new `activeResultId` to the question, which creates a fresh space for the new result.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.type` description",
+     "kind": "changed",
+     "snippet": "~~Participant's~~ **Poll** answer ~~to~~ **review is admin review of** a ~~multiple~~ **participant** ~~choice~~ **answer.** ~~question.~~ **Owned by admin.**"
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.userName` description",
+     "kind": "removed",
+     "snippet": "Participant name. Populated by backend from the authentication token.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data` description",
+     "kind": "changed",
+     "snippet": "~~Answer~~ **Reference** to an ~~open~~ **active** ~~text~~ **poll** question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.type` description",
+     "kind": "changed",
+     "snippet": "~~Answer~~ **Reference** to an ~~open~~ **active** ~~text~~ **poll** question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data` description",
+     "kind": "removed",
+     "snippet": "Admin review of an answer to an open text question."
+    },
+    {
+     "where": "`GET /slido/compliance/events`",
+     "location": "response 200 \u203a field `items[].data.type` description",
+     "kind": "removed",
+     "snippet": "Admin review of an answer to an open text question."
+    }
+   ],
+   "descriptions_total": 52,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

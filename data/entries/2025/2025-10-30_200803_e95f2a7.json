@@ -1,0 +1,36 @@
+{
+ "upstream_commit": "e95f2a74193ef4130f4aa6a73a19bd81acc24ca7",
+ "upstream_date": "2025-10-30T20:08:03Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-10-30 20:08:03 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/e95f2a74193ef4130f4aa6a73a19bd81acc24ca7",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/pstn/locations/{locationId}/emergencyAddress",
+     "summary": "Add an Emergency Address to a Location"
+    },
+    {
+     "endpoint": "POST /telephony/pstn/locations/{locationId}/emergencyAddress/lookup",
+     "summary": "Emergency Address Lookup to Verify if Address is Valid"
+    },
+    {
+     "endpoint": "PUT /telephony/pstn/locations/{locationId}/emergencyAddresses/{addressId}",
+     "summary": "Update the Emergency Address of a Location"
+    },
+    {
+     "endpoint": "PUT /telephony/pstn/numbers/{phoneNumber}/emergencyAddress",
+     "summary": "Update the Emergency Address for a Phone Number"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

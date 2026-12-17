@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "a7bdbc6d149e20cd8fb44c613e4828e8ec2def2e",
+ "upstream_date": "2026-02-24T06:32:28Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-24 06:32:28 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/a7bdbc6d149e20cd8fb44c613e4828e8ec2def2e",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `AuthenticationConfigPatchObject`",
+     "location": "field `RememberMyLoginIdDuration` description",
+     "kind": "changed",
+     "snippet": "~~Login~~ **Specifies** ~~duration~~ **the** ~~in~~ **number** ~~days,~~ **of** ~~default~~ **days the user's login ID** is ~~30.~~ **remembered. Must be between 1 and 120 (inclusive).**"
+    },
+    {
+     "where": "schema `AuthenticationConfigResponse`",
+     "location": "field `RememberMyLoginIdDuration` description",
+     "kind": "changed",
+     "snippet": "~~Number~~ **Specifies the number** of days the user's ~~remember~~ login ~~Id preference~~ **ID** is ~~set.~~ **remembered.** ~~Default~~ **Must** ~~is~~ **be** ~~30~~ **between** ~~days.~~ **1 and 120 (inclusive).**"
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  }
+ ]
+}

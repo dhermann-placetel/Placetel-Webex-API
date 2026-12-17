@@ -1,0 +1,56 @@
+{
+ "upstream_commit": "0474dc82a2fae0923f574b9896de3bf626a7f0c3",
+ "upstream_date": "2026-09-28T13:30:22Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-28 13:30:22 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/0474dc82a2fae0923f574b9896de3bf626a7f0c3",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/answerSettings",
+     "summary": "Get Answer Settings for a Person"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/answerSettings",
+     "summary": "Update Answer Settings for a Person"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/availablePreferredAnswerEndpoints",
+     "summary": "Get Available Preferred Answer Endpoints for a Person"
+    },
+    {
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/answerSettings",
+     "summary": "Get Answer Settings for a Virtual Line"
+    },
+    {
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/answerSettings",
+     "summary": "Update Answer Settings for a Virtual Line"
+    },
+    {
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/availablePreferredAnswerEndpoints",
+     "summary": "Get Available Preferred Answer Endpoints for a Virtual Line"
+    },
+    {
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/answerSettings",
+     "summary": "Get Answer Settings for a Workspace"
+    },
+    {
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/answerSettings",
+     "summary": "Update Answer Settings for a Workspace"
+    },
+    {
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/availablePreferredAnswerEndpoints",
+     "summary": "Get Available Preferred Answer Endpoints for a Workspace"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

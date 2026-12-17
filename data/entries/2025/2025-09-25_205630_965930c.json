@@ -1,0 +1,59 @@
+{
+ "upstream_commit": "965930cff74068a63ee2693f5a069beebc13492c",
+ "upstream_date": "2025-09-25T20:56:30Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-25 20:56:30 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/965930cff74068a63ee2693f5a069beebc13492c",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "DELETE /locations/{locationId}",
+     "summary": "Delete Location"
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/locations/deleteCallingLocation",
+     "summary": "Get a List of Disable Calling Location Jobs"
+    },
+    {
+     "endpoint": "POST /telephony/config/jobs/locations/deleteCallingLocation",
+     "summary": "Disable a Location for Webex Calling"
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/locations/deleteCallingLocation/{jobId}",
+     "summary": "Get Disable Calling Location Job Status"
+    },
+    {
+     "endpoint": "POST /telephony/config/jobs/locations/deleteCallingLocation/{jobId}/actions/pause/invoke",
+     "summary": "Pause a Disable Calling Location Job"
+    },
+    {
+     "endpoint": "POST /telephony/config/jobs/locations/deleteCallingLocation/{jobId}/actions/resume/invoke",
+     "summary": "Resume a Paused Disable Calling Location Job"
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/locations/deleteCallingLocation/{jobId}/errors",
+     "summary": "Retrieve Errors for a Disable Calling Location Job"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/actions/precheckForDeletion/invoke",
+     "summary": "Safe Delete Check Before Disabling a Location for Webex Calling"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}`",
+     "location": "response 409 description",
+     "kind": "changed",
+     "snippet": "~~Conflict~~ **Conflict: The request could not be processed because it conflicts with some established rule of the system. For example, a person may not be added to a room more than once.**"
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

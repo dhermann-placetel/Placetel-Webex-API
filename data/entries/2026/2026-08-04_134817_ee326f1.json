@@ -1,0 +1,35 @@
+{
+ "upstream_commit": "ee326f17f6a508c0f4639c28e0b312044bc142a4",
+ "upstream_date": "2026-08-04T13:48:17Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-08-04 13:48:17 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ee326f17f6a508c0f4639c28e0b312044bc142a4",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `PutCommonLocationObject`",
+     "location": "field `address` description",
+     "kind": "changed",
+     "snippet": "The address of the location.~~Once PSTN connectivity is set up for a location, please go to the [Update the Emergency Address of a Location](/docs/api/v1/pstn/update-the-emergency-address-of-a-location) API to update the location address.~~",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

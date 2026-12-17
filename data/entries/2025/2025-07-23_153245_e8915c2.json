@@ -1,0 +1,214 @@
+{
+ "upstream_commit": "e8915c259267ec079c9b1815a4d87e0c670f2095",
+ "upstream_date": "2025-07-23T15:32:45Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-07-23 15:32:45 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/e8915c259267ec079c9b1815a4d87e0c670f2095",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /admin/meeting/config/commonSettings",
+     "text": "API operation id `Get Meeting Common Settings Configuration` removed and replaced with `getMeetingCommonSettingsConfiguration`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-meeting.json"
+  },
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /subscribers/{subscriberId}/emails/consentMove",
+     "summary": "Send Consent User Move Email to Pending Wholesale Subscribers"
+    },
+    {
+     "endpoint": "GET /wholesale/billing/reports",
+     "summary": "List Wholesale Billing Reports"
+    },
+    {
+     "endpoint": "POST /wholesale/billing/reports",
+     "summary": "Create a Wholesale Billing Report"
+    },
+    {
+     "endpoint": "DELETE /wholesale/billing/reports/{id}",
+     "summary": "Delete a Wholesale Billing Report"
+    },
+    {
+     "endpoint": "GET /wholesale/billing/reports/{id}",
+     "summary": "Get a Wholesale Billing Report"
+    },
+    {
+     "endpoint": "GET /wholesale/customers",
+     "summary": "List Wholesale Customers"
+    },
+    {
+     "endpoint": "POST /wholesale/customers",
+     "summary": "Provision a Wholesale Customer"
+    },
+    {
+     "endpoint": "POST /wholesale/customers/validate",
+     "summary": "Precheck a Wholesale Customer Provisioning"
+    },
+    {
+     "endpoint": "DELETE /wholesale/customers/{customerId}",
+     "summary": "Remove a Wholesale Customer"
+    },
+    {
+     "endpoint": "GET /wholesale/customers/{customerId}",
+     "summary": "Get a Wholesale Customer"
+    },
+    {
+     "endpoint": "PUT /wholesale/customers/{customerId}",
+     "summary": "Update a Wholesale Customer"
+    },
+    {
+     "endpoint": "GET /wholesale/subPartners",
+     "summary": "List Wholesale Sub-partners"
+    },
+    {
+     "endpoint": "GET /wholesale/subscribers",
+     "summary": "List Wholesale Subscribers"
+    },
+    {
+     "endpoint": "POST /wholesale/subscribers",
+     "summary": "Provision a Wholesale Subscriber"
+    },
+    {
+     "endpoint": "POST /wholesale/subscribers/validate",
+     "summary": "Precheck a Wholesale Subscriber Provisioning"
+    },
+    {
+     "endpoint": "DELETE /wholesale/subscribers/{subscriberId}",
+     "summary": "Remove a Wholesale Subscriber"
+    },
+    {
+     "endpoint": "GET /wholesale/subscribers/{subscriberId}",
+     "summary": "Get a Wholesale Subscriber"
+    },
+    {
+     "endpoint": "PUT /wholesale/subscribers/{subscriberId}",
+     "summary": "Update a Wholesale Subscriber"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-security-component-added",
+     "endpoint": "",
+     "text": "the component security scheme `bearerAuth` was added"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `Report`",
+     "location": "field `billingEndDate` description",
+     "kind": "added",
+     "snippet": "Billing report `endDate`."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `billingStartDate` description",
+     "kind": "added",
+     "snippet": "Billing report `startDate`."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `created` description",
+     "kind": "changed",
+     "snippet": "~~Time~~ **The** ~~of~~ **date** ~~creation~~ **and** ~~for~~ **time** ~~this~~ **the** ~~report.~~ **report was generated.**"
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `createdBy` description",
+     "kind": "changed",
+     "snippet": "The person**ID of the partner administrator** who created the report."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `downloadURL` description",
+     "kind": "removed",
+     "snippet": "The link from which the report can be downloaded."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `endDate` description",
+     "kind": "removed",
+     "snippet": "The data in this report belongs to dates smaller than or equal to this."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `errors` description",
+     "kind": "added",
+     "snippet": "List of errors that occurred during report generation. **Note:** * This list captures errors that occurred during asynchronous or background report generation, after the request has been accepted and a `202 OK` response is returned."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "~~Unique~~ **A** ~~identifier~~ **unique** ~~for~~ **report** ~~the~~ **ID that corresponds to a billing** report."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `scheduledFrom` description",
+     "kind": "removed",
+     "snippet": "Whether this report was scheduled from API or Control Hub."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `service` description",
+     "kind": "removed",
+     "snippet": "The service to which the report belongs."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `siteList` description",
+     "kind": "removed",
+     "snippet": "The site to which this report belongs to. This only exists if the report belongs to service `Webex`."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `startDate` description",
+     "kind": "removed",
+     "snippet": "The data in this report belongs to dates greater than or equal to this."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `status` description",
+     "kind": "changed",
+     "snippet": "~~Completion~~ **The** status of ~~this~~ **the billing** report.*** `IN_PROGRESS` - Report generation is in progress * `COMPLETED` - Report generation is complete * `FAILED` - Report generation failed**"
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `tempDownloadURL` description",
+     "kind": "added",
+     "snippet": "The URL for partners to download the billing report."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `title` description",
+     "kind": "removed",
+     "snippet": "Name of the template to which this report belongs."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `type` description",
+     "kind": "added",
+     "snippet": "Billing Report Type"
+    }
+   ],
+   "descriptions_total": 16,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

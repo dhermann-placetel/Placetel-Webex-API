@@ -1,0 +1,178 @@
+{
+ "upstream_commit": "4a1b74fbac937ecbdfa658fd0c9e7d349ad0e761",
+ "upstream_date": "2025-08-23T19:20:47Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-23 19:20:47 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/4a1b74fbac937ecbdfa658fd0c9e7d349ad0e761",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/me/announcementLanguages",
+     "summary": "Retrieve announcement languages for the authenticated user"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/countries/{countryCode}",
+     "summary": "Retrieve country-specific telephony configuration requirements"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/bargeIn",
+     "summary": "Retrieve Barge-In Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/bargeIn",
+     "summary": "Configure Barge-In Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callPolicies",
+     "summary": "Get Call Policies Settings for User"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/callPolicies",
+     "summary": "Modify Call Policies Settings for User"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/doNotDisturb",
+     "summary": "Get Do Not Disturb Settings for User"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/doNotDisturb",
+     "summary": "Update Do Not Disturb Settings for User"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/executive/alert",
+     "summary": "Get User Executive Alert Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/alert",
+     "summary": "Modify User Executive Alert Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering",
+     "summary": "Get User Executive Call Filtering Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/callFiltering",
+     "summary": "Update User Executive Call Filtering Settings"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/me/settings/executive/callFiltering/criteria",
+     "summary": "Create User Executive Call Filtering Criteria"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "summary": "Delete User Executive Call Filtering Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "summary": "Get User Executive Call Filtering Criteria Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "summary": "Update User Executive Call Filtering Criteria Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/executive/screening",
+     "summary": "Get User Executive Screening Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/screening",
+     "summary": "Modify User Executive Screening Settings"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "POST /telephony/config/callRouting/translationPatterns",
+     "text": "the response property `id` became optional for the status `201`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "POST /telephony/config/locations/{locationId}/callRouting/translationPatterns",
+     "text": "the response property `id` became optional for the status `201`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `AvailableCallerIdSettingsGet`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response object for the available caller ID settings."
+    },
+    {
+     "where": "schema `CallerIdSettingsGet`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response object for the caller ID settings."
+    },
+    {
+     "where": "schema `CallerIdSettingsPut`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request Payload to update caller ID settings."
+    },
+    {
+     "where": "schema `ExecutiveAssignedAssistantsPatchRequestObject`",
+     "location": "field `assistantIds[]` description",
+     "kind": "added",
+     "snippet": "Unique identifier of the assistant."
+    },
+    {
+     "where": "schema `ResponseId`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Standard response object containing a unique identifier for the created or updated resource."
+    },
+    {
+     "where": "schema `ResponseId`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier for ~~a~~ **the** ~~translation pattern.~~ **resource.**"
+    },
+    {
+     "where": "schema `SelectedCallerIdSettingsGet`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response object for the selected caller ID settings."
+    },
+    {
+     "where": "schema `SelectedCallerIdSettingsPut`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request Payload to update selected caller ID settings."
+    },
+    {
+     "where": "schema `UserDNDWebexGoOverrideGet`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Response object for the \"Mobile User Aware\" override setting for Do Not Disturb feature."
+    },
+    {
+     "where": "schema `UserDNDWebexGoOverridePatch`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Request Payload to update the \"Mobile User Aware\" override setting for Do Not Disturb feature."
+    },
+    {
+     "where": "schema `UserDevice`",
+     "location": "field `description[]` description",
+     "kind": "added",
+     "snippet": "A tag used to describe the device."
+    },
+    {
+     "where": "schema `preferredAnswerEndpoint`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Details of the preferred answer endpoint."
+    }
+   ],
+   "descriptions_total": 12,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

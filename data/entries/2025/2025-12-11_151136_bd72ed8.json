@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "bd72ed8db30ed023b67bd8f016fe78c721b8bd30",
+ "upstream_date": "2025-12-11T15:11:36Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-11 15:11:36 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/bd72ed8db30ed023b67bd8f016fe78c721b8bd30",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `GetMonitoredElementsObject`",
+     "location": "field `member.numbers` description",
+     "kind": "changed",
+     "snippet": "The list of phone numbers ~~of~~ **containing only the primary number for** the monitored person, ~~workspace~~ **workspace,** or virtual line."
+    },
+    {
+     "where": "schema `MonitoredElementUser`",
+     "location": "field `numbers` description",
+     "kind": "changed",
+     "snippet": "~~List~~ **The list** of phone numbers ~~of~~ **containing only** the ~~person~~ **primary** ~~or~~ **number for the monitored person,** workspace."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "upstream_commit": "ccf7da4bcf84b467aedae67518eee8c5576893eb",
+ "upstream_date": "2026-04-24T07:13:39Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-24 07:13:39 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ccf7da4bcf84b467aedae67518eee8c5576893eb",
+ "areas": [
+  {
+   "area": "Webex Device",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /xapi/schema",
+     "summary": "Query Schema"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-device.json"
+  }
+ ]
+}

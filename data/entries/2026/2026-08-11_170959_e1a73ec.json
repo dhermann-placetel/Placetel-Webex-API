@@ -1,0 +1,24 @@
+{
+ "upstream_commit": "e1a73ecce8e8116d2712c1cdccb92ad519aec7ff",
+ "upstream_date": "2026-08-11T17:09:59Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-08-11 17:09:59 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/e1a73ecce8e8116d2712c1cdccb92ad519aec7ff",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /group/meetings/controls",
+     "summary": "Update Group Meeting Control Status"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

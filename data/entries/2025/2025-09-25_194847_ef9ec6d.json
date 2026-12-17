@@ -1,0 +1,56 @@
+{
+ "upstream_commit": "ef9ec6d40f2baab156c44d198f49aaeaea2e492b",
+ "upstream_date": "2025-09-25T19:48:47Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-25 19:48:47 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ef9ec6d40f2baab156c44d198f49aaeaea2e492b",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `supportedDevicesObject`",
+     "location": "field `upgradeChannelList` description",
+     "kind": "added",
+     "snippet": "List of available upgrade channels. * `STABLE` - These are standard stable releases. * `STABLE_DELAY` - These are delayed stable releases. * `PREVIEW` - These are Preview/pre-release versions. * `BETA` - These are Beta testing versions. * `TESTING` - These are testing versions.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "added the required property `upgradeChannelList` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

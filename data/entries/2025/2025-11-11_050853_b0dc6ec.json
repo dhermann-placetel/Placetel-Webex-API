@@ -1,0 +1,45 @@
+{
+ "upstream_commit": "b0dc6ec01cb5ca91f5e5b08204bf5be12cb59ee8",
+ "upstream_date": "2025-11-11T05:08:53Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-11-11 05:08:53 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b0dc6ec01cb5ca91f5e5b08204bf5be12cb59ee8",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}",
+     "text": "added the required property `queues/items/locationId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}/availableQueues",
+     "text": "added the required property `queues/items/locationId` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `QueueObjectWithDefaultEnabled`",
+     "location": "field `locationId` description",
+     "kind": "added",
+     "snippet": "Unique location identifier."
+    },
+    {
+     "where": "schema `QueueObject`",
+     "location": "field `locationId` description",
+     "kind": "added",
+     "snippet": "Unique location identifier."
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

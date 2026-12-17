@@ -1,0 +1,29 @@
+{
+ "upstream_commit": "c967ebbd53d1f2d17b2fb077d5648f506a40abfc",
+ "upstream_date": "2025-11-06T09:31:07Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-11-06 09:31:07 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/c967ebbd53d1f2d17b2fb077d5648f506a40abfc",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-parameter-became-optional",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/availableMembers",
+     "text": "the `query` request parameter `locationId` became optional",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

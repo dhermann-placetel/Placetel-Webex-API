@@ -1,0 +1,52 @@
+{
+ "upstream_commit": "98f1017cdfd7216c1e3792ea5877ae4022528b1c",
+ "upstream_date": "2026-09-29T07:31:46Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-09-29 07:31:46 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/98f1017cdfd7216c1e3792ea5877ae4022528b1c",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `DeviceObject`",
+     "location": "field `supportsVirtualLineEnabled` description",
+     "kind": "added",
+     "snippet": "Indicates whether the device supports virtual line configuration.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Device",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "added the required property `devices/items/supportsVirtualLineEnabled` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-device.json"
+  }
+ ]
+}

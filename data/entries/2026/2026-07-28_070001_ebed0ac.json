@@ -1,0 +1,31 @@
+{
+ "upstream_commit": "ebed0acd42447994254328d7c54f4c4862f6db65",
+ "upstream_date": "2026-07-28T07:00:01Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-07-28 07:00:01 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ebed0acd42447994254328d7c54f4c4862f6db65",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`PUT /people/{personId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update details for \u2026 to `true`. **NOTE**:*** When assigning a Webex Calling license, either a telephone number or extension must already be assigned to the person or provided in the request payload.** * The `locationId` \u2026 to the user.",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

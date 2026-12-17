@@ -1,0 +1,57 @@
+{
+ "upstream_commit": "96d492c16560d131dc7250c601b33b412faf02e9",
+ "upstream_date": "2025-07-25T22:03:10Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-07-25 22:03:09 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/96d492c16560d131dc7250c601b33b412faf02e9",
+ "areas": [
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /wholesale/billing/reports",
+     "text": "added the optional property `items/items/category` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /wholesale/billing/reports",
+     "text": "added the optional property `category` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /wholesale/billing/reports/{id}",
+     "text": "added the optional property `category` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `ListReport`",
+     "location": "field `category` description",
+     "kind": "added",
+     "snippet": "The category of the billing report."
+    },
+    {
+     "where": "schema `ReportId`",
+     "location": "field `category` description",
+     "kind": "added",
+     "snippet": "The category of the billing report."
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `category` description",
+     "kind": "added",
+     "snippet": "The category of the billing report."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "upstream_commit": "d90aa6e9fba5970809ee1f82c0557b2657a859eb",
+ "upstream_date": "2026-07-29T12:14:48Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-07-29 12:14:48 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/d90aa6e9fba5970809ee1f82c0557b2657a859eb",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-media-type-added",
+     "endpoint": "GET /meetingClosedCaptions/{closedCaptionId}/download",
+     "text": "added the media type `application/json;charset=UTF-8` for the response with the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-media-type-added",
+     "endpoint": "GET /meetingClosedCaptions/{closedCaptionId}/download",
+     "text": "added the media type `text/plain` for the response with the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-media-type-added",
+     "endpoint": "GET /meetingTranscripts/{transcriptId}/download",
+     "text": "added the media type `application/json;charset=UTF-8` for the response with the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-media-type-added",
+     "endpoint": "GET /meetingTranscripts/{transcriptId}/download",
+     "text": "added the media type `text/plain` for the response with the status `200`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

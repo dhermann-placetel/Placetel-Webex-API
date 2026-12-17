@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "40c7b75c4058d80db2e3f1abae2c3e0299f0b0b9",
+ "upstream_date": "2026-06-01T16:07:09Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-06-01 16:07:09 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/40c7b75c4058d80db2e3f1abae2c3e0299f0b0b9",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`PATCH /identity/scim/{orgId}/v2/Users/{userId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "<br/> **Authorization** OAuth \u2026 Webex Site Admin**<br/> **NOTE**: Once a user's role or managed roles are changed, all tokens associated with that user will be invalidated.**"
+    },
+    {
+     "where": "`PUT /identity/scim/{orgId}/v2/Users/{userId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "<br/> **Authorization** OAuth \u2026 PATCH operation https://developer.webex.com/docs/api/v1/scim2-user/update-a-user-with-patch.**<br/> **NOTE**: Once a user's role or managed roles are changed, all tokens associated with that user will be invalidated.**"
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  }
+ ]
+}

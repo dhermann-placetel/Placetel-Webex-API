@@ -1,0 +1,38 @@
+{
+ "upstream_commit": "a7e11d1295b16f212e50f54ec585a388e9b1977c",
+ "upstream_date": "2026-03-31T15:45:49Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-03-31 15:45:48 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/a7e11d1295b16f212e50f54ec585a388e9b1977c",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /devices/activationCode`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Generate an activation \u2026 desktop, and browser ~~applications.</Callout></div>~~ **applications.</Callout></div><br><div><Callout type=\"warning\">When adding devices to a Webex Calling Professional licensed person or workspace, wait for each API call to finish before starting the next. This prevents race conditions that can cause errors when assigning primary versus secondary device status.</Callout** \u2026",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "where": "`POST /devices`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a phone \u2026 desktop, and browser ~~applications.</Callout></div>~~ **applications.</Callout></div><br><div><Callout type=\"warning\">When adding devices to a Webex Calling Professional licensed person or workspace, wait for each API call to finish before starting the next. This prevents race conditions that can cause errors when assigning primary versus secondary device status.</Callout></div>*** \u2026",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

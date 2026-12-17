@@ -1,0 +1,1220 @@
+{
+ "upstream_commit": "0e04341f1706b348e8d32f2c638dcb4cc2a502fe",
+ "upstream_date": "2026-01-19T07:24:10Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-19 07:24:09 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/0e04341f1706b348e8d32f2c638dcb4cc2a502fe",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /livemonitoring/liveMeetingsByCountry",
+     "summary": "Get Live Meeting metrics categorized by Country"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/executive/alert",
+     "summary": "Get Person Executive Alert Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/executive/alert",
+     "summary": "Modify Person Executive Alert Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/executive/assignedAssistants",
+     "summary": "Get Person Executive Assigned Assistants"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/executive/assignedAssistants",
+     "summary": "Modify Person Executive Assigned Assistants"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/executive/assistant",
+     "summary": "Get Person Executive Assistant Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/executive/assistant",
+     "summary": "Modify Person Executive Assistant Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/executive/availableAssistants",
+     "summary": "Get Person Executive Available Assistants"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/executive/callFiltering",
+     "summary": "Get Person Executive Call Filtering Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/executive/callFiltering",
+     "summary": "Modify Person Executive Call Filtering Settings"
+    },
+    {
+     "endpoint": "POST /telephony/config/people/{personId}/executive/callFiltering/criteria",
+     "summary": "Add Person Executive Call Filtering Criteria"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/{personId}/executive/callFiltering/criteria/{id}",
+     "summary": "Delete Person Executive Call Filtering Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/executive/callFiltering/criteria/{id}",
+     "summary": "Get Person Executive Call Filtering Criteria Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/executive/callFiltering/criteria/{id}",
+     "summary": "Modify Person Executive Call Filtering Criteria Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/executive/screening",
+     "summary": "Get Person Executive Screening Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/executive/screening",
+     "summary": "Modify Person Executive Screening Settings"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /locations",
+     "text": "removed the required property `items/items/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /locations",
+     "text": "removed the required property `items/items/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /locations/{locationId}",
+     "text": "removed the required property `address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /locations/{locationId}",
+     "text": "removed the required property `timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/callRouting/translationPatterns",
+     "text": "removed the required property `translationPatterns/items/location/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/callRouting/translationPatterns",
+     "text": "removed the required property `translationPatterns/items/location/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "the response property `assistants` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "the response property `assistants/items/directNumber` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "the response property `assistants/items/extension` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "the response property `assistants/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "the response property `assistants/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "removed the required property `allowOptInOutEnabled` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "removed the required property `assistants/items/location/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "removed the required property `assistants/items/location/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/availableAssistants",
+     "text": "the response property `assistants` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/availableAssistants",
+     "text": "the response property `assistants/items/firstName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-optional",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/availableAssistants",
+     "text": "the response property `assistants/items/lastName` became optional for the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-became-required",
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/callFiltering",
+     "text": "the request property `criteriaActivation/items/activationEnabled` became required"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-became-required",
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/callFiltering",
+     "text": "the request property `criteriaActivation/items/id` became required"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/executive/callFiltering/criteria",
+     "text": "removed the enum value `LOCATION` of the request property `scheduleLevel`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "added the new `ALTERNATE` enum value to the `callsToNumbers/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "added the new `GROUP` enum value to the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "removed the enum value `LOCATION` of the request property `scheduleLevel`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageCallToExtension",
+     "text": "removed the required property `locations/items/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageCallToExtension",
+     "text": "removed the required property `locations/items/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageDialPlan",
+     "text": "removed the required property `locations/items/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageDialPlan",
+     "text": "removed the required property `locations/items/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usagePstnConnection",
+     "text": "removed the required property `locations/items/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usagePstnConnection",
+     "text": "removed the required property `locations/items/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeLists/{routeListId}",
+     "text": "removed the required property `location/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeLists/{routeListId}",
+     "text": "removed the required property `location/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks",
+     "text": "removed the required property `trunks/items/location/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks",
+     "text": "removed the required property `trunks/items/location/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}",
+     "text": "removed the required property `location/address` from the response with the `200` status (shared schema: `Location`, also at `locationsUsingTrunk/items/address`)"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}",
+     "text": "removed the required property `location/timeZone` from the response with the `200` status (shared schema: `Location`, also at `locationsUsingTrunk/items/timeZone`)"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usageCallToExtension",
+     "text": "removed the required property `locations/items/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usageCallToExtension",
+     "text": "removed the required property `locations/items/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usagePstnConnection",
+     "text": "removed the required property `locations/items/address` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usagePstnConnection",
+     "text": "removed the required property `locations/items/timeZone` from the response with the `200` status"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/executive/callFiltering/criteria",
+     "text": "removed the request property `filterName`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "removed the request property `filterName`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /locations",
+     "text": "removed the optional property `items/items/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /locations",
+     "text": "removed the optional property `items/items/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /locations",
+     "text": "removed the optional property `items/items/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /locations",
+     "text": "removed the optional property `items/items/orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /locations/{locationId}",
+     "text": "removed the optional property `latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /locations/{locationId}",
+     "text": "removed the optional property `longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /locations/{locationId}",
+     "text": "removed the optional property `notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /locations/{locationId}",
+     "text": "removed the optional property `orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/callRouting/translationPatterns",
+     "text": "removed the optional property `translationPatterns/items/location/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/callRouting/translationPatterns",
+     "text": "removed the optional property `translationPatterns/items/location/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/callRouting/translationPatterns",
+     "text": "removed the optional property `translationPatterns/items/location/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/callRouting/translationPatterns",
+     "text": "removed the optional property `translationPatterns/items/location/orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/alert",
+     "text": "the response property `alertingMode` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/alert",
+     "text": "the response property `clidNameMode` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/alert",
+     "text": "the response property `clidPhoneNumberMode` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/alert",
+     "text": "the response property `rolloverWaitTimeInSecs` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "removed the optional property `assistants/items/location/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "removed the optional property `assistants/items/location/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "removed the optional property `assistants/items/location/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assignedAssistants",
+     "text": "removed the optional property `assistants/items/location/orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assistant",
+     "text": "the response property `executives/items/directNumber` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/assistant",
+     "text": "the response property `executives/items/extension` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering",
+     "text": "the response property `criteria/items/activationEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering",
+     "text": "the response property `criteria/items/filterEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering",
+     "text": "the response property `criteria/items/filterName` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering",
+     "text": "the response property `criteria/items/id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering",
+     "text": "the response property `criteria/items/source` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/me/settings/executive/callFiltering/criteria",
+     "text": "added the new `GROUP` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "removed the `LOCATION` enum value from the `scheduleLevel` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "removed the `SECONDARY` enum value from the `callsToNumbers/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "added the new `GROUP` enum value to the request property `scheduleLevel`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageCallToExtension",
+     "text": "removed the optional property `locations/items/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageCallToExtension",
+     "text": "removed the optional property `locations/items/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageCallToExtension",
+     "text": "removed the optional property `locations/items/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageCallToExtension",
+     "text": "removed the optional property `locations/items/orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageDialPlan",
+     "text": "removed the optional property `locations/items/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageDialPlan",
+     "text": "removed the optional property `locations/items/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageDialPlan",
+     "text": "removed the optional property `locations/items/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usageDialPlan",
+     "text": "removed the optional property `locations/items/orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usagePstnConnection",
+     "text": "removed the optional property `locations/items/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usagePstnConnection",
+     "text": "removed the optional property `locations/items/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usagePstnConnection",
+     "text": "removed the optional property `locations/items/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeGroups/{routeGroupId}/usagePstnConnection",
+     "text": "removed the optional property `locations/items/orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeLists/{routeListId}",
+     "text": "removed the optional property `location/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeLists/{routeListId}",
+     "text": "removed the optional property `location/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeLists/{routeListId}",
+     "text": "removed the optional property `location/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/routeLists/{routeListId}",
+     "text": "removed the optional property `location/orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks",
+     "text": "removed the optional property `trunks/items/location/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks",
+     "text": "removed the optional property `trunks/items/location/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks",
+     "text": "removed the optional property `trunks/items/location/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks",
+     "text": "removed the optional property `trunks/items/location/orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}",
+     "text": "removed the optional property `location/latitude` from the response with the `200` status (shared schema: `Location`, also at `locationsUsingTrunk/items/latitude`)"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}",
+     "text": "removed the optional property `location/longitude` from the response with the `200` status (shared schema: `Location`, also at `locationsUsingTrunk/items/longitude`)"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}",
+     "text": "removed the optional property `location/notes` from the response with the `200` status (shared schema: `Location`, also at `locationsUsingTrunk/items/notes`)"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}",
+     "text": "removed the optional property `location/orgId` from the response with the `200` status (shared schema: `Location`, also at `locationsUsingTrunk/items/orgId`)"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usageCallToExtension",
+     "text": "removed the optional property `locations/items/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usageCallToExtension",
+     "text": "removed the optional property `locations/items/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usageCallToExtension",
+     "text": "removed the optional property `locations/items/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usageCallToExtension",
+     "text": "removed the optional property `locations/items/orgId` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usagePstnConnection",
+     "text": "removed the optional property `locations/items/latitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usagePstnConnection",
+     "text": "removed the optional property `locations/items/longitude` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usagePstnConnection",
+     "text": "removed the optional property `locations/items/notes` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/premisePstn/trunks/{trunkId}/usagePstnConnection",
+     "text": "removed the optional property `locations/items/orgId` from the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `Assistant`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **Unicode first** name of the assistant.**Is null if not available or if name is a single '.' or '-'.**"
+    },
+    {
+     "where": "schema `Assistant`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **Unicode last** name of the assistant.**Is null if not available or if name is a single '.' or '-'.**"
+    },
+    {
+     "where": "schema `Assistant`",
+     "location": "field `optInEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`, the assistant ~~can~~ **has** ~~opt~~ **opted** in to **handle calls for** the ~~executive~~ **executive. If `false`, the** assistant ~~pool.~~ **has not opted in.**"
+    },
+    {
+     "where": "schema `AvailableAssistant`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Details of ~~an~~ **person** available**to be assigned as** executive assistant."
+    },
+    {
+     "where": "schema `AvailableAssistant`",
+     "location": "field `directNumber` description",
+     "kind": "changed",
+     "snippet": "Direct number of the ~~assistant.~~ **person.**"
+    },
+    {
+     "where": "schema `AvailableAssistant`",
+     "location": "field `extension` description",
+     "kind": "changed",
+     "snippet": "Extension number of the ~~assistant.~~ **person.**"
+    },
+    {
+     "where": "schema `AvailableAssistant`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "~~First~~ **Unicode first** name of the ~~assistant.~~ **person. Is null if not available or if name is a single '.' or '-'.**"
+    },
+    {
+     "where": "schema `AvailableAssistant`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the ~~assistant.~~ **person.**"
+    },
+    {
+     "where": "schema `AvailableAssistant`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "~~Last~~ **Unicode last** name of the ~~assistant.~~ **person. Is null if not available or if name is a single '.' or '-'.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertGet`",
+     "location": "field `clidNameMode` description",
+     "kind": "changed",
+     "snippet": "**Controls how Caller ID name is displayed on assistant's phone.** * `EXECUTIVE_ORIGINATOR` - \u2026 a custom name."
+    },
+    {
+     "where": "schema `ExecutiveAlertGet`",
+     "location": "field `clidPhoneNumberMode` description",
+     "kind": "changed",
+     "snippet": "**Controls which Caller ID phone number is displayed on assistant's phone.** * `EXECUTIVE` - \u2026 custom phone number."
+    },
+    {
+     "where": "schema `ExecutiveAlertGet`",
+     "location": "field `customCLIDName` description",
+     "kind": "changed",
+     "snippet": "Custom caller ID name to display **when `clidNameMode` is set to `CUSTOM`** (deprecated)."
+    },
+    {
+     "where": "schema `ExecutiveAlertGet`",
+     "location": "field `customCLIDNameInUnicode` description",
+     "kind": "changed",
+     "snippet": "**Unicode** Custom caller ID name ~~in~~ **to** ~~Unicode~~ **display** ~~format.~~ **when `clidNameMode` is set to `CUSTOM`.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertGet`",
+     "location": "field `customCLIDPhoneNumber` description",
+     "kind": "changed",
+     "snippet": "Custom caller ID phone number to ~~display.~~ **display on assistant's phone when `clidPhoneNumberMode` is set to `CUSTOM`.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertGet`",
+     "location": "field `nextAssistantNumberOfRings` description",
+     "kind": "changed",
+     "snippet": "Number of rings \u2026 next assistant when ~~in~~ **`alertingMode`** ~~sequential~~ **is** ~~mode.~~ **`SEQUENTIAL`.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertGet`",
+     "location": "field `rolloverAction` description",
+     "kind": "changed",
+     "snippet": "Specifies what happens when rollover is ~~triggered:~~ **triggered. * `VOICE_MESSAGING`** - ~~VOICE_MESSAGING:~~ **The** ~~Send to Voicemail\u2014A voicemail~~ **call** is sent to the ~~executive.~~ **executive's voicemail. * `FORWARD`** - ~~FORWARD:~~ **The** ~~Forward\u2014Calls~~ **call** ~~are~~ **is** forwarded to ~~a~~ **the** specified ~~number.~~ **destination (`rolloverForwardToPhoneNumber`). * `NO** \u2026"
+    },
+    {
+     "where": "schema `ExecutiveAlertGet`",
+     "location": "field `rolloverForwardToPhoneNumber` description",
+     "kind": "changed",
+     "snippet": "Phone number to \u2026 is set to ~~FORWARD.~~ **`FORWARD`.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertGet`",
+     "location": "field `rolloverWaitTimeInSecs` description",
+     "kind": "changed",
+     "snippet": "Time in seconds \u2026 applying the rollover ~~action.~~ **action when `rolloverEnabled` is `true`.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertPut`",
+     "location": "field `clidNameMode` description",
+     "kind": "changed",
+     "snippet": "**Controls how Caller ID name is displayed on assistant's phone.** * `EXECUTIVE_ORIGINATOR` - \u2026 a custom name."
+    },
+    {
+     "where": "schema `ExecutiveAlertPut`",
+     "location": "field `clidPhoneNumberMode` description",
+     "kind": "changed",
+     "snippet": "**Controls which Caller ID phone number is displayed on assistant's phone.** * `EXECUTIVE` - \u2026 custom phone number."
+    },
+    {
+     "where": "schema `ExecutiveAlertPut`",
+     "location": "field `customCLIDName` description",
+     "kind": "changed",
+     "snippet": "Custom caller ID name to display ~~(marked~~ **when** ~~for~~ **`clidNameMode`** ~~deprecation~~ **is** ~~in~~ **set** ~~CALL-27214).~~ **to `CUSTOM` (deprecated).**"
+    },
+    {
+     "where": "schema `ExecutiveAlertPut`",
+     "location": "field `customCLIDNameInUnicode` description",
+     "kind": "changed",
+     "snippet": "**Unicode** Custom caller ID name ~~in~~ **to** ~~Unicode~~ **display** ~~format.~~ **when `clidNameMode` is set to `CUSTOM`.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertPut`",
+     "location": "field `customCLIDPhoneNumber` description",
+     "kind": "changed",
+     "snippet": "Custom caller ID phone number to ~~display.~~ **display on assistant's phone when `clidPhoneNumberMode` is set to `CUSTOM`.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertPut`",
+     "location": "field `nextAssistantNumberOfRings` description",
+     "kind": "changed",
+     "snippet": "Number of rings \u2026 next assistant when ~~in~~ **`alertingMode`** ~~sequential~~ **is** ~~mode.~~ **`SEQUENTIAL`.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertPut`",
+     "location": "field `rolloverAction` description",
+     "kind": "changed",
+     "snippet": "Specifies what happens when rollover is ~~triggered:~~ **triggered. * `VOICE_MESSAGING`** - ~~VOICE_MESSAGING:~~ **The** ~~Send to Voicemail\u2014A voicemail~~ **call** is sent to the ~~executive.~~ **executive's voicemail. * `FORWARD`** - ~~FORWARD:~~ **The** ~~Forward\u2014Calls~~ **call** ~~are~~ **is** forwarded to ~~a~~ **the** specified ~~number.~~ **destination (`rolloverForwardToPhoneNumber`). * `NO** \u2026"
+    },
+    {
+     "where": "schema `ExecutiveAlertPut`",
+     "location": "field `rolloverForwardToPhoneNumber` description",
+     "kind": "changed",
+     "snippet": "Phone number to \u2026 is set to ~~FORWARD.~~ **`FORWARD`.**"
+    },
+    {
+     "where": "schema `ExecutiveAlertPut`",
+     "location": "field `rolloverWaitTimeInSecs` description",
+     "kind": "changed",
+     "snippet": "Time in seconds \u2026 applying the rollover ~~action.~~ **action when `rolloverEnabled` is `true`.**"
+    },
+    {
+     "where": "schema `ExecutiveAssignedAssistantsGet`",
+     "location": "field `allowOptInOutEnabled` description",
+     "kind": "removed",
+     "snippet": "If `true`, the user can opt in or out of the executive assistant pool."
+    },
+    {
+     "where": "schema `ExecutiveAssistantSettingsGet`",
+     "location": "field `executives` description",
+     "kind": "changed",
+     "snippet": "List of **executives for whom person is** assigned ~~executives.~~ **as assistant.**"
+    },
+    {
+     "where": "schema `ExecutiveAssistantSettingsGet`",
+     "location": "field `forwardFilteredCallsEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`,~~the executive assistant forwards~~ filtered calls to ~~the~~ **assistant** ~~forward~~ **are forwarded** to ~~phone~~ **the** ~~number.~~ **`forwardToPhoneNumber`.**"
+    },
+    {
+     "where": "schema `ExecutiveAssistantSettingsGet`",
+     "location": "field `forwardToPhoneNumber` description",
+     "kind": "changed",
+     "snippet": "Phone number to forward calls ~~to.~~ **to when `forwardFilteredCallsEnabled` is set to `true`.**"
+    },
+    {
+     "where": "schema `ExecutiveAssistantSettingsPut`",
+     "location": "field `forwardFilteredCallsEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`,~~the executive assistant forwards~~ filtered calls to ~~the~~ **assistant** ~~forward~~ **are forwarded** to ~~phone~~ **the** ~~number.~~ **`forwardToPhoneNumber`.**"
+    },
+    {
+     "where": "schema `ExecutiveAvailableAssistantsGet`",
+     "location": "description",
+     "kind": "removed",
+     "snippet": "Response object for the list of available executive assistants."
+    },
+    {
+     "where": "schema `ExecutiveAvailableAssistantsGet`",
+     "location": "field `assistants` description",
+     "kind": "changed",
+     "snippet": "List of ~~assigned~~ **people available for assignment as** executive assistants."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Executive call filtering \u2026 settings response object ~~containing~~ **that contains the** schedule, phone numbers, and routing configuration."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `callsToNumbers` description",
+     "kind": "changed",
+     "snippet": "List of ~~phone~~ **numbers for the executive that will match the criteria when called. This may include the executive\u2019s primary number and/or extension, as well as secondary (alternate)** numbers ~~to~~ **(and** ~~route~~ **associated** ~~calls~~ **extensions).** ~~to~~ **If the list is empty, any number or extension for the executive matches the criteria** when ~~this~~ **called.** ~~criteria~~ \u2026"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `callsToNumbers[]` description",
+     "kind": "changed",
+     "snippet": "~~Phone~~ **Executive phone** number ~~routing~~ **that** ~~configuration~~ **will** ~~for~~ **match** ~~matched~~ **the** ~~calls.~~ **criteria when called.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `callsToNumbers[].phoneNumber` description",
+     "kind": "changed",
+     "snippet": "The phone number **assigned** to ~~call.~~ **the executive that will be used to match criteria.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `callsToNumbers[].type` description",
+     "kind": "changed",
+     "snippet": "* `PRIMARY` - ~~Primary~~ **Number** ~~number~~ **is assigned as primary** to ~~call.~~ **executive.** * ~~`SECONDARY`~~ **`ALTERNATE`** - ~~Secondary~~ **Number** ~~number~~ **is assigned as alternate (secondary)** to ~~call,~~ **the** ~~if available.~~ **executive.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `filterEnabled` description",
+     "kind": "changed",
+     "snippet": "Controls the action \u2026 calls are filtered ~~(blocked).~~ **and will alert the executive's assistants.** When `false`, matching calls are ~~allowed~~ **not** ~~through~~ **filtered** and**will not alert the executive's assistants. Criteria with `filterEnabled` as `false`** take precedence over other filtering ~~criteria,~~ **criteria** ~~creating~~ **with `filterEnabled` as `true`, allowing** except \u2026"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `phoneNumbers` description",
+     "kind": "changed",
+     "snippet": "~~List~~ **The list** of phone numbers \u2026 filtering criteria applies ~~to.~~ **to, when `callsFrom` is set to `SELECT_PHONE_NUMBERS`.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `phoneNumbers[]` description",
+     "kind": "changed",
+     "snippet": "Phone number that the criteria applies ~~to.~~ **to based on `callsFrom` selection.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule ~~applies~~ **level** ~~to~~ **that** ~~the~~ **specifies** ~~individual~~ **that** ~~user.~~ **criteria is of People level.** * ~~`LOCATION`~~ **`GROUP`** - The schedule ~~applies~~ **level** ~~at~~ **that** ~~the~~ **specifies** ~~account~~ **that** ~~level,~~ **criteria** ~~potentially~~ **is** ~~affecting~~ **of** ~~multiple~~ **Group** ~~users.~~ **(Location) level.*** \u2026"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaGet`",
+     "location": "field `scheduleType` description",
+     "kind": "changed",
+     "snippet": "*** `businessHours` - The schedule type that specifies the business or working hours during the day.** * `holidays` - The schedule ~~is~~ **type** ~~based~~ **that** ~~on~~ **specifies** ~~specific~~ **the** ~~times.~~ **day** ~~*~~ **when** ~~`businessHours`~~ **your** ~~- The schedule~~ **organization** is ~~based~~ **not** ~~on a duration of time.~~ **open.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `callsToNumbers` description",
+     "kind": "changed",
+     "snippet": "List of ~~phone~~ **numbers for the executive that will match the criteria when called. This may include the executive\u2019s primary number and/or extension, as well as secondary (alternate)** numbers ~~to~~ **(and** ~~route~~ **associated** ~~calls~~ **extensions).** ~~to~~ **If the list is empty, any number or extension for the executive matches the criteria** when ~~this~~ **called.** ~~criteria~~ \u2026"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `callsToNumbers[]` description",
+     "kind": "changed",
+     "snippet": "~~Phone~~ **Executive phone** number ~~routing~~ **that** ~~configuration~~ **will** ~~for~~ **match** ~~matched~~ **the** ~~calls.~~ **criteria when called.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `callsToNumbers[].phoneNumber` description",
+     "kind": "changed",
+     "snippet": "The phone number **assigned** to ~~call.~~ **the executive that will be used to match criteria.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `callsToNumbers[].type` description",
+     "kind": "changed",
+     "snippet": "* `PRIMARY` - ~~Primary~~ **Number** ~~number~~ **is assigned as primary** to ~~call.~~ **executive.** * `ALTERNATE` - ~~Alternate~~ **Number** ~~number~~ **is assigned as alternate (secondary)** to ~~call,~~ **the** ~~if available.~~ **executive.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `filterEnabled` description",
+     "kind": "changed",
+     "snippet": "Controls the action \u2026 calls are filtered ~~(blocked).~~ **and will alert the executive's assistants.** When `false`, matching calls are ~~allowed~~ **not** ~~through~~ **filtered** and**will not alert the executive's assistants. Criteria with `filterEnabled` as `false`** take precedence over other filtering ~~criteria,~~ **criteria** ~~creating~~ **with `filterEnabled` as `true`, allowing** except \u2026"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `filterName` description",
+     "kind": "removed",
+     "snippet": "Name of the criteria."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `phoneNumbers` description",
+     "kind": "changed",
+     "snippet": "~~List~~ **The list** of phone numbers ~~to update for~~ **that** this filtering ~~criteria.~~ **criteria applies to, when `callsFrom` is set to `SELECT_PHONE_NUMBERS`.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `phoneNumbers[]` description",
+     "kind": "changed",
+     "snippet": "Phone number that the criteria applies ~~to.~~ **to based on `callsFrom` selection.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "* `PEOPLE` - The schedule ~~applies~~ **level** ~~to~~ **that** ~~the~~ **specifies** ~~individual~~ **that** ~~user.~~ **criteria is of People level.** * ~~`LOCATION`~~ **`GROUP`** - The schedule ~~applies~~ **level** ~~at~~ **that** ~~the~~ **specifies** ~~group~~ **that** ~~level,~~ **criteria** ~~affecting~~ **is** ~~multiple~~ **of** ~~users.~~ **Group (Location) level.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringCriteriaPatch`",
+     "location": "field `scheduleType` description",
+     "kind": "changed",
+     "snippet": "*** `businessHours` - The schedule type that specifies the business or working hours during the day.** * `holidays` - The schedule ~~is~~ **type** ~~based~~ **that** ~~on~~ **specifies** ~~holidays.~~ **the** ~~*~~ **day** ~~`businessHours`~~ **when** ~~-~~ **your** ~~The schedule~~ **organization** is ~~based~~ **not** ~~on specific times.~~ **open.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringGet`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Executive call filtering settings response object ~~containing~~ **that contains the** filter configuration and criteria."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringGet`",
+     "location": "field `criteria` description",
+     "kind": "changed",
+     "snippet": "~~List~~ **The list** of call filtering \u2026 executive call filtering."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringGet`",
+     "location": "field `criteria[]` description",
+     "kind": "changed",
+     "snippet": "~~Individual~~ **The configuration for an individual** call filtering ~~criteria configuration.~~ **criterion.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringGet`",
+     "location": "field `criteria[].filterEnabled` description",
+     "kind": "changed",
+     "snippet": "Controls the action \u2026 calls are filtered ~~(blocked).~~ **and will alert the executive's assistants.** When `false`, matching calls are ~~allowed~~ **not** ~~through~~ **filtered** and**will not alert the executive's assistants. Criteria with `filterEnabled` as `false`** take precedence over other filtering ~~criteria,~~ **criteria** ~~creating~~ **with `filterEnabled` as `true`, allowing** except \u2026"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringGet`",
+     "location": "field `enabled` description",
+     "kind": "changed",
+     "snippet": "Indicates ~~if~~ **whether** executive call filtering is enabled."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringGet`",
+     "location": "field `filterType` description",
+     "kind": "changed",
+     "snippet": "* `CUSTOM_CALL_FILTERS` - \u2026 option to ensure**that** only specific calls \u2026 to send all ~~the~~ internal calls to \u2026 to send all ~~the~~ external calls to the executive assistant."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringPatch`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Executive call filtering \u2026 object for updating **the** filter configuration and criteria activation."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringPatch`",
+     "location": "field `criteriaActivation` description",
+     "kind": "changed",
+     "snippet": "~~List~~ **The list** of criteria activation \u2026 executive call filtering."
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringPatch`",
+     "location": "field `criteriaActivation[]` description",
+     "kind": "changed",
+     "snippet": "~~Individual criteria~~ **The** activation ~~configuration.~~ **configuration for an individual filter criterion.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringPatch`",
+     "location": "field `enabled` description",
+     "kind": "changed",
+     "snippet": "Set**to `true`** to enable ~~or disable~~ executive call ~~filtering.~~ **filtering or `false` to disable it.**"
+    },
+    {
+     "where": "schema `ExecutiveCallFilteringPatch`",
+     "location": "field `filterType` description",
+     "kind": "changed",
+     "snippet": "* `CUSTOM_CALL_FILTERS` - \u2026 option to ensure**that** only specific calls \u2026 to send all ~~the~~ internal calls to \u2026 to send all ~~the~~ external calls to the executive assistant."
+    },
+    {
+     "where": "schema `ExecutivePut`",
+     "location": "field `optInEnabled` description",
+     "kind": "changed",
+     "snippet": "If `true`, the ~~executive~~ assistant ~~can~~ **has** ~~opt~~ **opted** in to **handle calls for** the ~~executive assistant pool.~~ **executive.**"
+    },
+    {
+     "where": "schema `Location`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "Details of the location for the assigned assistant."
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `address` description",
+     "kind": "removed",
+     "snippet": "The address of the location."
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `address.address1` description",
+     "kind": "removed",
+     "snippet": "Address 1"
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `address.address2` description",
+     "kind": "removed",
+     "snippet": "Address 2"
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `address.city` description",
+     "kind": "removed",
+     "snippet": "City"
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `address.country` description",
+     "kind": "removed",
+     "snippet": "ISO-3166 2-Letter Country Code."
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `address.postalCode` description",
+     "kind": "removed",
+     "snippet": "ZIP/Postal Code"
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `address.state` description",
+     "kind": "removed",
+     "snippet": "State code"
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "~~A unique~~ **Unique** identifier ~~for~~ **of** the location."
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `latitude` description",
+     "kind": "removed",
+     "snippet": "Latitude"
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `longitude` description",
+     "kind": "removed",
+     "snippet": "Longitude"
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `name` description",
+     "kind": "changed",
+     "snippet": "~~The name~~ **Name** of the location."
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `notes` description",
+     "kind": "removed",
+     "snippet": "Notes"
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `orgId` description",
+     "kind": "removed",
+     "snippet": "The ID of the organization to which this location belongs."
+    },
+    {
+     "where": "schema `Location`",
+     "location": "field `timeZone` description",
+     "kind": "removed",
+     "snippet": "Time zone associated with this location."
+    },
+    {
+     "where": "schema `ResponseId`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Standard response~~ **Response** object ~~containing~~ **that** ~~a~~ **contains the** unique identifier for \u2026 created or updated ~~resource.~~ **criteria.**"
+    },
+    {
+     "where": "schema `ResponseId`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "~~Unique~~ **The unique** identifier for the ~~resource.~~ **criteria.**"
+    }
+   ],
+   "descriptions_total": 83,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

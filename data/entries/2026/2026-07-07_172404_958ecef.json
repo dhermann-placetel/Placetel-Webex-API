@@ -1,0 +1,38 @@
+{
+ "upstream_commit": "958eceff17e50bb6e80bf72bc3f5a62541e208bf",
+ "upstream_date": "2026-07-07T17:24:04Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-07-07 17:24:04 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/958eceff17e50bb6e80bf72bc3f5a62541e208bf",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `AddManagedBy`",
+     "location": "field `roles` description",
+     "kind": "changed",
+     "snippet": "The roles assigned to the admin.**For initial release both External Admin and Partner Admin will only support one set of roles: `id_full_admin + atlas-portal.partner.provision_admin`.**"
+    },
+    {
+     "where": "schema `DeleteManagedBy`",
+     "location": "field `roles` description",
+     "kind": "changed",
+     "snippet": "The roles assigned to the admin.**For initial release both External Admin and Partner Admin will only support one set of roles: `id_full_admin + atlas-portal.partner.provision_admin`.**"
+    },
+    {
+     "where": "schema `ManagedBy`",
+     "location": "field `roles` description",
+     "kind": "changed",
+     "snippet": "The roles assigned \u2026 the customer group.**For initial release both External Admin and Partner Admin will only support one set of roles: `id_full_admin + atlas-portal.partner.provision_admin`.**"
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-admin.json"
+  }
+ ]
+}

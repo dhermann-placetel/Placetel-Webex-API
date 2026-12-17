@@ -1,0 +1,782 @@
+{
+ "upstream_commit": "ad8f0e63581d5996d28d036018321ac37f2baa84",
+ "upstream_date": "2026-06-04T06:54:24Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-06-04 06:54:23 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/ad8f0e63581d5996d28d036018321ac37f2baa84",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/callRecording/announcements",
+     "summary": "Get Organization Call Recording Announcement Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/callRecording/announcements",
+     "summary": "Update Organization Call Recording Announcement Settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/announcements",
+     "summary": "Get Location Call Recording Announcement Settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/announcements",
+     "summary": "Update Location Call Recording Announcement Settings"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/callRecording/regions",
+     "text": "the `regions/items/defaultEnabled` response's property `type` changed from `string` to `boolean` for status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "PUT /telephony/config/callRecording/vendor",
+     "text": "added `#/components/schemas/FailureBehavior` to the `failureBehavior` request property `allOf` list"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendors",
+     "text": "removed the required property `vendors/items` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "removed the required property `items/items/counts/failed` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "removed the required property `items/items/counts/moved` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "removed the required property `items/items/counts/pending` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "removed the required property `items/items/counts/skipped` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "removed the required property `items/items/counts/totalMoves` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "removed the required property `counts/failed` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "removed the required property `counts/moved` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "removed the required property `counts/pending` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "removed the required property `counts/skipped` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "response-required-property-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "removed the required property `counts/totalMoves` from the response with the `200` status"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/vendor",
+     "text": "added `#/components/schemas/FailureBehavior` to the `failureBehavior` request property `allOf` list"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/callRecording/vendor",
+     "text": "removed the enum value `END_CALL_WITH_ANNOUNCEMENT` of the request property `failureBehavior`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/callRecording/vendor",
+     "text": "removed the enum value `PROCEED_CALL_WITH_ANNOUNCEMENT` of the request property `failureBehavior`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/callRecording/vendor",
+     "text": "removed the enum value `PROCEED_WITH_CALL_NO_ANNOUNCEMENT` of the request property `failureBehavior`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "the `members/items/licenseType` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "the `members/items/type` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/callRecording/vendors",
+     "text": "the `failureBehavior` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/callRecording/vendors",
+     "text": "the `vendors` response's property `type` changed from `object` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "the `items/items/counts` response's property `type` changed from `object` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "the `items/items/latestExecutionStatus` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "the `counts` response's property `type` changed from `object` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "the `latestExecutionStatus` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/vendor",
+     "text": "removed the enum value `END_CALL_WITH_ANNOUNCEMENT` of the request property `failureBehavior`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/vendor",
+     "text": "removed the enum value `PROCEED_CALL_WITH_ANNOUNCEMENT` of the request property `failureBehavior`"
+    },
+    {
+     "level": "warning",
+     "id": "request-property-enum-value-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/vendor",
+     "text": "removed the enum value `PROCEED_WITH_CALL_NO_ANNOUNCEMENT` of the request property `failureBehavior`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "the `members/items/licenseType` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "the `members/items/type` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "the `failureBehavior` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-type-changed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "the `orgFailureBehavior` response's property `type` changed from `string` to `any` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/callRecording",
+     "text": "API operation id `Get Call Recording Settings` removed and replaced with `getCallRecordingSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/callRecording",
+     "text": "API operation id `Update Call Recording Settings` removed and replaced with `updateCallRecordingSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/callRecording/complianceAnnouncement",
+     "text": "API operation id `Get details for the organization Compliance Announcement Setting` removed and replaced with `getDetailsForTheOrganizationComplianceAnnouncementSetting`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/callRecording/complianceAnnouncement",
+     "text": "added the required property `audioAnnouncementFile` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/callRecording/complianceAnnouncement",
+     "text": "added the required property `useCustomAnnouncementEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/callRecording/complianceAnnouncement",
+     "text": "API operation id `Update the organization Compliance Announcement` removed and replaced with `updateTheOrganizationComplianceAnnouncement`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/callRecording/complianceAnnouncement",
+     "text": "added the new optional request property `audioAnnouncementFileId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/callRecording/complianceAnnouncement",
+     "text": "added the new optional request property `useCustomAnnouncementEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/callRecording/regions",
+     "text": "API operation id `Get Call Recording Regions` removed and replaced with `getCallRecordingRegions`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/callRecording/vendor",
+     "text": "API operation id `Set Organization Call Recording Vendor` removed and replaced with `setOrganizationCallRecordingVendor`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-type-generalized",
+     "endpoint": "PUT /telephony/config/callRecording/vendor",
+     "text": "the `failureBehavior` request property `type` was widened from `string` to `any`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "API operation id `Get Call Recording Vendor Users` removed and replaced with `getCallRecordingVendorUsers`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "added `#/components/schemas/MemberType` to the `members/items/type` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "added `#/components/schemas/UserLicenseType` to the `members/items/licenseType` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "removed the `BASIC_USER` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "removed the `PEOPLE` enum value from the `members/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "removed the `PLACE` enum value from the `members/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "removed the `PROFESSIONAL_USER` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "removed the `PROFESSIONAL_WORKSPACE` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "removed the `VIRTUAL_PROFILE` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendorUsers",
+     "text": "removed the `WORKSPACE` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendors",
+     "text": "API operation id `Get Organization Call Recording Vendors` removed and replaced with `getOrganizationCallRecordingVendors`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/callRecording/vendors",
+     "text": "added `#/components/schemas/CallRecordingVendors` to the `vendors` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/callRecording/vendors",
+     "text": "added `#/components/schemas/FailureBehavior` to the `failureBehavior` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendors",
+     "text": "removed the `END_CALL_WITH_ANNOUNCEMENT` enum value from the `failureBehavior` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendors",
+     "text": "removed the `PROCEED_CALL_WITH_ANNOUNCEMENT` enum value from the `failureBehavior` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendors",
+     "text": "removed the `PROCEED_WITH_CALL_NO_ANNOUNCEMENT` enum value from the `failureBehavior` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/callRecording/vendors/{vendorId}/termsOfService",
+     "text": "API operation id `Get Call Recording Terms Of Service Settings` removed and replaced with `getCallRecordingTermsOfServiceSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/callRecording/vendors/{vendorId}/termsOfService",
+     "text": "API operation id `Update Call Recording Terms Of Service Settings` removed and replaced with `updateCallRecordingTermsOfServiceSettings`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "API operation id `List Call Recording Jobs` removed and replaced with `listCallRecordingJobs`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "added `#/components/schemas/CountObject` to the `items/items/counts` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "added `#/components/schemas/LatestExecutionStatus` to the `items/items/latestExecutionStatus` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "removed the `COMPLETED` enum value from the `items/items/latestExecutionStatus` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "removed the `FAILED` enum value from the `items/items/latestExecutionStatus` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "removed the `STARTED` enum value from the `items/items/latestExecutionStatus` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording",
+     "text": "removed the `STARTING` enum value from the `items/items/latestExecutionStatus` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "API operation id `Get the Job Status of a Call Recording Job` removed and replaced with `getTheJobStatusOfACallRecordingJob`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "added `#/components/schemas/CountObject` to the `counts` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "added `#/components/schemas/LatestExecutionStatus` to the `latestExecutionStatus` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "removed the `COMPLETED` enum value from the `latestExecutionStatus` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "removed the `FAILED` enum value from the `latestExecutionStatus` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "removed the `STARTED` enum value from the `latestExecutionStatus` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}",
+     "text": "removed the `STARTING` enum value from the `latestExecutionStatus` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/jobs/callRecording/{jobId}/errors",
+     "text": "API operation id `Get Job Errors for a Call Recording Job` removed and replaced with `getJobErrorsForACallRecordingJob`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement",
+     "text": "API operation id `Get details for the Location Compliance Announcement Setting` removed and replaced with `getDetailsOfCallRecordingComplianceAnnouncementForTheLocation`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement",
+     "text": "added the required property `customComplianceAnnouncement` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement",
+     "text": "added the required property `useOrgLevelAnnouncementEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement",
+     "text": "API operation id `Update the Location Compliance Announcement` removed and replaced with `updateCallRecordingComplianceAnnouncementForTheLocation`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement",
+     "text": "added the new optional request property `customComplianceAnnouncement`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/complianceAnnouncement",
+     "text": "added the new optional request property `useOrgLevelAnnouncementEnabled`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/vendor",
+     "text": "API operation id `Set Call Recording Vendor for a Location` removed and replaced with `setCallRecordingVendorForALocation`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-type-generalized",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callRecording/vendor",
+     "text": "the `failureBehavior` request property `type` was widened from `string` to `any`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "API operation id `Get Call Recording Vendor Users for a Location` removed and replaced with `getCallRecordingVendorUsersForALocation`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "added `#/components/schemas/MemberType` to the `members/items/type` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "added `#/components/schemas/UserLicenseType` to the `members/items/licenseType` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "removed the `BASIC_USER` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "removed the `PEOPLE` enum value from the `members/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "removed the `PLACE` enum value from the `members/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "removed the `PROFESSIONAL_USER` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "removed the `PROFESSIONAL_WORKSPACE` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "removed the `VIRTUAL_PROFILE` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendorUsers",
+     "text": "removed the `WORKSPACE` enum value from the `members/items/licenseType` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "API operation id `Get Location Call Recording Vendors` removed and replaced with `getLocationCallRecordingVendors`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "added `#/components/schemas/FailureBehavior` to the `failureBehavior` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "added `#/components/schemas/FailureBehavior` to the `orgFailureBehavior` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "removed the `END_CALL_WITH_ANNOUNCEMENT` enum value from the `failureBehavior` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "removed the `END_CALL_WITH_ANNOUNCEMENT` enum value from the `orgFailureBehavior` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "removed the `PROCEED_CALL_WITH_ANNOUNCEMENT` enum value from the `failureBehavior` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "removed the `PROCEED_CALL_WITH_ANNOUNCEMENT` enum value from the `orgFailureBehavior` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "removed the `PROCEED_WITH_CALL_NO_ANNOUNCEMENT` enum value from the `failureBehavior` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-enum-value-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/callRecording/vendors",
+     "text": "removed the `PROCEED_WITH_CALL_NO_ANNOUNCEMENT` enum value from the `orgFailureBehavior` response property for the response status `200`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `GetComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement` description",
+     "kind": "added",
+     "snippet": "Custom compliance announcement settings."
+    },
+    {
+     "where": "schema `GetComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement.audioAnnouncementFile.fileName` description",
+     "kind": "added",
+     "snippet": "The original file name of the uploaded custom audio announcement."
+    },
+    {
+     "where": "schema `GetComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement.audioAnnouncementFile.id` description",
+     "kind": "added",
+     "snippet": "Unique identifier for the custom audio announcement file."
+    },
+    {
+     "where": "schema `GetComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement.audioAnnouncementFile.isTextToSpeech` description",
+     "kind": "added",
+     "snippet": "Indicates if the announcement is created by TTS."
+    },
+    {
+     "where": "schema `GetComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement.audioAnnouncementFile.level` description",
+     "kind": "added",
+     "snippet": "Announcement audio file level."
+    },
+    {
+     "where": "schema `GetComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement.audioAnnouncementFile.mediaFileType` description",
+     "kind": "added",
+     "snippet": "Type of the announcement file. Type is an enum with supported values WAV"
+    },
+    {
+     "where": "schema `GetComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement.type` description",
+     "kind": "added",
+     "snippet": "Type of compliance announcement to be played. Type is an enum with supported values CUSTOM | DEFAULT. CUSTOM is used to play a custom announcement file. DEFAULT is used to play the default system announcement file."
+    },
+    {
+     "where": "schema `GetComplianceAnnouncementObject`",
+     "location": "field `useOrgLevelAnnouncementEnabled` description",
+     "kind": "added",
+     "snippet": "Flag to indicate whether to use the organization level custom compliance announcement. If this flag is set to true, takes the organization's announcement setting. If this flag is set to false, takes the location's custom announcement."
+    },
+    {
+     "where": "schema `GetOrgComplianceAnnouncementObject`",
+     "location": "field `audioAnnouncementFile` description",
+     "kind": "added",
+     "snippet": "The custom audio announcement file to be played."
+    },
+    {
+     "where": "schema `GetOrgComplianceAnnouncementObject`",
+     "location": "field `audioAnnouncementFile.fileName` description",
+     "kind": "added",
+     "snippet": "The original file name of the uploaded custom audio announcement."
+    },
+    {
+     "where": "schema `GetOrgComplianceAnnouncementObject`",
+     "location": "field `audioAnnouncementFile.id` description",
+     "kind": "added",
+     "snippet": "Unique identifier for the custom audio announcement file."
+    },
+    {
+     "where": "schema `GetOrgComplianceAnnouncementObject`",
+     "location": "field `audioAnnouncementFile.isTextToSpeech` description",
+     "kind": "added",
+     "snippet": "Indicates if the announcement is created by TTS."
+    },
+    {
+     "where": "schema `GetOrgComplianceAnnouncementObject`",
+     "location": "field `audioAnnouncementFile.level` description",
+     "kind": "added",
+     "snippet": "Announcement audio file level."
+    },
+    {
+     "where": "schema `GetOrgComplianceAnnouncementObject`",
+     "location": "field `audioAnnouncementFile.mediaFileType` description",
+     "kind": "added",
+     "snippet": "Type of the announcement file. Type is an enum with supported values WAV"
+    },
+    {
+     "where": "schema `GetOrgComplianceAnnouncementObject`",
+     "location": "field `useCustomAnnouncementEnabled` description",
+     "kind": "added",
+     "snippet": "Flag to indicate whether to use the custom compliance announcement. If true it uses the organization's custom compliance announcement file, and if false default compliance announcement used."
+    },
+    {
+     "where": "schema `ModifyComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement` description",
+     "kind": "added",
+     "snippet": "Custom compliance announcement settings."
+    },
+    {
+     "where": "schema `ModifyComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement.audioAnnouncementFileId` description",
+     "kind": "added",
+     "snippet": "Unique identifier for the custom audio announcement file."
+    },
+    {
+     "where": "schema `ModifyComplianceAnnouncementObject`",
+     "location": "field `customComplianceAnnouncement.type` description",
+     "kind": "added",
+     "snippet": "Type of compliance announcement to be played. Type is an enum with supported values CUSTOM | DEFAULT. CUSTOM is used to play a custom announcement file. DEFAULT is used to play the default system announcement file."
+    },
+    {
+     "where": "schema `ModifyComplianceAnnouncementObject`",
+     "location": "field `useOrgLevelAnnouncementEnabled` description",
+     "kind": "added",
+     "snippet": "Flag to indicate whether to use the organization level custom compliance announcement. If this flag is set to true, takes the organization's announcement setting. If this flag is set to false, takes the location's custom announcement."
+    },
+    {
+     "where": "schema `ModifyOrgComplianceAnnouncementObject`",
+     "location": "field `audioAnnouncementFileId` description",
+     "kind": "added",
+     "snippet": "Unique identifier for the custom audio announcement file."
+    },
+    {
+     "where": "schema `ModifyOrgComplianceAnnouncementObject`",
+     "location": "field `useCustomAnnouncementEnabled` description",
+     "kind": "added",
+     "snippet": "Flag to indicate whether to use the custom compliance announcement. If true it uses the organization's custom compliance announcement file, and if false default compliance announcement used."
+    }
+   ],
+   "descriptions_total": 21,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "upstream_commit": "155ab9fcb0a712121a197d93b8327df024c8b8a0",
+ "upstream_date": "2026-04-24T06:42:47Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-24 06:42:47 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/155ab9fcb0a712121a197d93b8327df024c8b8a0",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/bargeIn",
+     "text": "added the new optional request property `singleNumberReachPhoneNumber`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/dial",
+     "text": "added the new optional request property `singleNumberReachPhoneNumber`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/members/{memberId}/dial",
+     "text": "added the new optional request property `singleNumberReachPhoneNumber`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/pickup",
+     "text": "added the new optional request property `singleNumberReachPhoneNumber`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/retrieve",
+     "text": "added the new optional request property `singleNumberReachPhoneNumber`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/calls/bargeIn`",
+     "location": "request body \u203a field `endpointId` description",
+     "kind": "changed",
+     "snippet": "The ID of \u2026 Answer Endpoint API](/docs/api/v1/user-call-settings-2-2/get-preferred-answer-endpoint).**Mutually exclusive with `singleNumberReachPhoneNumber`.**"
+    },
+    {
+     "where": "`POST /telephony/calls/bargeIn`",
+     "location": "request body \u203a field `singleNumberReachPhoneNumber` description",
+     "kind": "added",
+     "snippet": "The Single Number Reach phone number to use for the barge-in. Mutually exclusive with `endpointId`."
+    },
+    {
+     "where": "`POST /telephony/calls/dial`",
+     "location": "request body \u203a field `endpointId` description",
+     "kind": "changed",
+     "snippet": "The ID of \u2026 Answer Endpoint API](/docs/api/v1/user-call-settings-2-2/get-preferred-answer-endpoint).**Mutually exclusive with `singleNumberReachPhoneNumber`.**"
+    },
+    {
+     "where": "`POST /telephony/calls/dial`",
+     "location": "request body \u203a field `singleNumberReachPhoneNumber` description",
+     "kind": "added",
+     "snippet": "The Single Number Reach phone number to use for the call. Mutually exclusive with `endpointId`."
+    },
+    {
+     "where": "`POST /telephony/calls/members/{memberId}/dial`",
+     "location": "request body \u203a field `endpointId` description",
+     "kind": "changed",
+     "snippet": "The ID of \u2026 Answer Endpoint API](/docs/api/v1/user-call-settings-2-2/get-preferred-answer-endpoint).**Mutually exclusive with `singleNumberReachPhoneNumber`.**"
+    },
+    {
+     "where": "`POST /telephony/calls/members/{memberId}/dial`",
+     "location": "request body \u203a field `singleNumberReachPhoneNumber` description",
+     "kind": "added",
+     "snippet": "The Single Number Reach phone number to use for the call. Mutually exclusive with `endpointId`."
+    },
+    {
+     "where": "`POST /telephony/calls/pickup`",
+     "location": "request body \u203a field `endpointId` description",
+     "kind": "changed",
+     "snippet": "The ID of \u2026 Answer Endpoint API](/docs/api/v1/user-call-settings-2-2/get-preferred-answer-endpoint).**Mutually exclusive with `singleNumberReachPhoneNumber`.**"
+    },
+    {
+     "where": "`POST /telephony/calls/pickup`",
+     "location": "request body \u203a field `singleNumberReachPhoneNumber` description",
+     "kind": "added",
+     "snippet": "The Single Number Reach phone number to use for the pickup. Mutually exclusive with `endpointId`."
+    },
+    {
+     "where": "`POST /telephony/calls/retrieve`",
+     "location": "request body \u203a field `endpointId` description",
+     "kind": "changed",
+     "snippet": "The ID of \u2026 Answer Endpoint API](/docs/api/v1/user-call-settings-2-2/get-preferred-answer-endpoint).**Mutually exclusive with `singleNumberReachPhoneNumber`.**"
+    },
+    {
+     "where": "`POST /telephony/calls/retrieve`",
+     "location": "request body \u203a field `singleNumberReachPhoneNumber` description",
+     "kind": "added",
+     "snippet": "The Single Number Reach phone number to use for the retrieval. Mutually exclusive with `endpointId`."
+    }
+   ],
+   "descriptions_total": 10,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

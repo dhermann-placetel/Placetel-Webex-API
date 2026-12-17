@@ -1,0 +1,26 @@
+{
+ "upstream_commit": "77673ea76bdf230c4d8f5564d47a29583d5c4fad",
+ "upstream_date": "2026-01-13T08:08:28Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-01-13 08:08:28 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/77673ea76bdf230c4d8f5564d47a29583d5c4fad",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /applications/{applicationId}/token`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieves an organization \u2026 need an integration ~~or another Service App~~ with the spark:applications_token scope."
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

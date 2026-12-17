@@ -1,0 +1,38 @@
+{
+ "upstream_commit": "3d48f9f84d48ccfbc1cd20944e55971dde4ba5ee",
+ "upstream_date": "2026-06-19T07:06:02Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-06-19 07:06:02 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/3d48f9f84d48ccfbc1cd20944e55971dde4ba5ee",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`DELETE /meetings/{meetingId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**<div> <Callout type=\"warning\">If only guests are waiting in the lobby and the host or cohost has not started the meeting, the meeting state remains `inProgress` for 5 minutes after the last guest leaves. The meeting cannot be deleted during this time. If the meeting is started by the host or cohost and then ended normally, it can be deleted immediately after it ends.</Callout> </div>** Deletes a \u2026"
+    },
+    {
+     "where": "`PATCH /meetings/{meetingId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**<div> <Callout type=\"warning\">If only guests are waiting in the lobby and the host or cohost has not started the meeting, the meeting state remains `inProgress` for 5 minutes after the last guest leaves. The meeting cannot be patched during this time. If the meeting is started by the host or cohost and then ended normally, it can be patched immediately after it ends.</Callout> </div>** Updates d \u2026"
+    },
+    {
+     "where": "`PUT /meetings/{meetingId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "<div> <Callout type=\"warning\">The \u2026 PATCH method instead.</Callout>**</div> <div> <Callout type=\"warning\">If only guests are waiting in the lobby and the host or cohost has not started the meeting, the meeting state remains `inProgress` for 5 minutes after the last guest leaves. The meeting cannot be updated during this time. If the meeting is started by the host or cohost and then ended normally,** \u2026"
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

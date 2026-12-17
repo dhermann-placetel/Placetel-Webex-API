@@ -1,0 +1,1254 @@
+{
+ "upstream_commit": "64ea1ea1d7dbc3fa2fe863fb420f7b8b0e43dc27",
+ "upstream_date": "2026-11-12T18:16:57Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-11-12 18:16:57 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/64ea1ea1d7dbc3fa2fe863fb420f7b8b0e43dc27",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /identity/organizations/{orgId}",
+     "text": "removed `#/components/schemas/metaObject` from the `meta` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "PATCH /identity/organizations/{orgId}",
+     "text": "removed `#/components/schemas/metaObject` from the `meta` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ataObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ataObjectDevice`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `dectObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `deleteImageRequestObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `deleteImageResponseObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `deleteImageResponseSuccessObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `deviceList`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `deviceOwner`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `devices`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `getOrgSettingResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `jobIdResponseObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `lineKeyTemplatesResponse`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `listBackgroundImagesObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `location`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `metaObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `mppObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `mppObjectDevice`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `placeDeviceList`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `placeDevices`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `stepExecutionStatusesObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `supportedDevicesObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `updateOrgObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `updateOrgSettingObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `userDeviceCount`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `wifiObject`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `wifiObjectDevice`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /identity/organizations/{orgId}",
+     "text": "added `#/components/schemas/MetaObject` to the `meta` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "PATCH /identity/organizations/{orgId}",
+     "text": "added `#/components/schemas/MetaObject` to the `meta` response property `allOf` list for the response status `200`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "added `#/components/schemas/AtaObjectDevice` to the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/ata` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "added `#/components/schemas/MppObjectDevice` to the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/mpp` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "added `#/components/schemas/WifiObjectDevice` to the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/wifi` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "added `#/components/schemas/AtaObject` to the `customizations/allOf[#/components/schemas/CustomizationObject]/ata` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "added `#/components/schemas/DectObject` to the `customizations/allOf[#/components/schemas/CustomizationObject]/dect` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "added `#/components/schemas/MppObject` to the `customizations/allOf[#/components/schemas/CustomizationObject]/mpp` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "added `#/components/schemas/WifiObject` to the `customizations/allOf[#/components/schemas/CustomizationObject]/wifi` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-all-of-added",
+     "endpoint": "POST /telephony/config/redSky",
+     "text": "added `#/components/schemas/OrgPrefixObject` to the `orgPrefix` request property `allOf` list"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/dectNetworks",
+     "text": "removed `#/components/schemas/location` from the `dectNetworks/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/availableMembers",
+     "text": "removed `#/components/schemas/location` from the `members/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "removed `#/components/schemas/ataObject` from the `customizations/allOf[#/components/schemas/CustomizationObject]/ata` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "removed `#/components/schemas/dectObject` from the `customizations/allOf[#/components/schemas/CustomizationObject]/dect` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "removed `#/components/schemas/mppObject` from the `customizations/allOf[#/components/schemas/CustomizationObject]/mpp` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "removed `#/components/schemas/wifiObject` from the `customizations/allOf[#/components/schemas/CustomizationObject]/wifi` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/availableMembers",
+     "text": "removed `#/components/schemas/location` from the `members/items/location` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/members",
+     "text": "removed `#/components/schemas/location` from the `members/items/location` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "removed `#/components/schemas/ataObjectDevice` from the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/ata` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "removed `#/components/schemas/mppObjectDevice` from the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/mpp` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "removed `#/components/schemas/wifiObjectDevice` from the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/wifi` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements",
+     "text": "removed `#/components/schemas/level` from the `announcements/items/level` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements",
+     "text": "removed `#/components/schemas/mediaType` from the `announcements/items/mediaFileType` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}",
+     "text": "removed `#/components/schemas/location` from the `location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations/{baseStationId}",
+     "text": "removed `#/components/schemas/location` from the `handsets/items/lines/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets",
+     "text": "removed `#/components/schemas/location` from the `handsets/items/lines/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/{handsetId}",
+     "text": "removed `#/components/schemas/location` from the `lines/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "removed `#/components/schemas/ataObject` from the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObject]/ata` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "removed `#/components/schemas/mppObject` from the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObject]/mpp` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "removed `#/components/schemas/wifiObject` from the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObject]/wifi` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/announcements",
+     "text": "removed `#/components/schemas/level` from the `announcements/items/level` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/announcements",
+     "text": "removed `#/components/schemas/mediaType` from the `announcements/items/mediaFileType` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/availablePreferredAnswerEndpoints",
+     "text": "removed `#/components/schemas/DeviceType` from the `endpoints/items/type` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/availablePreferredAnswerEndpoints",
+     "text": "added the new `APPLICATION` enum value to the `endpoints/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/availablePreferredAnswerEndpoints",
+     "text": "added the new `DEVICE` enum value to the `endpoints/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/availablePreferredAnswerEndpoints",
+     "text": "removed `#/components/schemas/DeviceType` from the `endpoints/items/type` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/availablePreferredAnswerEndpoints",
+     "text": "added the new `APPLICATION` enum value to the `endpoints/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/availablePreferredAnswerEndpoints",
+     "text": "added the new `DEVICE` enum value to the `endpoints/items/type` response property for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/devices",
+     "text": "removed `#/components/schemas/deviceOwner` from the `devices/items/owner` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "removed `#/components/schemas/deviceOwner` from the `devices/items/owner` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}",
+     "text": "removed `#/components/schemas/deviceOwner` from the `devices/items/owner` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/devices",
+     "text": "removed `#/components/schemas/deviceOwner` from the `devices/items/owner` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "warning",
+     "id": "response-property-all-of-removed",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/devices",
+     "text": "removed `#/components/schemas/deviceOwner` from the `devices/items/owner` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `availableCallerIds`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `callRecordingResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `executive`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `extentionStatusObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `jobListResponseObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `level`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `lines`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `mediaType`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `numberItem`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `orgPrefixObject`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `preferredAnswerEndpoint`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `preferredAnswerEndpointInformation`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `virtualExtensionRangeValidationStatusObject`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/dectNetworks",
+     "text": "added `#/components/schemas/Location` to the `dectNetworks/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/availableMembers",
+     "text": "added `#/components/schemas/Location` to the `members/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "added `#/components/schemas/AtaObject` to the `customizations/allOf[#/components/schemas/CustomizationObject]/ata` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "added `#/components/schemas/DectObject` to the `customizations/allOf[#/components/schemas/CustomizationObject]/dect` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "added `#/components/schemas/MppObject` to the `customizations/allOf[#/components/schemas/CustomizationObject]/mpp` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/settings",
+     "text": "added `#/components/schemas/WifiObject` to the `customizations/allOf[#/components/schemas/CustomizationObject]/wifi` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/availableMembers",
+     "text": "added `#/components/schemas/Location` to the `members/items/location` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/members",
+     "text": "added `#/components/schemas/Location` to the `members/items/location` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "added `#/components/schemas/AtaObjectDevice` to the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/ata` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "added `#/components/schemas/MppObjectDevice` to the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/mpp` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/devices/{deviceId}/settings",
+     "text": "added `#/components/schemas/WifiObjectDevice` to the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/wifi` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "removed `#/components/schemas/ataObjectDevice` from the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/ata` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "removed `#/components/schemas/mppObjectDevice` from the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/mpp` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "PUT /telephony/config/devices/{deviceId}/settings",
+     "text": "removed `#/components/schemas/wifiObjectDevice` from the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObjectDevice]/wifi` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "removed `#/components/schemas/ataObject` from the `customizations/allOf[#/components/schemas/CustomizationObject]/ata` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "removed `#/components/schemas/dectObject` from the `customizations/allOf[#/components/schemas/CustomizationObject]/dect` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "removed `#/components/schemas/mppObject` from the `customizations/allOf[#/components/schemas/CustomizationObject]/mpp` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "removed `#/components/schemas/wifiObject` from the `customizations/allOf[#/components/schemas/CustomizationObject]/wifi` request property `allOf` list",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements",
+     "text": "added `#/components/schemas/Level` to the `announcements/items/level` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/announcements",
+     "text": "added `#/components/schemas/MediaType` to the `announcements/items/mediaFileType` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}",
+     "text": "added `#/components/schemas/Location` to the `location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/baseStations/{baseStationId}",
+     "text": "added `#/components/schemas/Location` to the `handsets/items/lines/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets",
+     "text": "added `#/components/schemas/Location` to the `handsets/items/lines/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/dectNetworks/{dectNetworkId}/handsets/{handsetId}",
+     "text": "added `#/components/schemas/Location` to the `lines/items/location` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "added `#/components/schemas/AtaObject` to the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObject]/ata` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "added `#/components/schemas/MppObject` to the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObject]/mpp` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/devices/settings",
+     "text": "added `#/components/schemas/WifiObject` to the `customizations/allOf[#/components/schemas/CustomizationDeviceLevelObject]/wifi` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/announcements",
+     "text": "added `#/components/schemas/Level` to the `announcements/items/level` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/announcements",
+     "text": "added `#/components/schemas/MediaType` to the `announcements/items/mediaFileType` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/people/me/settings/availablePreferredAnswerEndpoints",
+     "text": "the `endpoints/items/type` response's property `type` was narrowed from `any` to `string` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/availablePreferredAnswerEndpoints",
+     "text": "added the required property `endpoints/items/isPreferredAnswerEndpoint` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/availablePreferredAnswerEndpoints",
+     "text": "the `endpoints/items/type` response's property `type` was narrowed from `any` to `string` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/secondaryLines/{lineOwnerId}/availablePreferredAnswerEndpoints",
+     "text": "added the required property `endpoints/items/isPreferredAnswerEndpoint` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/people/{personId}/devices",
+     "text": "added `#/components/schemas/DeviceOwner` to the `devices/items/owner` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "request-property-all-of-removed",
+     "endpoint": "POST /telephony/config/redSky",
+     "text": "removed `#/components/schemas/orgPrefixObject` from the `orgPrefix` request property `allOf` list"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/supportedDevices",
+     "text": "added `#/components/schemas/DeviceOwner` to the `devices/items/owner` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}",
+     "text": "added `#/components/schemas/DeviceOwner` to the `devices/items/owner` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/devices",
+     "text": "added `#/components/schemas/DeviceOwner` to the `devices/items/owner` response property `allOf` list for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-all-of-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/devices",
+     "text": "added `#/components/schemas/DeviceOwner` to the `devices/items/owner` response property `allOf` list for the response status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  },
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `TriggerOn-DemandBodyCluster`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `queryRegistrants`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-meeting.json"
+  },
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `alarmOccurrence`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `availabilitySegment`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `clusterDetailsResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `clusterNodesResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `clustersAvailabilityDetailsResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `databaseDetailsResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `multiTenantHDSOrgDetailsResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `networkTestFailureDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `networkTestResult`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `networkTestTypeResult`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `networkTestsResultsResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `nodeAlarm`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `nodeAlarmsResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `nodeDetailsResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `nodeResourceUsageResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `nodeResourceUsageSegment`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `orgClustersResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `orgDetailsResponse`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `serviceTestResults`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `singleServiceTestResult`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `tenantDetails`"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

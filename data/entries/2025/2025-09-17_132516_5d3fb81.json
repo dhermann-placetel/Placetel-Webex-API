@@ -1,0 +1,136 @@
+{
+ "upstream_commit": "5d3fb81cb014eee338ececd77fb73fff86b3c96c",
+ "upstream_date": "2025-09-17T13:25:16Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-17 13:25:16 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/5d3fb81cb014eee338ececd77fb73fff86b3c96c",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/config/actions/validateExtensions/invoke",
+     "summary": "Validate the List of Extensions"
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix",
+     "summary": "Get a List of Update Routing Prefix jobs"
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}",
+     "summary": "Get the job status of Update Routing Prefix job"
+    },
+    {
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}/errors",
+     "summary": "Get job errors for update routing prefix job"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations",
+     "summary": "List Locations Webex Calling Details"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations",
+     "summary": "Enable a Location for Webex Calling"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}",
+     "summary": "Get Location Webex Calling Details"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}",
+     "summary": "Update Location Webex Calling Details"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/actions/modifyAnnouncementLanguage/invoke",
+     "summary": "Change Announcement Language"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/actions/validateExtensions/invoke",
+     "summary": "Validate Extensions"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/availableNumbers",
+     "summary": "Get Available Phone Numbers for a Location with Given Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/callIntercept/availableNumbers",
+     "summary": "Get Location Call Intercept Available Phone Numbers"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/chargeNumber/availableNumbers",
+     "summary": "Get Available Charge Numbers for a Location with Given Criteria"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/emergencyCallbackNumber/availableNumbers",
+     "summary": "Get Location ECBN Available Phone Numbers"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/externalCallerId/availableNumbers",
+     "summary": "Get the List of Phone Numbers Available for External Caller ID"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/features/emergencyCallbackNumber",
+     "summary": "Get a Location Emergency callback number"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/features/emergencyCallbackNumber",
+     "summary": "Update a Location Emergency callback number"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/musicOnHold",
+     "summary": "Get Music On Hold"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/musicOnHold",
+     "summary": "Update Music On Hold"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/privateNetworkConnect",
+     "summary": "Get Private Network Connect"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/privateNetworkConnect",
+     "summary": "Update Private Network Connect"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/receptionistContacts/directories",
+     "summary": "Read list of Receptionist Contact Directories"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/receptionistContacts/directories",
+     "summary": "Create a Receptionist Contact Directory"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/locations/{locationId}/receptionistContacts/directories/{directoryId}",
+     "summary": "Delete a Receptionist Contact Directory"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/receptionistContacts/directories/{directoryId}",
+     "summary": "Get details for a Receptionist Contact Directory"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/receptionistContacts/directories/{directoryId}",
+     "summary": "Modify a Receptionist Contact Directory"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/webexGo/availableNumbers",
+     "summary": "Get Webex Go Available Phone Numbers"
+    },
+    {
+     "endpoint": "GET /telephony/config/premisePstn/dialPlans/{dialPlanId}/dialPatterns",
+     "summary": "Read the List of Dial Patterns"
+    },
+    {
+     "endpoint": "GET /telephony/config/routeChoices",
+     "summary": "Read the List of Routing Choices"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "upstream_commit": "7aac62b35b6c82acb41b7d1d8b0bc656a79936a0",
+ "upstream_date": "2026-12-02T16:14:17Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-12-02 16:14:17 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/7aac62b35b6c82acb41b7d1d8b0bc656a79936a0",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-parameter-enum-value-added",
+     "endpoint": "POST /telephony/pstn/locations/{locationId}/numbers",
+     "text": "added the new enum value `modifyRelease` to the `query` request parameter `action`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-enum-value-added",
+     "endpoint": "POST /telephony/pstn/locations/{locationId}/numbers",
+     "text": "added the new enum value `modifyReserve` to the `query` request parameter `action`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-enum-value-added",
+     "endpoint": "GET /telephony/pstn/locations/{locationId}/numbers/availableNumbers",
+     "text": "added the new enum value `modifyRelease` to the `query` request parameter `action`"
+    },
+    {
+     "level": "info",
+     "id": "request-parameter-enum-value-added",
+     "endpoint": "GET /telephony/pstn/locations/{locationId}/numbers/availableNumbers",
+     "text": "added the new enum value `modifyReserve` to the `query` request parameter `action`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/pstn/locations/{locationId}/numbers`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Perform number usage \u2026 with extension-only lines. **The `modifyReserve` action reserves eligible numbers so they cannot be assigned. The `modifyRelease` action removes the reserved state so the numbers can be assigned again.** Executing number actions \u2026 scope of `spark-admin:telephony_pstn_write`."
+    },
+    {
+     "where": "schema `ModifyNumberAction`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Supported number usage \u2026 Webex Contact Center.**- `modifyReserve` \u2014 Reserve an eligible number so it cannot be assigned. - `modifyRelease` \u2014 Remove the reserved state so the number can be assigned again.**"
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

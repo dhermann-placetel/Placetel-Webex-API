@@ -1,0 +1,48 @@
+{
+ "upstream_commit": "6b0c001ee9f5ba3d43f5a85b12abaebb13ce210c",
+ "upstream_date": "2025-09-29T19:08:15Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-29 19:08:15 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/6b0c001ee9f5ba3d43f5a85b12abaebb13ce210c",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/callCaptions",
+     "summary": "Get the organization call captions settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/callCaptions",
+     "summary": "Update the organization call captions settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/callCaptions",
+     "summary": "Get the location call captions settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/callCaptions",
+     "summary": "Update the location call captions settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/me/settings/callCaptions",
+     "summary": "Get my call captions settings"
+    },
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/callCaptions",
+     "summary": "Get the user call captions settings"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/callCaptions",
+     "summary": "Update the user call captions settings"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

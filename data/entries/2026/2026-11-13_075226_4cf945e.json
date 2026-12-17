@@ -1,0 +1,616 @@
+{
+ "upstream_commit": "4cf945ee0386fdd01ddf09a87c22fb0130ff457b",
+ "upstream_date": "2026-11-13T07:52:26Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-11-13 07:52:26 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/4cf945ee0386fdd01ddf09a87c22fb0130ff457b",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/people/{personId}/priorityAlert",
+     "summary": "Get Priority Alert Settings for a Person"
+    },
+    {
+     "endpoint": "PUT /telephony/config/people/{personId}/priorityAlert",
+     "summary": "Modify Priority Alert Settings for a Person"
+    },
+    {
+     "endpoint": "DELETE /telephony/config/people/{personId}/priorityAlert/criteria/{id}",
+     "summary": "Delete a Priority Alert Criterion for a Person"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert",
+     "text": "added the new `ANY_INTERNAL` enum value to the `criteria/items/source` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-became-not-nullable",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "the request property `scheduleName` became not nullable"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "the request property `callsFrom` became required"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "the request property `notificationEnabled` became required"
+    },
+    {
+     "level": "breaking",
+     "id": "response-success-status-removed",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "removed the success response with the status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "added the new `ANY_INTERNAL` enum value to the `callsFrom` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/people/{personId}/priorityAlert/criteria/{id}",
+     "text": "added the new `ANY_INTERNAL` enum value to the `callsFrom` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-enum-value-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/priorityAlert",
+     "text": "added the new `ANY_INTERNAL` enum value to the `criteria/items/source` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-property-max-length-set",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}",
+     "text": "the `scheduleName` request property's maxLength was set to `40`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/callRouting/translationPatterns",
+     "text": "the response property `id` became required for the status `201`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/locations/{locationId}/callRouting/translationPatterns",
+     "text": "the response property `id` became required for the status `201`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/schedules",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/schedules/{scheduleType}/{scheduleId}/events",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/settings/callNotify/criteria",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/settings/executive/callFiltering/criteria",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "PUT /telephony/config/people/me/settings/executive/callFiltering/criteria/{id}",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert",
+     "text": "added the optional property `criteria/items/ringPattern` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert",
+     "text": "the response property `criteria` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert",
+     "text": "the response property `criteria/items/scheduleName` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "added the new optional request property `ringPattern`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "added the new `ANY_INTERNAL` enum value to the request property `callsFrom`"
+    },
+    {
+     "level": "info",
+     "id": "response-success-status-added",
+     "endpoint": "POST /telephony/config/people/me/settings/priorityAlert/criteria",
+     "text": "added the success response with the status `201`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "added the optional property `ringPattern` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "added the new optional request property `ringPattern`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}",
+     "text": "added the new `ANY_INTERNAL` enum value to the request property `callsFrom`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveAccept/criteria",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveForward/criteria",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/settings/selectiveReject/criteria",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/me/settings/sequentialRing/criteria",
+     "text": "the response property `id` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/{personId}/executive/callFiltering/criteria",
+     "text": "the response property `id` became required for the status `201`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/people/{personId}/priorityAlert/criteria",
+     "text": "added the new optional request property `ringPattern`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "POST /telephony/config/people/{personId}/priorityAlert/criteria",
+     "text": "added the new `ANY_INTERNAL` enum value to the request property `callsFrom`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "POST /telephony/config/people/{personId}/priorityAlert/criteria",
+     "text": "the response property `id` became required for the status `201`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/people/{personId}/priorityAlert/criteria/{id}",
+     "text": "added the optional property `ringPattern` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/people/{personId}/priorityAlert/criteria/{id}",
+     "text": "added the new optional request property `ringPattern`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-enum-value-added",
+     "endpoint": "PUT /telephony/config/people/{personId}/priorityAlert/criteria/{id}",
+     "text": "added the new `ANY_INTERNAL` enum value to the request property `callsFrom`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/priorityAlert",
+     "text": "added the optional property `criteria/items/ringPattern` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/priorityAlert",
+     "text": "the response property `criteria` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/priorityAlert",
+     "text": "the response property `criteria/items/scheduleName` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria",
+     "text": "added the new optional request property `ringPattern`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}",
+     "text": "added the optional property `ringPattern` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}",
+     "text": "the response property `anonymousCallersEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}",
+     "text": "the response property `notificationEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}",
+     "text": "the response property `unavailableCallersEnabled` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}",
+     "text": "added the new optional request property `ringPattern`"
+    },
+    {
+     "level": "info",
+     "id": "request-property-became-nullable",
+     "endpoint": "PUT /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}",
+     "text": "the request property `scheduleName` became nullable"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/people/me/settings/priorityAlert/criteria/{id}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get Priority Alert \u2026 set up a ~~unique~~ **distinctive** ringtone based on \u2026 scope of `spark:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/people/me/settings/priorityAlert`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get Priority Alert \u2026 set up a ~~unique~~ **distinctive** ringtone based on \u2026 scope of `spark:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/priorityAlert/criteria/{id}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Get Priority Alert \u2026 scope of `spark-admin:telephony_config_read`.~~.~~"
+    },
+    {
+     "where": "`GET /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}`",
+     "location": "response 200 description",
+     "kind": "changed",
+     "snippet": "~~OK~~ **Priority Alert Criteria Settings retrieved for the workspace.**"
+    },
+    {
+     "where": "`GET /telephony/config/workspaces/{workspaceId}/priorityAlert`",
+     "location": "response 200 description",
+     "kind": "changed",
+     "snippet": "~~OK~~ **Priority Alert Settings retrieved successfully for the workspace.**"
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/priorityAlert/criteria`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a Priority \u2026 set up a ~~unique~~ **distinctive** ringtone based on \u2026 scope of `spark:telephony_config_write`."
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/priorityAlert/criteria`",
+     "location": "response 200 description",
+     "kind": "removed",
+     "snippet": "Priority Alert Criteria created successfully. Returns the criteria ID."
+    },
+    {
+     "where": "`POST /telephony/config/people/me/settings/priorityAlert/criteria`",
+     "location": "response 201 description",
+     "kind": "added",
+     "snippet": "Priority Alert Criteria created successfully. Returns the criteria ID."
+    },
+    {
+     "where": "`POST /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria`",
+     "location": "response 201 description",
+     "kind": "changed",
+     "snippet": "~~Created~~ **Priority Alert Criteria created successfully. Returns the criteria ID.**"
+    },
+    {
+     "where": "`PUT /telephony/config/people/me/settings/priorityAlert/criteria/{id}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify Priority Alert \u2026 set up a ~~unique~~ **distinctive** ringtone based on \u2026 scope of `spark:telephony_config_write`."
+    },
+    {
+     "where": "`PUT /telephony/config/people/{personId}/priorityAlert/criteria/{id}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Modify Priority Alert \u2026 scope of `spark-admin:telephony_config_write`.~~.~~"
+    },
+    {
+     "where": "`PUT /telephony/config/workspaces/{workspaceId}/priorityAlert/criteria/{id}`",
+     "location": "response 204 description",
+     "kind": "changed",
+     "snippet": "~~No~~ **Priority** ~~Content~~ **Alert Criteria Settings updated successfully for the workspace.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaGet`",
+     "location": "field `anonymousCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "When `true`, enables calls from anonymous callers.**Only applicable when `callsFrom` is `SELECT_PHONE_NUMBERS`.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaGet`",
+     "location": "field `notificationEnabled` description",
+     "kind": "changed",
+     "snippet": "~~When~~ **Determines** ~~set to `true`~~ **whether** priority alerting ~~criteria~~ is ~~enabled~~ **applied** for calls ~~that~~ **matching** ~~meet the current~~ **this** criteria.**If `true`, priority alerting is applied. If `false`, this criteria acts as a 'Don't Alert' rule, preventing priority alerting.** Criteria with `notificationEnabled` set to `false` **(Don't Alert)** take ~~priority.~~~ \u2026"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaGet`",
+     "location": "field `phoneNumbers` description",
+     "kind": "changed",
+     "snippet": "~~the~~ **The** list of phone numbers that will**be** checked against incoming calls for a match.**Only applicable when `callsFrom` is `SELECT_PHONE_NUMBERS`.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaGet`",
+     "location": "field `ringPattern` description",
+     "kind": "added",
+     "snippet": "Distinctive ringtone pattern for incoming calls matching this criterion. * `NORMAL` - Standard ring pattern. * `LONG_LONG` - Two long rings. * `SHORT_LONG_SHORT` - Short ring, long ring, short ring. * `SHORT_SHORT_LONG` - Two short rings followed by a long ring."
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaGet`",
+     "location": "field `unavailableCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "When `true`, enables \u2026 callers are unavailable.**Only applicable when `callsFrom` is `SELECT_PHONE_NUMBERS`.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `anonymousCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "~~When~~ **Indicates** ~~`true`, enables calls from~~ **whether** anonymous ~~callers.~~ **callers are included in this criterion. Required when `callsFrom` is `SELECT_PHONE_NUMBERS`; omit otherwise.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `callsFrom` description",
+     "kind": "changed",
+     "snippet": "~~Indicates~~ **Identifies** ~~whether~~ **which incoming calls this criterion applies to. Omit it** to ~~apply~~ **preserve the existing call source selection. When set to `SELECT_PHONE_NUMBERS`, `anonymousCallersEnabled`, `unavailableCallersEnabled`, and `phoneNumbers` are required, and at least one phone number or caller flag must be provided. `ANY_PHONE_NUMBER` is equivalent to `ALL_NUMBERS` a** \u2026"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `notificationEnabled` description",
+     "kind": "changed",
+     "snippet": "~~When~~ **Determines** ~~set to `true`~~ **whether** priority alerting ~~criteria~~ is ~~enabled~~ **applied** for calls ~~that~~ **matching** ~~meet~~ **this criterion. Omit it to preserve** the current ~~criteria.~~ **value. This field cannot be cleared with `null`. If `true`, priority alerting is applied. If `false`, this criterion acts as a 'Don't Alert' rule, preventing priority alerting.** \u2026"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `phoneNumbers` description",
+     "kind": "changed",
+     "snippet": "~~the list~~ **List** of phone numbers ~~that~~ **to** ~~will checked against incoming calls~~ **update** for ~~a~~ **this** ~~match.~~ **criterion. Required when `callsFrom` is `SELECT_PHONE_NUMBERS`; omit otherwise. An empty array is allowed only when `anonymousCallersEnabled` or `unavailableCallersEnabled` is `true`.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `ringPattern` description",
+     "kind": "added",
+     "snippet": "The distinctive ringtone pattern applied to incoming calls that match the priority alert criterion. Omit it to preserve the current value. * `NORMAL` - Standard ring pattern. * `LONG_LONG` - Two long rings. * `SHORT_LONG_SHORT` - Short ring, long ring, short ring. * `SHORT_SHORT_LONG` - Two short rings followed by a long ring."
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "**This indicates the level of the schedule specified by `scheduleName`. Provide this with a non-empty `scheduleName` and matching `scheduleType`. Omit it when `scheduleName` is omitted or used to clear the schedule. This field is not independently clearable. * `GROUP` -** The ~~Schedule~~ **schedule is at the location** level."
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the schedule ~~which~~ **to** ~~determines~~ **be** ~~when~~ **associated with** the ~~priority~~ **criterion.** ~~alert~~ **When provided with a non-empty value, `scheduleType` and `scheduleLevel` must also be provided. Set `scheduleName` to `null` or an empty string to remove the current schedule association. When no schedule** is **associated, the criterion is active every day, all day.** \u2026"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `scheduleType` description",
+     "kind": "changed",
+     "snippet": "**Type of the schedule. Provide this with a non-empty `scheduleName` and matching `scheduleLevel`. Omit it when `scheduleName` is omitted or used to clear the schedule. This field is not independently clearable. * `businessHours` -** The Schedule type ~~whether~~ **that** ~~`businessHours`~~ **specifies the business** or ~~`holidays`.~~ **working hours during the day. * `holidays` - The Schedule t** \u2026"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPatch`",
+     "location": "field `unavailableCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "~~When~~ **Indicates** ~~`true`,~~ **whether** ~~enables calls even if~~ **unavailable** callers are ~~unavailable.~~ **included in this criterion. Required when `callsFrom` is `SELECT_PHONE_NUMBERS`; omit otherwise.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `anonymousCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "~~When~~ **Indicates** ~~`true`, enables calls from~~ **whether** anonymous ~~callers.~~ **callers** ~~Value~~ **are** ~~for~~ **included in** this ~~attribute~~ **criterion.** ~~is~~ **Required** ~~required if~~ **when** `callsFrom` is ~~`SELECT_PHONE_NUMBERS`.~~ **`SELECT_PHONE_NUMBERS`; omit otherwise.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `callsFrom` description",
+     "kind": "changed",
+     "snippet": "~~Indicates~~ **Identifies** ~~whether~~ **which incoming calls this criterion applies to. When set** to ~~apply~~ **`SELECT_PHONE_NUMBERS`, `anonymousCallersEnabled`, `unavailableCallersEnabled`, and `phoneNumbers` are required, and at least one phone number or caller flag must be provided. `ANY_PHONE_NUMBER` is equivalent to `ALL_NUMBERS` and `SELECT_PHONE_NUMBERS` is equivalent to `SPECIFIC_NUM** \u2026"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `notificationEnabled` description",
+     "kind": "changed",
+     "snippet": "~~When~~ **Determines** ~~set to `true`~~ **whether** priority alerting ~~criteria~~ is ~~enabled~~ **applied** for calls ~~that~~ **matching** ~~meet~~ **this** ~~the~~ **criterion.** ~~current~~ **This** ~~criteria.~~ **field is required and cannot be `null`. If `true`, priority alerting is applied. If `false`, this criterion acts as a 'Don't Alert' rule, preventing priority alerting.** Criteria \u2026"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `phoneNumbers` description",
+     "kind": "changed",
+     "snippet": "~~the list~~ **List** of phone numbers ~~that will checked against incoming calls for a match. Value~~ for this ~~attribute~~ **criterion.** ~~is~~ **Required** ~~required if~~ **when** `callsFrom` is ~~`SELECT_PHONE_NUMBERS`.~~ **`SELECT_PHONE_NUMBERS`; omit otherwise. An empty array is allowed only when `anonymousCallersEnabled` or `unavailableCallersEnabled` is `true`.**"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `ringPattern` description",
+     "kind": "added",
+     "snippet": "The distinctive ringtone pattern applied to incoming calls that match the priority alert criterion. Defaults to `LONG_LONG` when omitted. * `NORMAL` - Standard ring pattern. * `LONG_LONG` - Two long rings. * `SHORT_LONG_SHORT` - Short ring, long ring, short ring. * `SHORT_SHORT_LONG` - Two short rings followed by a long ring."
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "**This indicates the level of the schedule specified by `scheduleName`. Provide this with a non-empty `scheduleName` and matching `scheduleType`. Omit it when `scheduleName` is omitted, `null`, or an empty string. * `GROUP` -** The ~~Schedule~~ **schedule is at the location** level."
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the schedule ~~which~~ **to** ~~determines~~ **be** ~~when~~ **associated with** the ~~priority~~ **criterion.** ~~alert~~ **When provided with a non-empty value, `scheduleType` and `scheduleLevel` must also be provided. Omit this field or set it to an empty string to create the criterion without a schedule association. When no schedule** is **associated, the criterion is active every day,** \u2026"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `scheduleType` description",
+     "kind": "changed",
+     "snippet": "**Type of the schedule. Provide this with a non-empty `scheduleName` and matching `scheduleLevel`. Omit it when `scheduleName` is omitted, `null`, or an empty string. * `businessHours` -** The Schedule type ~~whether~~ **that** ~~`businessHours`~~ **specifies the business** or ~~`holidays`.~~ **working hours during the day. * `holidays` - The Schedule type that specifies the days when your organiz** \u2026"
+    },
+    {
+     "where": "schema `PlacePriorityAlertCriteriaPost`",
+     "location": "field `unavailableCallersEnabled` description",
+     "kind": "changed",
+     "snippet": "~~When~~ **Indicates** ~~`true`,~~ **whether** ~~enables calls even if~~ **unavailable** callers are ~~unavailable.~~ **included** ~~Value for~~ **in** this ~~attribute~~ **criterion.** ~~is~~ **Required** ~~required if~~ **when** `callsFrom` is ~~`SELECT_PHONE_NUMBERS`.~~ **`SELECT_PHONE_NUMBERS`; omit otherwise.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `callsFrom` description",
+     "kind": "changed",
+     "snippet": "Identifies which incoming \u2026 applies to any **external** phone number. * \u2026 selected phone numbers.*** `ANY_INTERNAL` - Criterion applies to any internal phone number.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaGet`",
+     "location": "field `ringPattern` description",
+     "kind": "added",
+     "snippet": "Distinctive ringtone pattern for incoming calls matching this criterion. * `NORMAL` - Standard ring pattern. * `LONG_LONG` - Two long rings. * `SHORT_LONG_SHORT` - Short ring, long ring, short ring. * `SHORT_SHORT_LONG` - Two short rings followed by a long ring."
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `callsFrom` description",
+     "kind": "changed",
+     "snippet": "Identifies which incoming \u2026 applies to any **external** phone number. * \u2026 selected phone numbers.*** `ANY_INTERNAL` - Criterion applies to any internal source.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPatch`",
+     "location": "field `ringPattern` description",
+     "kind": "added",
+     "snippet": "The distinctive ringtone pattern applied to incoming calls that match the priority alert criterion, allowing the person to distinguish priority calls from regular calls by their ringtone pattern. Omit it to preserve the current value. This field cannot be cleared with `null`. * `NORMAL` - Standard ring pattern. * `LONG_LONG` - Two long rings. * `SHORT_LONG_SHORT` - Short ring, long ring, short rin \u2026"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPost`",
+     "location": "field `callsFrom` description",
+     "kind": "changed",
+     "snippet": "Identifies which incoming \u2026 applies to any **external** phone number. * \u2026 selected phone numbers.*** `ANY_INTERNAL` - Criterion applies to any internal source.**"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPost`",
+     "location": "field `ringPattern` description",
+     "kind": "added",
+     "snippet": "The distinctive ringtone pattern applied to incoming calls that match the priority alert criterion, allowing the person to distinguish priority calls from regular calls by their ringtone pattern. Defaults to `LONG_LONG` when omitted. * `NORMAL` - Standard ring pattern. * `LONG_LONG` - Two long rings. * `SHORT_LONG_SHORT` - Short ring, long ring, short ring. * `SHORT_SHORT_LONG` - Two short rings f \u2026"
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPost`",
+     "location": "field `scheduleLevel` description",
+     "kind": "changed",
+     "snippet": "This indicates the \u2026 when `scheduleName` is ~~omitted~~ **omitted, `null`,** or an empty \u2026 the organization level."
+    },
+    {
+     "where": "schema `PriorityAlertCriteriaPost`",
+     "location": "field `scheduleType` description",
+     "kind": "changed",
+     "snippet": "Type of the \u2026 when `scheduleName` is ~~omitted~~ **omitted, `null`,** or an empty \u2026 is not open."
+    },
+    {
+     "where": "schema `PriorityAlertCriteria`",
+     "location": "field `notificationEnabled` description",
+     "kind": "changed",
+     "snippet": "~~When~~ **Determines** ~~set~~ **whether** ~~to~~ **priority** ~~`true` notification~~ **alerting** is ~~enabled~~ **applied** for calls ~~that~~ **matching** ~~meet the current~~ **this** criteria.**If `true`, priority alerting is applied. If `false`, this criteria acts as a 'Don't Alert' rule, preventing priority alerting.** Criteria with `notificationEnabled` set to `false` **(Don't Alert)** t \u2026"
+    },
+    {
+     "where": "schema `PriorityAlertCriteria`",
+     "location": "field `ringPattern` description",
+     "kind": "added",
+     "snippet": "Distinctive ringtone pattern for incoming calls matching this criteria. * `NORMAL` - Standard ring pattern. * `LONG_LONG` - Two long rings. * `SHORT_LONG_SHORT` - Short ring, long ring, short ring pattern. * `SHORT_SHORT_LONG` - Two short rings followed by one long ring."
+    },
+    {
+     "where": "schema `PriorityAlertCriteria`",
+     "location": "field `source` description",
+     "kind": "changed",
+     "snippet": "If criteria are \u2026 specific phone number. **`ALL_NUMBERS` is equivalent to `ANY_PHONE_NUMBER` and `SPECIFIC_NUMBERS` is equivalent to `SELECT_PHONE_NUMBERS` in the criteria detail APIs.** * `ALL_NUMBERS` - \u2026 for all incoming**external** numbers. * `SPECIFIC_NUMBERS` \u2026 specific incoming numbers.*** `ANY_INTERNAL` - Indicates that priority alert criteria apply for any internal call.**"
+    },
+    {
+     "where": "schema `PriorityAlertGetCriteriaObject`",
+     "location": "field `notificationEnabled` description",
+     "kind": "changed",
+     "snippet": "Determines whether priority \u2026 calls matching this ~~criteria.~~ **criterion.** If `true`, priority \u2026 If `false`, this ~~criteria~~ **criterion** acts as a \u2026 to `true` (Alert)."
+    },
+    {
+     "where": "schema `PriorityAlertGetCriteriaObject`",
+     "location": "field `ringPattern` description",
+     "kind": "added",
+     "snippet": "Distinctive ringtone pattern for incoming calls matching this criterion. * `NORMAL` - Standard ring pattern. * `LONG_LONG` - Two long rings. * `SHORT_LONG_SHORT` - Short ring, long ring, short ring. * `SHORT_SHORT_LONG` - Two short rings followed by a long ring."
+    },
+    {
+     "where": "schema `PriorityAlertGetCriteriaObject`",
+     "location": "field `scheduleName` description",
+     "kind": "changed",
+     "snippet": "Name of the schedule associated with the ~~criteria.~~ **criterion.**"
+    },
+    {
+     "where": "schema `PriorityAlertGetCriteriaObject`",
+     "location": "field `source` description",
+     "kind": "changed",
+     "snippet": "~~Type~~ **Identifies** ~~of~~ **which incoming calls this criterion applies to. `ALL_NUMBERS` is equivalent to `ANY_PHONE_NUMBER` and `SPECIFIC_NUMBERS` is equivalent to `SELECT_PHONE_NUMBERS` in** the ~~source.~~ **criterion detail APIs.** * `ALL_NUMBERS` - ~~User~~ **Criterion** ~~wants~~ **applies** to ~~be~~ **any** ~~notified~~ **external** ~~for~~ **phone** ~~calls from Any Phone Number.~~ \u2026"
+    },
+    {
+     "where": "tag `User Call Settings (3/3)`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "APIs for~~retrieving and~~ managing Webex Calling ~~services~~ **settings** ~~and~~ **for** ~~settings, including anonymous call rejection, simultaneous ring, hot desking, outbound billing, answer settings, preferred answer endpoints, and shared voicemail memberships.~~ **users.**"
+    }
+   ],
+   "descriptions_total": 51,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

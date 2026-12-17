@@ -1,0 +1,88 @@
+{
+ "upstream_commit": "75eaf0d9db67adfdbf0bfbc4c24413943966eb24",
+ "upstream_date": "2026-05-28T15:52:44Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-05-28 15:52:44 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/75eaf0d9db67adfdbf0bfbc4c24413943966eb24",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "warning",
+     "id": "request-property-removed",
+     "endpoint": "POST /reports",
+     "text": "removed the request property `timezoneName`",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /partner/reports",
+     "text": "removed the optional property `Report Attributes/items/timezoneName` from the response with the `200` status",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /partner/reports/{reportId}",
+     "text": "removed the optional property `timezoneName` from the response with the `200` status",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /reports",
+     "text": "removed the optional property `Report Attributes/items/timezoneName` from the response with the `200` status",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /reports/{reportId}",
+     "text": "removed the optional property `timezoneName` from the response with the `200` status",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /reports`",
+     "location": "request body \u203a field `timezoneName` description",
+     "kind": "removed",
+     "snippet": "Time zone used for report date and time values. Use an IANA time zone name. This field is optional.",
+     "also_in": [
+      "Webex Cloud Calling"
+     ]
+    },
+    {
+     "where": "schema `Report`",
+     "location": "field `timezoneName` description",
+     "kind": "removed",
+     "snippet": "Time zone used for report date and time values. Use an IANA time zone name. The default value is `UTC` when not specified.",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM"
+     ]
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-admin.json"
+  }
+ ]
+}

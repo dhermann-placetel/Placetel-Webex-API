@@ -1,0 +1,176 @@
+{
+ "upstream_commit": "35dfd0f940aed3e0a742824e1cc7cebeb84b5d32",
+ "upstream_date": "2025-11-25T06:42:14Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-11-25 06:42:14 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/35dfd0f940aed3e0a742824e1cc7cebeb84b5d32",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/externalVoicemail/mwi",
+     "summary": "Set or Clear Message Waiting Indicator (MWI) Status"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/calls",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/answer",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/bargeIn",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/dial",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/divert",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/hangup",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/calls/history",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/hold",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/mute",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/pauseRecording",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/pickup",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/push",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/reject",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/resume",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/resumeRecording",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/retrieve",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/startRecording",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/stopRecording",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/transfer",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/transmitDtmf",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/calls/unmute",
+     "text": "API tag `External Voicemail` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "API tag `External Voicemail` added"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`POST /telephony/calls/transmitDtmf`",
+     "location": "request body \u203a field `dtmf` description",
+     "kind": "changed",
+     "snippet": "The DTMF digits \u2026 For the value ~~\u201c1,234\u201d,~~ **'1,234'** the DTMF 1 \u2026 are sent successively."
+    },
+    {
+     "where": "schema `Call`",
+     "location": "field `muteCapable` description",
+     "kind": "changed",
+     "snippet": "Indicates whether the \u2026 [mute](/docs/api/v1/call-controls/mute) and [unmute](/docs/api/v1/call-controls/unmute) ~~APIs.\u200b~~ **APIs.**"
+    }
+   ],
+   "descriptions_total": 2,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

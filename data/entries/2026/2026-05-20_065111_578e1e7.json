@@ -1,0 +1,153 @@
+{
+ "upstream_commit": "578e1e7fb86cb78724b188cffe17d76ebaacc333",
+ "upstream_date": "2026-05-20T06:51:11Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-05-20 06:51:11 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/578e1e7fb86cb78724b188cffe17d76ebaacc333",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /admin/recordings/query",
+     "summary": "Query Recordings For an Admin or Compliance Officer",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "endpoint": "POST /recordings/query",
+     "summary": "Query Recordings",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "warning",
+     "id": "request-parameter-removed",
+     "endpoint": "GET /group/recordings",
+     "text": "deleted the `query` request parameter `topic`",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /admin/recordings/{recordingId}`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`DELETE /recordings/{recordingId}`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /admin/recordings`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**<div><Callout type=\"warning\">This API is still supported and behaves the same as before, but will be deprecated in the future. Due to limited support for special characters when filtering recordings by `topic`, it is recommended to use the new [Query Recordings For an Admin or Compliance Officer](/docs/api/v1/recordings/query-recordings-for-an-admin-or-compliance-officer) API instead.</Callout><** \u2026",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /group/recordings`",
+     "location": "parameter `topic` (query) description",
+     "kind": "removed",
+     "snippet": "Recording topic. If specified, the API filters recordings by topic in a case-insensitive manner.",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`GET /recordings`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "**<div><Callout type=\"warning\">This API is still supported and behaves the same as before, but will be deprecated in the future. Due to limited support for special characters when filtering recordings by `topic`, it is recommended to use the new [Query Recordings](/docs/api/v1/recordings/query-recordings) API instead.</Callout></div>** Lists recordings. You \u2026 is not defined.*",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`POST /recordings/accessList`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`POST /recordings/purge`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`POST /recordings/restore`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`POST /recordings/softDelete`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    },
+    {
+     "where": "`POST /recordings/{recordingId}/accessList`",
+     "location": "response 404 description",
+     "kind": "changed",
+     "snippet": "Not ~~Found~~ **Found: The URI requested is invalid or the resource requested, such as a user, does not exist. Also returned when the requested format is not supported by the requested method.**",
+     "also_in": [
+      "Webex Meetings"
+     ]
+    }
+   ],
+   "descriptions_total": 10,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "request-parameter-default-value-added",
+     "endpoint": "GET /meetings",
+     "text": "for the `query` request parameter `meetingType`, default value `meetingSeries` was added"
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

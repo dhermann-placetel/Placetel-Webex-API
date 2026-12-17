@@ -1,0 +1,35 @@
+{
+ "upstream_commit": "b63941d251562bd95c6ff59f5c6bf7c2c097b289",
+ "upstream_date": "2025-08-01T15:09:24Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-08-01 15:09:24 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b63941d251562bd95c6ff59f5c6bf7c2c097b289",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `Workspace Type`",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  }
+ ]
+}

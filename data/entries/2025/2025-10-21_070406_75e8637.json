@@ -1,0 +1,236 @@
+{
+ "upstream_commit": "75e8637882be423a10a8b54377936f5f5801cc52",
+ "upstream_date": "2025-10-21T07:04:06Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-10-21 07:04:05 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/75e8637882be423a10a8b54377936f5f5801cc52",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /identity/organizations/{orgId}/jobs/sendActivationEmails",
+     "summary": "Initiate Bulk Activation Email Resend Job"
+    },
+    {
+     "endpoint": "GET /identity/organizations/{orgId}/jobs/sendActivationEmails/{jobId}/errors",
+     "summary": "Get Bulk Activation Email Resend Job Errors"
+    },
+    {
+     "endpoint": "GET /identity/organizations/{orgId}/jobs/sendActivationEmails/{jobId}/status",
+     "summary": "Get Bulk Activation Email Resend Job Status"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `ErrorMessageObject`",
+     "location": "field `locationId` description",
+     "kind": "changed",
+     "snippet": "~~Error~~ **Not** ~~messages describing the location ID in which the error occurs.~~ **used.**"
+    },
+    {
+     "where": "schema `ErrorObject`",
+     "location": "description",
+     "kind": "removed",
+     "snippet": "Error details object containing error information."
+    },
+    {
+     "where": "schema `ErrorObject`",
+     "location": "field `key` description",
+     "kind": "changed",
+     "snippet": "HTTP ~~error~~ **status** code."
+    },
+    {
+     "where": "schema `ErrorObject`",
+     "location": "field `message` description",
+     "kind": "changed",
+     "snippet": "~~Message~~ **List** ~~string with further~~ **of** error ~~information.~~ **messages.**"
+    },
+    {
+     "where": "schema `ErrorResponseObject`",
+     "location": "field `items` description",
+     "kind": "removed",
+     "snippet": "Array of error items for failed operations."
+    },
+    {
+     "where": "schema `ItemObject`",
+     "location": "field `error` description",
+     "kind": "added",
+     "snippet": "Error details."
+    },
+    {
+     "where": "schema `ItemObject`",
+     "location": "field `itemNumber` description",
+     "kind": "changed",
+     "snippet": "Index of ~~error number.~~ **error.**"
+    },
+    {
+     "where": "schema `ItemObject`",
+     "location": "field `trackingId` description",
+     "kind": "changed",
+     "snippet": "Unique identifier to track the HTTP ~~requests.~~ **request.**"
+    }
+   ],
+   "descriptions_total": 8,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [
+    {
+     "endpoint": "POST /identity/organizations/{orgId}/jobs/sendActivationEmails",
+     "summary": "Initiate Bulk Activation Email Resend Job",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /identity/organizations/{orgId}/jobs/sendActivationEmails/{jobId}/errors",
+     "summary": "Get Bulk Activation Email Resend Job Errors",
+     "deprecated_first": false
+    },
+    {
+     "endpoint": "GET /identity/organizations/{orgId}/jobs/sendActivationEmails/{jobId}/status",
+     "summary": "Get Bulk Activation Email Resend Job Status",
+     "deprecated_first": false
+    }
+   ],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "response-property-became-not-enum",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix",
+     "text": "removed the enum constraint from the `items/jobExecutionStatus/items/statusMessage` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-not-enum",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix",
+     "text": "removed the enum constraint from the `items/jobExecutionStatus/items/stepExecutionStatuses/items/exitCode` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-not-enum",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix",
+     "text": "removed the enum constraint from the `items/jobExecutionStatus/items/stepExecutionStatuses/items/statusMessage` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-not-enum",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}",
+     "text": "removed the enum constraint from the `jobExecutionStatus/items/statusMessage` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-not-enum",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}",
+     "text": "removed the enum constraint from the `jobExecutionStatus/items/stepExecutionStatuses/items/exitCode` response property for the response status `200`"
+    },
+    {
+     "level": "breaking",
+     "id": "response-property-became-not-enum",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}",
+     "text": "removed the enum constraint from the `jobExecutionStatus/items/stepExecutionStatuses/items/statusMessage` response property for the response status `200`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `BulkActivationEmailResendJobCounts`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `BulkActivationEmailResendJobDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `ExecutionStatus`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `StepExecutionStatus`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix",
+     "text": "added the optional property `items/jobExecutionStatus/items/exitCode` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix",
+     "text": "removed the optional property `items/jobExecutionStatus/items/exitCode ExecutionStatus, optional)` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix",
+     "text": "removed the optional property `items/jobExecutionStatus/items/timeElapsed` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}",
+     "text": "added the optional property `jobExecutionStatus/items/exitCode` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}",
+     "text": "removed the optional property `jobExecutionStatus/items/exitCode ExecutionStatus, optional)` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /telephony/config/jobs/updateRoutingPrefix/{jobId}",
+     "text": "removed the optional property `jobExecutionStatus/items/timeElapsed` from the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `JobExecutionStatus`",
+     "location": "field `exitCode` description",
+     "kind": "added",
+     "snippet": "Exit Code for a job."
+    },
+    {
+     "where": "schema `JobExecutionStatus`",
+     "location": "field `exitCode ExecutionStatus, optional)` description",
+     "kind": "removed",
+     "snippet": "Final execution status for the job."
+    },
+    {
+     "where": "schema `JobExecutionStatus`",
+     "location": "field `id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier ~~for~~ **that identifies** each instance of the job."
+    },
+    {
+     "where": "schema `JobExecutionStatus`",
+     "location": "field `lastUpdated` description",
+     "kind": "changed",
+     "snippet": "Last**updated** time **(in UTC format) post one of** the ~~job's~~ **step** execution ~~status was updated in UTC format.~~ **completion.**"
+    },
+    {
+     "where": "schema `JobExecutionStatus`",
+     "location": "field `timeElapsed` description",
+     "kind": "removed",
+     "snippet": "Time lapsed since the job execution started."
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

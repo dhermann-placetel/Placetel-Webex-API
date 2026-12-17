@@ -1,0 +1,439 @@
+{
+ "upstream_commit": "9d67d25472f65772fd984e2403f93ead285b2e5b",
+ "upstream_date": "2026-11-06T21:00:32Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-11-06 21:00:32 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/9d67d25472f65772fd984e2403f93ead285b2e5b",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `WorkspaceCreationRequest`",
+     "location": "field `enhancedAI` description",
+     "kind": "added",
+     "snippet": "To enable Enhanced AI on the workspace, set the enabled flag to true. This can only be applied to a Webex Calling Professional workspace, and you must have a subscription with an Enhanced AI license.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceCreationRequest`",
+     "location": "field `enhancedAI.enabled` description",
+     "kind": "added",
+     "snippet": "Set to `true` to enable Enhanced AI or `false` to disable it and remove its license.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceCreationRequest`",
+     "location": "field `enhancedAI.license` description",
+     "kind": "added",
+     "snippet": "This optional field lets you specify an Enhanced AI license. This is useful if you have multiple subscriptions with Enhanced AI licenses and want to choose a specific license. Omit this field to have a license automatically assigned from your available Enhanced AI licenses.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceUpdateRequest`",
+     "location": "field `enhancedAI` description",
+     "kind": "added",
+     "snippet": "Enhanced AI configuration. Enabling requires a Webex Calling Professional workspace. Omit this object to leave the current configuration unchanged.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceUpdateRequest`",
+     "location": "field `enhancedAI.enabled` description",
+     "kind": "added",
+     "snippet": "Set to `true` to enable Enhanced AI or `false` to disable it and remove its license.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `WorkspaceUpdateRequest`",
+     "location": "field `enhancedAI.license` description",
+     "kind": "added",
+     "snippet": "An Enhanced AI license. Only Enhanced AI licenses are accepted. Specify a license to replace the current Enhanced AI license. If omitted when enabling, the existing license is retained, or a suitable license is selected automatically if none is applied. Not required when disabling.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `enhancedAI` description",
+     "kind": "added",
+     "snippet": "Enhanced AI licensing state. When disabled, this object contains `enabled: false` without a `license`.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `enhancedAI.enabled` description",
+     "kind": "added",
+     "snippet": "Whether an Enhanced AI license is applied to the workspace.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `enhancedAI.license` description",
+     "kind": "added",
+     "snippet": "The applied Enhanced AI license. Present only when `enabled` is `true`. This is the actual applied license, including when a license was selected automatically.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 9,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /telephony/config/autoAttendants/{autoAttendantId}/voicemail/availableMembers",
+     "summary": "Read Available Members for an Auto Attendant Voicemail"
+    },
+    {
+     "endpoint": "GET /telephony/config/huntGroups/{huntGroupId}/voicemail/availableMembers",
+     "summary": "Read Available Members for a Hunt Group Voicemail"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/faxMessage/availableNumbers",
+     "summary": "Read Auto Attendant Fax Message Available Phone Numbers"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/voicemail",
+     "summary": "Read Voicemail Settings for an Auto Attendant"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/voicemail",
+     "summary": "Configure Voicemail Settings for an Auto Attendant"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/voicemail/actions/uploadNoAnswerGreeting/invoke",
+     "summary": "Upload the Voicemail No Answer Greeting for an Auto Attendant"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/voicemail/members",
+     "summary": "Retrieve Members for an Auto Attendant Voicemail"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/voicemail/members",
+     "summary": "Configure Members for an Auto Attendant Voicemail"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}/voicemail/passcode",
+     "summary": "Reset Voicemail Passcode for an Auto Attendant"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/faxMessage/availableNumbers",
+     "summary": "Read Hunt Group Fax Message Available Phone Numbers"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/voicemail",
+     "summary": "Read Voicemail Settings for a Hunt Group"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/voicemail",
+     "summary": "Configure Voicemail Settings for a Hunt Group"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/voicemail/actions/uploadNoAnswerGreeting/invoke",
+     "summary": "Upload the Voicemail No Answer Greeting for a Hunt Group"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/voicemail/members",
+     "summary": "Retrieve Members for a Hunt Group Voicemail"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/voicemail/members",
+     "summary": "Configure Members for a Hunt Group Voicemail"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}/voicemail/passcode",
+     "summary": "Reset Voicemail Passcode for a Hunt Group"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/faxMessage/availableNumbers",
+     "summary": "Read Call Queue Fax Message Available Phone Numbers"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/voicemail",
+     "summary": "Read Voicemail Settings for a Call Queue"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/voicemail",
+     "summary": "Configure Voicemail Settings for a Call Queue"
+    },
+    {
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues/{queueId}/voicemail/actions/uploadNoAnswerGreeting/invoke",
+     "summary": "Upload the Voicemail No Answer Greeting for a Call Queue"
+    },
+    {
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/voicemail/members",
+     "summary": "Retrieve Members for a Call Queue Voicemail"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/voicemail/members",
+     "summary": "Configure Members for a Call Queue Voicemail"
+    },
+    {
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/voicemail/passcode",
+     "summary": "Reset Voicemail Passcode for a Call Queue"
+    },
+    {
+     "endpoint": "GET /telephony/config/queues/{queueId}/voicemail/availableMembers",
+     "summary": "Read Available Members for a Call Queue Voicemail"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-property-became-enum",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/dnis/availableNumbers",
+     "text": "the `phoneNumbers/items/telephonyType` response property for the response status `200` was restricted to a list of enum values"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/dnis/availableNumbers",
+     "text": "the response property `phoneNumbers/items/isMainNumber` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/dnis/availableNumbers",
+     "text": "the response property `phoneNumbers/items/isServiceNumber` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/dnis/availableNumbers",
+     "text": "the response property `phoneNumbers/items/phoneNumber` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/dnis/availableNumbers",
+     "text": "the response property `phoneNumbers/items/state` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/dnis/availableNumbers",
+     "text": "the response property `phoneNumbers/items/telephonyType` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-became-required",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/dnis/availableNumbers",
+     "text": "the response property `phoneNumbers/items/tollFreeNumber` became required for the status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the optional property `items/items/enhancedAI` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /workspaces",
+     "text": "added the new optional request property `enhancedAI`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the optional property `enhancedAI` to the response with the `201` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added the optional property `enhancedAI` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the new optional request property `enhancedAI`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the optional property `enhancedAI` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /workspaces/{workspaceId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Shows details for \u2026 in the URI.**`enhancedAI.enabled` indicates whether a license is applied to the workspace. When `true`, `enhancedAI.license` contains the applied license, including a license selected automatically.**",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "where": "`GET /workspaces`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "List workspaces. Use \u2026 type and/or capacity.**`enhancedAI.enabled` indicates whether a license is applied to the workspace. When `true`, `enhancedAI.license` contains the applied license, including a license selected automatically.**",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "where": "`POST /workspaces`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Create a workspace. \u2026 type is `webexCalling`.*** Enabling Enhanced AI requires `calling.type` to be `webexCalling` with a Professional workspace license. Common Area, Hotdesk Only, and other calling types are not supported. To enable Enhanced AI, set `enhancedAI.enabled` to `true`. Specify an Enhanced AI license in `enhancedAI.license`, or omit `license` to automatically select a license from the** \u2026",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "where": "`PUT /workspaces/{workspaceId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Updates details for \u2026 requests is `webexCalling`.*** Enabling Enhanced AI requires a Webex Calling Professional workspace. Set `enhancedAI.enabled` to `true` to enable it. Providing `enhancedAI.license` replaces the currently applied Enhanced AI license with the specified license. If `license` is omitted, the existing Enhanced AI license is retained; if none is applied, a license is automatically** \u2026",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "where": "schema `AvailablePhoneNumber`",
+     "location": "description",
+     "kind": "added",
+     "snippet": "An available phone number for the hunt group fax message feature."
+    },
+    {
+     "where": "schema `AvailablePhoneNumber`",
+     "location": "field `isMainNumber` description",
+     "kind": "changed",
+     "snippet": "~~Flag~~ **If** ~~to indicate if~~ **`true`,** the**phone** number is used as **a** location ~~main number.~~ **CLID.**"
+    },
+    {
+     "where": "schema `AvailablePhoneNumber`",
+     "location": "field `isServiceNumber` description",
+     "kind": "changed",
+     "snippet": "~~Flag~~ **If** ~~to indicate if~~ **`true`,** the**phone** number is a **service number; otherwise, it is a standard number.** Service ~~Number.~~ **numbers are high-utilization or high-concurrency PSTN phone numbers that are neither mobile nor toll-free.**"
+    },
+    {
+     "where": "schema `AvailablePhoneNumber`",
+     "location": "field `phoneNumber` description",
+     "kind": "changed",
+     "snippet": "~~The~~ **A unique identifier for the PSTN** phone number."
+    },
+    {
+     "where": "schema `AvailablePhoneNumber`",
+     "location": "field `state` description",
+     "kind": "changed",
+     "snippet": "~~Defines~~ **Phone** ~~whether~~ **number's** ~~the~~ **state. - `ACTIVE` - Phone** number is **in the** active ~~or~~ **state.** ~~not.~~ **- `INACTIVE` - Phone number is in the inactive state.**"
+    },
+    {
+     "where": "schema `AvailablePhoneNumber`",
+     "location": "field `telephonyType` description",
+     "kind": "changed",
+     "snippet": "~~Define~~ **The telephony** type ~~of~~ **for the** number. ~~Currently~~ **-** ~~API~~ **`PSTN_NUMBER`** ~~supports~~ **-** ~~only~~ **The** ~~PSTN_NUMBER.~~ **object is a PSTN number.**"
+    },
+    {
+     "where": "schema `AvailablePhoneNumber`",
+     "location": "field `tollFreeNumber` description",
+     "kind": "changed",
+     "snippet": "~~Flag~~ **If** ~~to indicate if~~ **`true`,** the**phone** number is ~~toll~~ **a** ~~free.~~ **toll-free number.**"
+    }
+   ],
+   "descriptions_total": 11,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

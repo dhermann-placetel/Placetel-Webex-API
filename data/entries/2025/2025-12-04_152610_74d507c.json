@@ -1,0 +1,837 @@
+{
+ "upstream_commit": "74d507c57688ae07bc16b159f4fbd1fe64b98b9b",
+ "upstream_date": "2025-12-04T15:26:10Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-04 15:26:10 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/74d507c57688ae07bc16b159f4fbd1fe64b98b9b",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /people/{personId}/features/callerId",
+     "text": "added the optional property `dialByFirstName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /people/{personId}/features/callerId",
+     "text": "added the optional property `dialByLastName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /people/{personId}/features/callerId",
+     "text": "added the optional property `directLineCallerIdName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /people/{personId}/features/callerId",
+     "text": "added the new optional request property `dialByFirstName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /people/{personId}/features/callerId",
+     "text": "added the new optional request property `dialByLastName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /people/{personId}/features/callerId",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/autoAttendants",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the optional property `dialByName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the optional property `directLineCallerIdName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/autoAttendants/{autoAttendantId}",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/huntGroups",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/huntGroups",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}",
+     "text": "added the optional property `dialByName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}",
+     "text": "added the optional property `directLineCallerIdName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/huntGroups/{huntGroupId}",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/paging",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/paging",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/paging/{pagingId}",
+     "text": "added the optional property `dialByName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/paging/{pagingId}",
+     "text": "added the optional property `directLineCallerIdName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/paging/{pagingId}",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/paging/{pagingId}",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `dialByName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the optional property `directLineCallerIdName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/voicePortal",
+     "text": "added the optional property `dialByName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/voicePortal",
+     "text": "added the optional property `directLineCallerIdName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/voicePortal",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/voicePortal",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/voicemailGroups",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/config/locations/{locationId}/voicemailGroups",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/voicemailGroups/{voicemailGroupId}",
+     "text": "added the optional property `dialByName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/voicemailGroups/{voicemailGroupId}",
+     "text": "added the optional property `directLineCallerIdName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/voicemailGroups/{voicemailGroupId}",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/voicemailGroups/{voicemailGroupId}",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "added the optional property `dialByFirstName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "added the optional property `dialByLastName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "added the optional property `directLineCallerIdName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "added the new optional request property `dialByFirstName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "added the new optional request property `dialByLastName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/virtualLines/{virtualLineId}/callerId",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces/{workspaceId}/features/callerId",
+     "text": "added the optional property `dialByName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces/{workspaceId}/features/callerId",
+     "text": "added the optional property `directLineCallerIdName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/callerId",
+     "text": "added the new optional request property `dialByName`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /workspaces/{workspaceId}/features/callerId",
+     "text": "added the new optional request property `directLineCallerIdName`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "schema `CallerIdInfo`",
+     "location": "field `dialByFirstName` description",
+     "kind": "added",
+     "snippet": "The first name to be used for dial-by-name functions."
+    },
+    {
+     "where": "schema `CallerIdInfo`",
+     "location": "field `dialByLastName` description",
+     "kind": "added",
+     "snippet": "The last name to be used for dial-by-name functions."
+    },
+    {
+     "where": "schema `CallerIdInfo`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this virtual line."
+    },
+    {
+     "where": "schema `CallerIdInfo`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "Virtual line's Caller \u2026 are not allowed.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByFirstName` instead.**"
+    },
+    {
+     "where": "schema `CallerIdInfo`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Virtual line's Caller \u2026 are not allowed.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByLastName` instead.**"
+    },
+    {
+     "where": "schema `CallerIdPut`",
+     "location": "field `dialByFirstName` description",
+     "kind": "added",
+     "snippet": "Sets or clears the first name to be used for dial-by-name functions. To clear the `dialByFirstName`, the attribute must be set to null or empty string. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `CallerIdPut`",
+     "location": "field `dialByLastName` description",
+     "kind": "added",
+     "snippet": "Sets or clears the last name to be used for dial-by-name functions. To clear the `dialByLastName`, the attribute must be set to null or empty string. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `CallerIdPut`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this virtual line."
+    },
+    {
+     "where": "schema `CallerIdPut`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "Virtual line's Caller \u2026 are not allowed.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByFirstName` instead.**"
+    },
+    {
+     "where": "schema `CallerIdPut`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Virtual line's Caller \u2026 are not allowed.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByLastName` instead.**"
+    },
+    {
+     "where": "schema `CreateCallQueueEssentialsObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `CreateCallQueueEssentialsObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this call queue."
+    },
+    {
+     "where": "schema `CreateCallQueueEssentialsObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name to \u2026 Defaults to \".\".**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `CreateCallQueueEssentialsObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name to \u2026 call group name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `CreateHuntGroupObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `CreateHuntGroupObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this hunt group."
+    },
+    {
+     "where": "schema `CreateHuntGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name to \u2026 Defaults to `.`.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `CreateHuntGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name to \u2026 call group name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetAutoAttendantObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions."
+    },
+    {
+     "where": "schema `GetAutoAttendantObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this auto attendant."
+    },
+    {
+     "where": "schema `GetAutoAttendantObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name defined for an auto attendant.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetAutoAttendantObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name defined for an auto attendant.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this call queue."
+    },
+    {
+     "where": "schema `GetCallQueueObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name to \u2026 Defaults to `.`.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetCallQueueObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name to \u2026 call group name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetHuntGroupObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions."
+    },
+    {
+     "where": "schema `GetHuntGroupObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this hunt group."
+    },
+    {
+     "where": "schema `GetHuntGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name to \u2026 Defaults to `.`.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetHuntGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name to \u2026 call group name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetLocationVoicemailGroupObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions."
+    },
+    {
+     "where": "schema `GetLocationVoicemailGroupObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this voicemail group."
+    },
+    {
+     "where": "schema `GetLocationVoicemailGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "Voicemail group caller ID first name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetLocationVoicemailGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Voicemail group called ID last name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetPagingGroupObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions."
+    },
+    {
+     "where": "schema `GetPagingGroupObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this Group Paging."
+    },
+    {
+     "where": "schema `GetPagingGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name that \u2026 length is 64.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetPagingGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name that \u2026 length is 64.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetVoicePortalObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions."
+    },
+    {
+     "where": "schema `GetVoicePortalObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this voice portal."
+    },
+    {
+     "where": "schema `GetVoicePortalObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "Caller ID First Name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `GetVoicePortalObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Caller ID Last Name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `ModifyAutoAttendantObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "Sets or clears the name to be used for dial by name functions. To clear the `dialByName`, the attribute must be set to null or empty string. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `ModifyAutoAttendantObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this auto attendant."
+    },
+    {
+     "where": "schema `ModifyAutoAttendantObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name defined for an auto attendant.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `ModifyAutoAttendantObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name defined for an auto attendant.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `ModifyCallQueueObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "Sets or clears the name to be used for dial by name functions. To clear the `dialByName`, the attribute must be set to null or empty string. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `ModifyCallQueueObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this call queue."
+    },
+    {
+     "where": "schema `ModifyCallQueueObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name to \u2026 Defaults to `.`.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `ModifyCallQueueObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name to \u2026 call group name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `ModifyHuntGroupObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "Sets or clears the name to be used for dial by name functions. To clear the `dialByName`, the attribute must be set to null or empty string. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `ModifyHuntGroupObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this hunt group."
+    },
+    {
+     "where": "schema `ModifyHuntGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name to \u2026 Defaults to `.`.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `ModifyHuntGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name to \u2026 call group name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `ModifyPlaceCallerIdGet`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "Sets or clears the name to be used for dial by name functions. To clear the `dialByName`, the attribute must be set to null or empty string. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `ModifyPlaceCallerIdGet`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this workspace."
+    },
+    {
+     "where": "schema `ModifyPlaceCallerIdGet`",
+     "location": "field `displayDetail` description",
+     "kind": "changed",
+     "snippet": "Workspace's caller ID display details.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `ModifyPlaceCallerIdGet`",
+     "location": "field `displayName` description",
+     "kind": "changed",
+     "snippet": "Workspace's caller ID display name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PlaceCallerIdGet`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions."
+    },
+    {
+     "where": "schema `PlaceCallerIdGet`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this workspace."
+    },
+    {
+     "where": "schema `PlaceCallerIdGet`",
+     "location": "field `displayDetail` description",
+     "kind": "changed",
+     "snippet": "Workspace's caller ID \u2026 Default is `.`.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PlaceCallerIdGet`",
+     "location": "field `displayName` description",
+     "kind": "changed",
+     "snippet": "Workspace's caller ID display name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PostAutoAttendantObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `PostAutoAttendantObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this auto attendant."
+    },
+    {
+     "where": "schema `PostAutoAttendantObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name defined for an auto attendant.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PostAutoAttendantObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name defined for an auto attendant.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PostLocationVoicemailGroupObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `PostLocationVoicemailGroupObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this voicemail group."
+    },
+    {
+     "where": "schema `PostLocationVoicemailGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "Set voicemail group caller ID first name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PostLocationVoicemailGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Set voicemail group called ID last name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PostPagingGroupObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "The name to be used for dial by name functions. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `PostPagingGroupObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this paging group."
+    },
+    {
+     "where": "schema `PostPagingGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name that \u2026 length is 64.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PostPagingGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name that \u2026 length is 64.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PutLocationVoicemailGroupObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "Sets or clears the name to be used for dial by name functions. To clear the `dialByName`, the attribute must be set to null or empty string. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `PutLocationVoicemailGroupObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this voicemail group."
+    },
+    {
+     "where": "schema `PutLocationVoicemailGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "Set the voicemail \u2026 ID first name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PutLocationVoicemailGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Set the voicemail \u2026 ID last name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PutVoicePortalObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "Sets or clears the name to be used for dial by name functions. To clear the `dialByName`, the attribute must be set to null or empty string. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `PutVoicePortalObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this voice portal."
+    },
+    {
+     "where": "schema `PutVoicePortalObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "Caller ID First Name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `PutVoicePortalObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Caller ID Last Name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `UpdatePagingGroupObject`",
+     "location": "field `dialByName` description",
+     "kind": "added",
+     "snippet": "Sets or clears the name to be used for dial by name functions. To clear the `dialByName`, the attribute must be set to null or empty string. Characters of `%`, `+`, `\\`, `\"` and Unicode characters are not allowed."
+    },
+    {
+     "where": "schema `UpdatePagingGroupObject`",
+     "location": "field `directLineCallerIdName` description",
+     "kind": "added",
+     "snippet": "Settings for the direct line caller ID name to be shown for this paging group."
+    },
+    {
+     "where": "schema `UpdatePagingGroupObject`",
+     "location": "field `firstName` description",
+     "kind": "changed",
+     "snippet": "First name to \u2026 Defaults to \".\".**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    },
+    {
+     "where": "schema `UpdatePagingGroupObject`",
+     "location": "field `lastName` description",
+     "kind": "changed",
+     "snippet": "Last name to \u2026 call group name.**This field has been deprecated. Please use `directLineCallerIdName` and `dialByName` instead.**"
+    }
+   ],
+   "descriptions_total": 86,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "upstream_commit": "b1c3943539e088525cb18b8ad1643320b1f91478",
+ "upstream_date": "2026-02-20T07:44:07Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-20 07:44:07 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/b1c3943539e088525cb18b8ad1643320b1f91478",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /telephony/calls/pull",
+     "summary": "Pull"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/calls",
+     "text": "added the new optional `query` request parameter `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/answer",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/bargeIn",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/dial",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/divert",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/hangup",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/hold",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/mute",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/park",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/pauseRecording",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/pickup",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/push",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/reject",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/resume",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/resumeRecording",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/retrieve",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/startRecording",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/stopRecording",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/transfer",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/transmitDtmf",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/calls/unmute",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/calls/{callId}",
+     "text": "added the new optional `query` request parameter `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "DELETE /telephony/conference",
+     "text": "added the new optional `query` request parameter `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/conference",
+     "text": "added the new optional `query` request parameter `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/conference",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/conference/addParticipant",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "POST /telephony/conference/hold",
+     "text": "added the new optional `query` request parameter `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "POST /telephony/conference/resume",
+     "text": "added the new optional `query` request parameter `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/voiceMessages",
+     "text": "added the new optional `query` request parameter `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/voiceMessages/markAsRead",
+     "text": "added the new optional request property `lineOwnerId`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "POST /telephony/voiceMessages/markAsUnread",
+     "text": "added the new optional request property `lineOwnerId`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/conference`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`GET /telephony/calls/{callId}`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`GET /telephony/calls`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`GET /telephony/conference`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`GET /telephony/voiceMessages`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/answer`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/bargeIn`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/bargeIn`",
+     "location": "response 201 \u203a field `callSessionId` description",
+     "kind": "changed",
+     "snippet": "A ~~unqiue~~ **unique** identifier for the \u2026 same call session."
+    },
+    {
+     "where": "`POST /telephony/calls/dial`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/divert`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/hangup`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/hold`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/mute`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/park`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/pauseRecording`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/pickup`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/pickup`",
+     "location": "response 201 \u203a field `callSessionId` description",
+     "kind": "changed",
+     "snippet": "A ~~unqiue~~ **unique** identifier for the \u2026 same call session."
+    },
+    {
+     "where": "`POST /telephony/calls/push`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/reject`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/resumeRecording`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/resume`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/retrieve`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/retrieve`",
+     "location": "response 201 \u203a field `callSessionId` description",
+     "kind": "changed",
+     "snippet": "A ~~unqiue~~ **unique** identifier for the \u2026 same call session."
+    },
+    {
+     "where": "`POST /telephony/calls/startRecording`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/stopRecording`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/transfer`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/transmitDtmf`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/calls/unmute`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/conference/addParticipant`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/conference/hold`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/conference/resume`",
+     "location": "parameter `lineOwnerId` (query) description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/conference`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/voiceMessages/markAsRead`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    },
+    {
+     "where": "`POST /telephony/voiceMessages/markAsUnread`",
+     "location": "request body \u203a field `lineOwnerId` description",
+     "kind": "added",
+     "snippet": "The ID of a user, workspace, or virtual line for which there is a secondary line on a device owned by the user invoking the API."
+    }
+   ],
+   "descriptions_total": 34,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

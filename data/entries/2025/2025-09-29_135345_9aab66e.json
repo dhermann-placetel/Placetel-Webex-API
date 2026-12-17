@@ -1,0 +1,177 @@
+{
+ "upstream_commit": "9aab66eaa856fbe4fe51122d44cbae52943bd92f",
+ "upstream_date": "2025-09-29T13:53:45Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-29 13:53:45 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/9aab66eaa856fbe4fe51122d44cbae52943bd92f",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/operatingModes/availableOperatingModes",
+     "text": "API operation id `Retrieve the List of Available Operating Modes in a Location.` removed and replaced with `Retrieve the List of Available Operating Modes in a Location`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/operatingModes",
+     "text": "API operation id `Read the List of Operating Modes.` removed and replaced with `Read the List of Operating Modes`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/operatingModes/",
+     "text": "API operation id `Create an Operating Mode.` removed and replaced with `Create an Operating Mode`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/operatingModes/{modeId}",
+     "text": "API operation id `Delete an Operating Mode.` removed and replaced with `Delete an Operating Mode`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/operatingModes/{modeId}",
+     "text": "API operation id `Get Details for an Operating Mode.` removed and replaced with `Get Details for an Operating Mode`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/operatingModes/{modeId}",
+     "text": "API operation id `Modify an Operating Mode.` removed and replaced with `Modify an Operating Mode`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/operatingModes/{modeId}/holidays",
+     "text": "API operation id `Create an Operating Mode Holiday.` removed and replaced with `Create an Operating Mode Holiday`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "DELETE /telephony/config/operatingModes/{modeId}/holidays/{holidayId}",
+     "text": "API operation id `Delete an Operating Mode Holiday.` removed and replaced with `Delete an Operating Mode Holiday`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/operatingModes/{modeId}/holidays/{holidayId}",
+     "text": "API operation id `Get details for an Operating Mode Holiday.` removed and replaced with `Get details for an Operating Mode Holiday`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/operatingModes/{modeId}/holidays/{holidayId}",
+     "text": "API operation id `Modify an Operating Mode Holiday.` removed and replaced with `Modify an Operating Mode Holiday`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/availableFeatures",
+     "text": "API operation id `Retrieve the List of Available Features.` removed and replaced with `Retrieve the List of Available Features`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/people/{personId}/modeManagement/features",
+     "text": "API operation id `Retrieve the List of Features Assigned to a User for Mode Management.` removed and replaced with `Retrieve the List of Features Assigned to a User for Mode Management`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/people/{personId}/modeManagement/features",
+     "text": "API operation id `Assign a List of Features to a User for Mode Management.` removed and replaced with `Assign a List of Features to a User for Mode Management`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/config/operatingModes/{modeId}/holidays/{holidayId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete an Operating Mode ~~Holiday.~~ **Holiday**"
+    },
+    {
+     "where": "`DELETE /telephony/config/operatingModes/{modeId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Delete an Operating ~~Mode.~~ **Mode**"
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/operatingModes/availableOperatingModes`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Retrieve the List \u2026 Modes in a ~~Location.~~ **Location**"
+    },
+    {
+     "where": "`GET /telephony/config/operatingModes/{modeId}/holidays/{holidayId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get details for an Operating Mode ~~Holiday.~~ **Holiday**"
+    },
+    {
+     "where": "`GET /telephony/config/operatingModes/{modeId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get Details for an Operating ~~Mode.~~ **Mode**"
+    },
+    {
+     "where": "`GET /telephony/config/operatingModes`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Read the List of Operating ~~Modes.~~ **Modes**"
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/modeManagement/availableFeatures`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Retrieve the List of Available ~~Features.~~ **Features**"
+    },
+    {
+     "where": "`GET /telephony/config/people/{personId}/modeManagement/features`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Retrieve the List \u2026 User for Mode ~~Management.~~ **Management**"
+    },
+    {
+     "where": "`POST /telephony/config/operatingModes/`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Create an Operating ~~Mode.~~ **Mode**"
+    },
+    {
+     "where": "`POST /telephony/config/operatingModes/{modeId}/holidays`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Create an Operating Mode ~~Holiday.~~ **Holiday**"
+    },
+    {
+     "where": "`PUT /telephony/config/operatingModes/{modeId}/holidays/{holidayId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Modify an Operating Mode ~~Holiday.~~ **Holiday**"
+    },
+    {
+     "where": "`PUT /telephony/config/operatingModes/{modeId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Modify an Operating ~~Mode.~~ **Mode**"
+    },
+    {
+     "where": "`PUT /telephony/config/people/{personId}/modeManagement/features`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Assign a List \u2026 User for Mode ~~Management.~~ **Management**"
+    }
+   ],
+   "descriptions_total": 13,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

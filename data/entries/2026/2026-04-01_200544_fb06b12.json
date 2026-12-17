@@ -1,0 +1,453 @@
+{
+ "upstream_commit": "fb06b12858030e35f0d74a27dffaf269b8f66477",
+ "upstream_date": "2026-04-01T20:05:44Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-01 20:05:44 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/fb06b12858030e35f0d74a27dffaf269b8f66477",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/cxEssentials/locations/{locationId}/queues/{queueId}/wrapup/settings",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/cxEssentials/locations/{locationId}/queues/{queueId}/wrapup/settings",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/cxEssentials/locations/{locationId}/queues/{queueId}/wrapup/settings",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/cxEssentials/locations/{locationId}/queues/{queueId}/wrapup/settings",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/cxEssentials/wrapup/reasons",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/cxEssentials/wrapup/reasons",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/cxEssentials/wrapup/reasons",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/cxEssentials/wrapup/reasons",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "POST /telephony/config/cxEssentials/wrapup/reasons/actions/validateName/invoke",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "POST /telephony/config/cxEssentials/wrapup/reasons/actions/validateName/invoke",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "DELETE /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "DELETE /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}/availableQueues",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/cxEssentials/wrapup/reasons/{wrapupReasonId}/availableQueues",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/cxEssentials/agents/availableAgents",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/cxEssentials/agents/availableAgents",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/locations/{locationId}/queues",
+     "text": "API operation id `Create a Call Queue with Customer Experience Essentials` removed and replaced with `Create a Call Queue with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}",
+     "text": "API operation id `Get Details for a Call Queue with Customer Experience Essentials` removed and replaced with `Get Details for a Call Queue with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/cxEssentials/screenPop",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/cxEssentials/screenPop",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-added",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/cxEssentials/screenPop",
+     "text": "API tag `Features: Customer Assist` added"
+    },
+    {
+     "level": "info",
+     "id": "api-tag-removed",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/cxEssentials/screenPop",
+     "text": "API tag `Features: Customer Experience Essentials` removed"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/queues",
+     "text": "API operation id `Read the List of Call Queues with Customer Experience Essentials` removed and replaced with `Read the List of Call Queues with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/queues/agents",
+     "text": "API operation id `Read the List of Call Queue Agents with Customer Experience Essentials` removed and replaced with `Read the List of Call Queue Agents with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/queues/agents/{id}",
+     "text": "API operation id `Get Details for a Call Queue Agent with Customer Experience Essentials` removed and replaced with `Get Details for a Call Queue Agent with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/queues/agents/{id}/settings",
+     "text": "API operation id `Update an Agent's Settings of One or More Call Queues with Customer Experience Essentials` removed and replaced with `Update an Agent's Settings of One or More Call Queues with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/supervisors",
+     "text": "API operation id `Get List of Supervisors with Customer Experience Essentials` removed and replaced with `Get List of Supervisors with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "POST /telephony/config/supervisors",
+     "text": "API operation id `Create a Supervisor with Customer Experience Essentials` removed and replaced with `Create a Supervisor with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/supervisors/availableAgents",
+     "text": "API operation id `List Available Agents with Customer Experience Essentials` removed and replaced with `List Available Agents with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/supervisors/availableSupervisors",
+     "text": "API operation id `List Available Supervisors with Customer Experience Essentials` removed and replaced with `List Available Supervisors with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "GET /telephony/config/supervisors/{supervisorId}",
+     "text": "API operation id `GET Supervisor Detail with Customer Experience Essentials` removed and replaced with `GET Supervisor Detail with Customer Assist`"
+    },
+    {
+     "level": "info",
+     "id": "api-operation-id-removed",
+     "endpoint": "PUT /telephony/config/supervisors/{supervisorId}",
+     "text": "API operation id `Assign or Unassign Agents to Supervisor with Customer Experience Essentials` removed and replaced with `Assign or Unassign Agents to Supervisor with Customer Assist`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/cxEssentials/agents/availableAgents`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Return a list \u2026 agents with Customer ~~Experience Essentials~~ **Assist** license in a \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/cxEssentials/agents/availableAgents`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Returns only the \u2026 agents with Customer ~~Experience Essentials~~ **Assist** license when `true`, \u2026 Experience Basic license."
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/queues/{queueId}`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Must be set \u2026 queue with Customer ~~Experience Essentials~~ **Assist** license. This can \u2026 set to `false`."
+    },
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/queues/{queueId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get Details for \u2026 Queue with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`GET /telephony/config/queues/agents/{id}`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Must be set \u2026 agent with Customer ~~Experience Essentials~~ **Assist** license. This can \u2026 set to `false`."
+    },
+    {
+     "where": "`GET /telephony/config/queues/agents/{id}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get Details for \u2026 Agent with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`GET /telephony/config/queues/agents`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Returns only the \u2026 queues with Customer ~~Experience Essentials~~ **Assist** license when `true`, \u2026 Basic call queues."
+    },
+    {
+     "where": "`GET /telephony/config/queues/agents`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Read the List \u2026 Agents with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`GET /telephony/config/queues`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Returns only the \u2026 queues with Customer ~~Experience Essentials~~ **Assist** license when `true`, \u2026 Basic call queues."
+    },
+    {
+     "where": "`GET /telephony/config/queues`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Read the List \u2026 Queues with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/availableAgents`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Returns only the \u2026 agents with Customer ~~Experience Essentials~~ **Assist** license, when `true`. \u2026 Experience Basic license."
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/availableAgents`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "List Available Agents with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/availableSupervisors`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Returns only the \u2026 supervisors with Customer ~~Experience Essentials~~ **Assist** license, when `true`. \u2026 Experience Basic license."
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/availableSupervisors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "List Available Supervisors with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/{supervisorId}`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Must be set \u2026 supervisor with Customer ~~Experience Essentials~~ **Assist** license. This can \u2026 set to `false`."
+    },
+    {
+     "where": "`GET /telephony/config/supervisors/{supervisorId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "GET Supervisor Detail with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`GET /telephony/config/supervisors`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Returns only the \u2026 supervisors with Customer ~~Experience Essentials~~ **Assist** license, when `true`. \u2026 Experience Basic license."
+    },
+    {
+     "where": "`GET /telephony/config/supervisors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Get List of Supervisors with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/queues`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Creates a Customer ~~Experience Essentials~~ **Assist** call queue, when \u2026 This requires Customer ~~Experience Essentials~~ **Assist** licensed agents."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/queues`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Create a Call Queue with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`POST /telephony/config/supervisors`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Creates a Customer ~~Experience Essentials~~ **Assist** queue supervisor, when `true`. Customer ~~Experience Essentials~~ **Assist** queue supervisors must have a Customer ~~Experience Essentials~~ **Assist** license."
+    },
+    {
+     "where": "`POST /telephony/config/supervisors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Create a Supervisor with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`PUT /telephony/config/queues/agents/{id}/settings`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Must be set \u2026 that has Customer ~~Experience Essentials~~ **Assist** license. This can \u2026 set to `false`."
+    },
+    {
+     "where": "`PUT /telephony/config/queues/agents/{id}/settings`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Update an Agent's \u2026 Queues with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "`PUT /telephony/config/supervisors/{supervisorId}`",
+     "location": "parameter `hasCxEssentials` (query) description",
+     "kind": "changed",
+     "snippet": "Must be set \u2026 supervisor with Customer ~~Experience Essentials~~ **Assist** license. This can \u2026 set to `false`."
+    },
+    {
+     "where": "`PUT /telephony/config/supervisors/{supervisorId}`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Assign or Unassign \u2026 Supervisor with Customer ~~Experience Essentials~~ **Assist**"
+    },
+    {
+     "where": "schema `GetAvailableAgentsCallQueueObject`",
+     "location": "field `hasCxEssentials` description",
+     "kind": "changed",
+     "snippet": "Denotes whether the agent has Customer ~~Experience Essentials~~ **Assist** license."
+    },
+    {
+     "where": "schema `GetCallQueueEssentialsObject`",
+     "location": "field `hasCxEssentials` description",
+     "kind": "changed",
+     "snippet": "Denotes if the call queue has Customer ~~Experience Essentials~~ **Assist** license."
+    },
+    {
+     "where": "schema `ListCallQueueEssentialsObject`",
+     "location": "field `hasCxEssentials` description",
+     "kind": "changed",
+     "snippet": "Denotes if the call queue has Customer ~~Experience Essentials~~ **Assist** license."
+    }
+   ],
+   "descriptions_total": 29,
+   "file": "webex-cloud-calling.json"
+  },
+  {
+   "area": "Webex Wholesale",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`POST /wholesale/subscribers/validate`",
+     "location": "request body \u203a field `package` description",
+     "kind": "changed",
+     "snippet": "The Webex Wholesale \u2026 `cx_essentials` - Customer ~~Experience Essentials~~ **Assist** Package. * `webex_calling_standard` \u2026 Calling Standard Package."
+    },
+    {
+     "where": "`POST /wholesale/subscribers`",
+     "location": "request body \u203a field `package` description",
+     "kind": "changed",
+     "snippet": "The Webex Wholesale \u2026 `cx_essentials` - Customer ~~Experience Essentials~~ **Assist** Package. * `webex_calling_standard` \u2026 Calling Standard Package."
+    },
+    {
+     "where": "schema `Subscriber`",
+     "location": "field `package` description",
+     "kind": "changed",
+     "snippet": "The Webex Wholesale \u2026 `cx_essentials` - Customer ~~Experience Essentials~~ **Assist** Package. * `webex_calling_standard` \u2026 Calling Standard Package."
+    },
+    {
+     "where": "schema `WholesalePackagesCustomer`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `common_area_calling` - \u2026 `cx_essentials` - Customer ~~Experience Essentials~~ **Assist** Package. * `webex_calling_standard` \u2026 AI Agent Package."
+    },
+    {
+     "where": "schema `WholesalePackagesSubscriber`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `webex_calling` - \u2026 `cx_essentials` - Customer ~~Experience Essentials~~ **Assist** Package. * `webex_calling_standard` \u2026 Standard Agent Package."
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-wholesale.json"
+  }
+ ]
+}

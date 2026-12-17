@@ -1,0 +1,31 @@
+{
+ "upstream_commit": "7c74b015b4a814fbf67e6cb6c6ae7bad02448f38",
+ "upstream_date": "2026-04-07T08:57:30Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-07 08:57:30 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/7c74b015b4a814fbf67e6cb6c6ae7bad02448f38",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`GET /people`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "List people in \u2026 users in a ~~location or with a specific phone number.~~ **location.** Admin users will \u2026 split into [pages](/docs/basics#pagination).",
+     "also_in": [
+      "Webex Cloud Calling",
+      "Webex Meetings",
+      "Webex Messaging"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-admin.json"
+  }
+ ]
+}

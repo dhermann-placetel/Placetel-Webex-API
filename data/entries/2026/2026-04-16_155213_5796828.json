@@ -1,0 +1,38 @@
+{
+ "upstream_commit": "5796828979018a1e5762342809e392a0bdda020c",
+ "upstream_date": "2026-04-16T15:52:13Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-04-16 15:52:13 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/5796828979018a1e5762342809e392a0bdda020c",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `CallerIdType`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "* `DEFAULT_CLID` - \u2026 is an additional ~~number~~ **external** caller ~~ID.~~ **ID phone number available for the user.** * `CALL_QUEUE` - \u2026 a hunt group."
+    },
+    {
+     "where": "schema `SelectedCallerIdSettingsPut`",
+     "location": "field `selected.directNumber` description",
+     "kind": "changed",
+     "snippet": "Direct number of the selected caller ID. ~~Mandatory~~ **Required only** when setting ADDITIONAL_CLID **as the selected** caller ID."
+    },
+    {
+     "where": "schema `SelectedCallerIdSettingsPut`",
+     "location": "field `selected.id` description",
+     "kind": "changed",
+     "snippet": "Unique identifier of the selected caller ID **(HuntGroup / CallQueue)** config. ~~Mandatory~~ **Required only** when setting `CALL_QUEUE` or `HUNT_GROUP` caller IDs."
+    }
+   ],
+   "descriptions_total": 3,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

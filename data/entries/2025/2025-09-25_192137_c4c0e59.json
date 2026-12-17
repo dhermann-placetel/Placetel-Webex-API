@@ -1,0 +1,32 @@
+{
+ "upstream_commit": "c4c0e59c16e8535f999c3ba4e542a94588eefc15",
+ "upstream_date": "2025-09-25T19:21:37Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-09-25 19:21:37 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/c4c0e59c16e8535f999c3ba4e542a94588eefc15",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /Schemas/SCIM2/Group",
+     "summary": "Get Group Schema"
+    },
+    {
+     "endpoint": "GET /Schemas/SCIM2/User",
+     "summary": "Get User Schema"
+    },
+    {
+     "endpoint": "GET /Schemas/SCIM2/{schemaId}",
+     "summary": "Get Schema using Group Schema ID"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  }
+ ]
+}

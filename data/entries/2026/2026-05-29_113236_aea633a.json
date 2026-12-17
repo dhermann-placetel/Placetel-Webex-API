@@ -1,0 +1,291 @@
+{
+ "upstream_commit": "aea633a863d65dc0730261231469a606d78aa421",
+ "upstream_date": "2026-05-29T11:32:36Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-05-29 11:32:36 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/aea633a863d65dc0730261231469a606d78aa421",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "breaking",
+     "id": "request-parameter-type-changed",
+     "endpoint": "GET /telephony/config/jobs/numbers/manageNumbers",
+     "text": "for the `query` request parameter `max`, the `type` was changed from `number` to `integer`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-type-changed",
+     "endpoint": "GET /telephony/config/jobs/numbers/manageNumbers",
+     "text": "for the `query` request parameter `start`, the `type` was changed from `number` to `integer`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-type-changed",
+     "endpoint": "GET /telephony/config/jobs/numbers/manageNumbers/{jobId}/errors",
+     "text": "for the `query` request parameter `max`, the `type` was changed from `number` to `integer`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-type-changed",
+     "endpoint": "GET /telephony/config/jobs/numbers/manageNumbers/{jobId}/errors",
+     "text": "for the `query` request parameter `start`, the `type` was changed from `number` to `integer`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-type-changed",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "for the `query` request parameter `max`, the `type` was changed from `number` to `integer`"
+    },
+    {
+     "level": "breaking",
+     "id": "request-parameter-type-changed",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "for the `query` request parameter `start`, the `type` was changed from `number` to `integer`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "the `instanceId` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "POST /telephony/config/jobs/devices/callDeviceSettings",
+     "text": "the `jobExecutionStatus/items/id` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/jobs/devices/callDeviceSettings/{jobId}",
+     "text": "the `instanceId` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "POST /telephony/config/jobs/numbers/manageNumbers",
+     "text": "added the new optional `query` request parameter `orgId`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "POST /telephony/config/jobs/numbers/manageNumbers",
+     "text": "the `instanceId` response's property `type` was narrowed from `number` to `integer` for status `201`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "POST /telephony/config/jobs/numbers/manageNumbers",
+     "text": "the `jobExecutionStatus/items/id` response's property `type` was narrowed from `number` to `integer` for status `201`"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/config/jobs/numbers/manageNumbers/{jobId}",
+     "text": "added the new optional `query` request parameter `orgId`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/jobs/numbers/manageNumbers/{jobId}",
+     "text": "the `instanceId` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/externalCallerId/availableNumbers",
+     "text": "added the required property `phoneNumbers/items/isReservedNumber` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-parameter",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "added the new optional `query` request parameter `reservedNumber`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "added the optional property `count/reservedNumber` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "the `count/assigned` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "the `count/extensionOnly` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "the `count/inActive` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "the `count/mobileNumber` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "the `count/serviceNumber` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "the `count/tollFreeNumbers` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "the `count/total` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "the `count/unAssigned` response's property `type` was narrowed from `number` to `integer` for status `200`"
+    },
+    {
+     "level": "info",
+     "id": "response-required-property-added",
+     "endpoint": "GET /telephony/config/numbers",
+     "text": "added the required property `phoneNumbers/items/isReservedNumber` to the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`DELETE /telephony/config/locations/{locationId}/numbers`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Remove ~~phone~~ **Phone** ~~numbers~~ **Numbers** from a ~~location~~ **Location**"
+    },
+    {
+     "where": "`GET /telephony/config/jobs/numbers/manageNumbers/{jobId}/errors`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "List Manage Numbers Job ~~errors~~ **Errors**"
+    },
+    {
+     "where": "`GET /telephony/config/jobs/numbers/manageNumbers/{jobId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Returns the status \u2026 of the job.**Use this API to monitor a Manage Numbers job after it has been initiated.** This API requires \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`GET /telephony/config/jobs/numbers/manageNumbers/{jobId}`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "added",
+     "snippet": "Retrieve job details for this organization."
+    },
+    {
+     "where": "`GET /telephony/config/numbers`",
+     "location": "parameter `reservedNumber` (query) description",
+     "kind": "added",
+     "snippet": "Filters reserved phone numbers. When set to `true`, returns only reserved phone numbers. When set to `false`, returns only non-reserved phone numbers. When omitted, no reserved-number filter is applied. Reserved numbers cannot be assigned to people, features, or services. This parameter cannot be used along with the `available` filter, whether `available` is set to `true` for available numbers or \u2026"
+    },
+    {
+     "where": "`POST /telephony/config/actions/validateNumbers/invoke`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Validate ~~phone~~ **Phone** ~~numbers~~ **Numbers**"
+    },
+    {
+     "where": "`POST /telephony/config/jobs/numbers/manageNumbers/{jobId}/actions/pause/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Pause the running \u2026 can be resumed.**Use this API when a Manage Numbers job must be temporarily stopped before completion.** This API requires \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`POST /telephony/config/jobs/numbers/manageNumbers/{jobId}/actions/resume/invoke`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Resume the paused \u2026 can be resumed.**Use this API to continue processing a Manage Numbers job that was previously paused.** This API requires \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "`POST /telephony/config/jobs/numbers/manageNumbers`",
+     "location": "parameter `orgId` (query) description",
+     "kind": "added",
+     "snippet": "Initiate a Manage Numbers job for this organization."
+    },
+    {
+     "where": "`POST /telephony/config/locations/{locationId}/numbers`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Add Phone Numbers to a ~~location~~ **Location**"
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/numbers`",
+     "location": "summary",
+     "kind": "changed",
+     "snippet": "Manage Number State in a ~~location~~ **Location**"
+    },
+    {
+     "where": "schema `NumberCount`",
+     "location": "field `reservedNumber` description",
+     "kind": "added",
+     "snippet": "Count of reserved phone numbers."
+    },
+    {
+     "where": "schema `NumberObject`",
+     "location": "field `isReservedNumber` description",
+     "kind": "added",
+     "snippet": "Flag to indicate if the number is a reserved number. Reserved numbers cannot be assigned to people, features, or services."
+    },
+    {
+     "where": "schema `StartJobResponse`",
+     "location": "field `sourceCustomerId` description",
+     "kind": "changed",
+     "snippet": "Unique identifier ~~to identify~~ **of** the ~~customer~~ **organization** ~~who~~ **that** ~~has run~~ **initiated** the job."
+    },
+    {
+     "where": "schema `StartJobResponse`",
+     "location": "field `targetCustomerId` description",
+     "kind": "changed",
+     "snippet": "Unique identifier ~~to identify~~ **of** the ~~customer~~ **organization** for which the job was run."
+    },
+    {
+     "where": "schema `jobIdResponseObject`",
+     "location": "field `sourceCustomerId` description",
+     "kind": "changed",
+     "snippet": "Unique identifier ~~to identify~~ **of** the ~~customer~~ **organization** ~~who~~ **that** ~~has run~~ **initiated** the job."
+    },
+    {
+     "where": "schema `jobIdResponseObject`",
+     "location": "field `targetCustomerId` description",
+     "kind": "changed",
+     "snippet": "Unique identifier ~~to identify~~ **of** the ~~customer~~ **organization** for which the job was run."
+    },
+    {
+     "where": "schema `jobListResponseObject`",
+     "location": "field `sourceCustomerId` description",
+     "kind": "changed",
+     "snippet": "Unique identifier ~~to identify~~ **of** the ~~customer~~ **organization** ~~who~~ **that** ~~has run~~ **initiated** the job."
+    },
+    {
+     "where": "schema `jobListResponseObject`",
+     "location": "field `targetCustomerId` description",
+     "kind": "changed",
+     "snippet": "Unique identifier ~~to identify~~ **of** the ~~customer~~ **organization** for which the job was run."
+    }
+   ],
+   "descriptions_total": 19,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

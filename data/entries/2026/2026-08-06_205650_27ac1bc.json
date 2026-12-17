@@ -1,0 +1,389 @@
+{
+ "upstream_commit": "27ac1bcc5a424c3affecfad35440beea4c0d93cf",
+ "upstream_date": "2026-08-06T20:56:50Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-08-06 20:56:49 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/27ac1bcc5a424c3affecfad35440beea4c0d93cf",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "`DELETE /dataSources/{dataSourceId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Delete~~ **Deletes** a ~~Data~~ **data** ~~Source,~~ **source** by~~Data Source~~ ID. Specify the ~~Data~~ **data** ~~Source~~ **source** ID in the `dataSourceId` ~~parameter~~ **URI** ~~in the URI.~~ **parameter.**"
+    },
+    {
+     "where": "`DELETE /dataSources/{dataSourceId}`",
+     "location": "parameter `dataSourceId` (path) description",
+     "kind": "changed",
+     "snippet": "The unique identifier for the ~~dataSource.~~ **data source.**"
+    },
+    {
+     "where": "`GET /dataSources/`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Show~~ **Lists** all data sources registered ~~for~~ **by** ~~this~~ **the** Service ~~App~~ **App.** ~~with~~ **Requires** the ~~scope~~ **`spark-admin:datasource_read`** ~~`spark-admin:datasource_read`.~~ **scope.**"
+    },
+    {
+     "where": "`GET /dataSources/schemas/{schemaId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Retrieve~~ **Retrieves** details ~~of~~ **for** a specific data \u2026 schema by schema ~~id.~~ **ID.** ~~No~~ **A valid API access token is required, but no** specific scope is ~~needed to retrieve the dataSource schemas, but a valid API token should be presented.~~ **needed.**"
+    },
+    {
+     "where": "`GET /dataSources/schemas/{schemaId}`",
+     "location": "response 200 \u203a field `appType` description",
+     "kind": "changed",
+     "snippet": "The ~~app~~ **application** type used for ~~this~~ **the** ~~schema~~ **schema.**"
+    },
+    {
+     "where": "`GET /dataSources/schemas/{schemaId}`",
+     "location": "response 200 \u203a field `createdAt` description",
+     "kind": "changed",
+     "snippet": "~~datetime~~ **The date and time** when the schema was ~~created~~ **created.**"
+    },
+    {
+     "where": "`GET /dataSources/schemas/{schemaId}`",
+     "location": "response 200 \u203a field `id` description",
+     "kind": "changed",
+     "snippet": "The ~~Schema~~ **schema** ~~Id~~ **ID.**"
+    },
+    {
+     "where": "`GET /dataSources/schemas/{schemaId}`",
+     "location": "response 200 \u203a field `protocol` description",
+     "kind": "changed",
+     "snippet": "The connection protocol ~~for~~ **used** ~~this~~ **by** ~~schema~~ **the schema.**"
+    },
+    {
+     "where": "`GET /dataSources/schemas/{schemaId}`",
+     "location": "response 200 \u203a field `serviceType` description",
+     "kind": "changed",
+     "snippet": "The service ~~type~~ **type, such as** web or contact ~~center~~ **center.**"
+    },
+    {
+     "where": "`GET /dataSources/schemas/{schemaId}`",
+     "location": "response 200 \u203a field `url` description",
+     "kind": "changed",
+     "snippet": "~~the~~ **The** URL ~~location~~ where ~~this~~ **the** schema can be ~~inspected~~ **inspected.**"
+    },
+    {
+     "where": "`GET /dataSources/schemas`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Show~~ **Lists the** available **data source** schemas. ~~No~~ **A valid API access token is required, but no** specific scope is ~~needed to retrieve the dataSource schemas, but a valid API token should be presented.~~ **needed.**"
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "~~Show~~ **Retrieves** details for a data ~~source,~~ **source** by ~~dataSource~~ **ID.** ~~id. To see details for~~ **Use** a~~data source, use the~~ Service App token with the `spark-admin:datasource_read` scope."
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "parameter `dataSourceId` (path) description",
+     "kind": "changed",
+     "snippet": "The unique identifier for the ~~dataSource.~~ **data source.**"
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `audience` description",
+     "kind": "changed",
+     "snippet": "The ~~audience~~ **JWT** ~~field~~ **`aud`** ~~in~~ **(audience) claim. This is usually** the ~~JWT~~ **DAP** ~~token. Usually, the DAPs app~~ **application's** name."
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `errorMessage` description",
+     "kind": "changed",
+     "snippet": "~~Error~~ **The** ~~Message~~ **error message** shown in Control Hub when ~~status~~ **`status`** is set to `disabled`."
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `id` description",
+     "kind": "changed",
+     "snippet": "The ~~Data~~ **data** ~~Source~~ **source** ~~Id.~~ **ID.**"
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `nonce` description",
+     "kind": "changed",
+     "snippet": "~~Unique~~ **A unique** nonce used ~~in~~ **when encrypting** the ~~encryption of the JWT token.~~ **JWT.**"
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `schemaId` description",
+     "kind": "changed",
+     "snippet": "The schema ~~id~~ **ID** used for the data exchange."
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `status` description",
+     "kind": "changed",
+     "snippet": "The ~~status~~ **data** ~~of~~ **source** ~~the Data Source;~~ **status:** `active` or ~~`disabled`~~ **`disabled`.**"
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `subject` description",
+     "kind": "changed",
+     "snippet": "~~Rhe~~ **The** ~~subject~~ **JWT** ~~field~~ **`sub`** ~~in~~ **(subject) claim. This usually describes** the ~~JWT~~ **application's** ~~token. Usually, an indication of the app's function~~ **function.**"
+    },
+    {
+     "where": "`GET /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `tokenLifetimeMinutes` description",
+     "kind": "changed",
+     "snippet": "The ~~validity~~ **JWT** ~~of the created token~~ **lifetime,** in minutes. Before the token ~~expiration~~ **expires,** ~~time,~~ **provide** a new token~~must be provided,~~ or Webex will stop delivering ~~data after the token expiration~~ **data.**"
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Register ~~your~~ **a** data source ~~to~~ **with** the Webex BYODS system. ~~Authentication~~ **Authenticate** ~~must happen via~~ **using** a Service App with the ~~scope~~ **`spark-admin:datasource_write`** ~~`spark-admin:datasource_write`.~~ **scope.** ~~The schema~~ **Schema** IDs determine ~~what~~ **the types of** data ~~types~~ **Webex** ~~are sent from Webex~~ **sends** to the DAP \u2026 the e \u2026"
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "request body \u203a field `audience` description",
+     "kind": "changed",
+     "snippet": "The ~~audience~~ **JWT** ~~field~~ **`aud`** ~~in~~ **(audience) claim. This is usually** the ~~JWT~~ **DAP** ~~token. Usually, the DAPs app~~ **application's** name."
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "request body \u203a field `nonce` description",
+     "kind": "changed",
+     "snippet": "~~Unique~~ **A unique** nonce used ~~in~~ **when encrypting** the ~~encryption of the JWT token.~~ **JWT.**"
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "request body \u203a field `schemaId` description",
+     "kind": "changed",
+     "snippet": "The schema ~~id~~ **ID** used for the data exchange."
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "request body \u203a field `subject` description",
+     "kind": "changed",
+     "snippet": "~~Rhe~~ **The** ~~subject~~ **JWT** ~~field~~ **`sub`** ~~in~~ **(subject) claim. This usually describes** the ~~JWT~~ **application's** ~~token. Usually, an indication of the app's function~~ **function.**"
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "request body \u203a field `tokenLifetimeMinutes` description",
+     "kind": "changed",
+     "snippet": "The ~~validity~~ **JWT** ~~of the created token~~ **lifetime,** in minutes. Before the token ~~expiration~~ **expires,** ~~time,~~ **provide** a new token~~must be provided,~~ or Webex will stop delivering ~~data after the token expiration.~~ **data.** Must be ~~equal~~ **1440** or ~~less to 1440.~~ **less.**"
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "response 200 \u203a field `audience` description",
+     "kind": "changed",
+     "snippet": "The ~~audience~~ **JWT** ~~field~~ **`aud`** ~~in~~ **(audience) claim. This is usually** the ~~JWT~~ **DAP** ~~token. Usually, the DAPs app~~ **application's** name."
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "response 200 \u203a field `errorMessage` description",
+     "kind": "changed",
+     "snippet": "~~Error~~ **The** ~~Message~~ **error message** shown in Control Hub when ~~status~~ **`status`** is set to `disabled`."
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "response 200 \u203a field `id` description",
+     "kind": "changed",
+     "snippet": "The ~~Data~~ **data** ~~Source~~ **source** ~~Id.~~ **ID.**"
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "response 200 \u203a field `nonce` description",
+     "kind": "changed",
+     "snippet": "~~Unique~~ **A unique** nonce used ~~in~~ **when encrypting** the ~~encryption of the JWT token.~~ **JWT.**"
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "response 200 \u203a field `schemaId` description",
+     "kind": "changed",
+     "snippet": "The schema ~~id~~ **ID** used for the data exchange."
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "response 200 \u203a field `status` description",
+     "kind": "changed",
+     "snippet": "The ~~status~~ **data** ~~of~~ **source** ~~the Data Source;~~ **status:** `active` or ~~`disabled`~~ **`disabled`.**"
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "response 200 \u203a field `subject` description",
+     "kind": "changed",
+     "snippet": "~~Rhe~~ **The** ~~subject~~ **JWT** ~~field~~ **`sub`** ~~in~~ **(subject) claim. This usually describes** the ~~JWT~~ **application's** ~~token. Usually, an indication of the app's function~~ **function.**"
+    },
+    {
+     "where": "`POST /dataSources`",
+     "location": "response 200 \u203a field `tokenLifetimeMinutes` description",
+     "kind": "changed",
+     "snippet": "The ~~validity~~ **JWT** ~~of the created token~~ **lifetime,** in minutes. Before the token ~~expiration~~ **expires,** ~~time,~~ **provide** a new token~~must be provided,~~ or Webex will stop delivering ~~data after the token expiration~~ **data.**"
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Updates a ~~Data~~ **data** ~~Source.~~ **source.** The ~~updateable~~ **fields** ~~fields~~ **you can update** are ~~the~~ **`audience`,** ~~`audience,`~~ **`subject`,** ~~`subject,`~~ **`nonce`,** ~~`nonce,` `url`~~ **`url`,** and ~~`tokenLifetimeMinutes.`~~ **`tokenLifetimeMinutes`.** You can ~~update the~~ **set** `status` from `active` to `disabled` only ~~when~~ **if** ~~providing~~ **you pr** \u2026"
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "request body \u203a field `audience` description",
+     "kind": "changed",
+     "snippet": "The ~~audience~~ **JWT** ~~field~~ **`aud`** ~~in~~ **(audience) claim. This is usually** the ~~JWT~~ **DAP** ~~token. Usually, the DAPs app~~ **application's** name."
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "request body \u203a field `errorMessage` description",
+     "kind": "changed",
+     "snippet": "~~Error~~ **The** ~~Message~~ **error message** shown in Control Hub when ~~status~~ **`status`** is set to `disabled`."
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "request body \u203a field `nonce` description",
+     "kind": "changed",
+     "snippet": "~~Unique~~ **A unique** nonce used ~~in~~ **when encrypting** the ~~encryption of the JWT token.~~ **JWT.**"
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "request body \u203a field `schemaId` description",
+     "kind": "changed",
+     "snippet": "The schema ~~id~~ **ID** used for the data exchange."
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "request body \u203a field `status` description",
+     "kind": "changed",
+     "snippet": "The ~~status~~ **data** ~~of~~ **source** ~~the Data Source;~~ **status:** `active` or `disabled`."
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "request body \u203a field `subject` description",
+     "kind": "changed",
+     "snippet": "The ~~subject~~ **JWT** ~~field~~ **`sub`** ~~in~~ **(subject) claim. This usually describes** the ~~JWT~~ **application's** ~~token. Usually, an indication of the app's function~~ **function.**"
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "request body \u203a field `tokenLifetimeMinutes` description",
+     "kind": "changed",
+     "snippet": "The ~~validity~~ **JWT** ~~of the created token~~ **lifetime,** in minutes. Before the token ~~expiration~~ **expires,** ~~time,~~ **provide** a new token~~must be provided,~~ or Webex will stop delivering ~~data after the token expiration.~~ **data.** Must be ~~equal~~ **1440** or ~~less to 1440.~~ **less.**"
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `audience` description",
+     "kind": "changed",
+     "snippet": "The ~~audience~~ **JWT** ~~field~~ **`aud`** ~~in~~ **(audience) claim. This is usually** the ~~JWT~~ **DAP** ~~token. Usually, the DAPs app~~ **application's** name."
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `errorMessage` description",
+     "kind": "changed",
+     "snippet": "~~Error~~ **The** ~~Message~~ **error message** shown in Control Hub when ~~status~~ **`status`** is set to `disabled`."
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `id` description",
+     "kind": "changed",
+     "snippet": "The ~~Data~~ **data** ~~Source~~ **source** ~~Id.~~ **ID.**"
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `nonce` description",
+     "kind": "changed",
+     "snippet": "~~Unique~~ **A unique** nonce used ~~in~~ **when encrypting** the ~~encryption of the JWT token.~~ **JWT.**"
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `schemaId` description",
+     "kind": "changed",
+     "snippet": "The schema ~~id~~ **ID** used for the data exchange."
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `status` description",
+     "kind": "changed",
+     "snippet": "The ~~status~~ **data** ~~of~~ **source** ~~the Data Source;~~ **status:** `active` or ~~`disabled`~~ **`disabled`.**"
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `subject` description",
+     "kind": "changed",
+     "snippet": "~~Rhe~~ **The** ~~subject~~ **JWT** ~~field~~ **`sub`** ~~in~~ **(subject) claim. This usually describes** the ~~JWT~~ **application's** ~~token. Usually, an indication of the app's function~~ **function.**"
+    },
+    {
+     "where": "`PUT /dataSources/{dataSourceId}`",
+     "location": "response 200 \u203a field `tokenLifetimeMinutes` description",
+     "kind": "changed",
+     "snippet": "The ~~validity~~ **JWT** ~~of the created token~~ **lifetime,** in minutes. Before the token ~~expiration~~ **expires,** ~~time,~~ **provide** a new token~~must be provided,~~ or Webex will stop delivering ~~data after the token expiration~~ **data.**"
+    },
+    {
+     "where": "schema `Workspace`",
+     "location": "field `plannedMaintenance.message` description",
+     "kind": "added",
+     "snippet": "A custom message describing the planned maintenance.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 52,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces",
+     "text": "added the optional property `items/items/plannedMaintenance/message` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "POST /workspaces",
+     "text": "added the optional property `plannedMaintenance/message` to the response with the `201` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /workspaces/{workspaceId}",
+     "text": "added the optional property `plannedMaintenance/message` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "PUT /workspaces/{workspaceId}",
+     "text": "added the optional property `plannedMaintenance/message` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

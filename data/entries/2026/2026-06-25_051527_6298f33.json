@@ -1,0 +1,57 @@
+{
+ "upstream_commit": "6298f33aff35c878ac37ca2e16fa721dc89e4691",
+ "upstream_date": "2026-06-25T05:15:27Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-06-25 05:15:27 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/6298f33aff35c878ac37ca2e16fa721dc89e4691",
+ "areas": [
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /telephony/config/locations/{locationId}/queues/{queueId}/strandedCalls",
+     "text": "added the optional property `triggerPolicyWhenAllAgentsAreUnreachableEnabled` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "new-optional-request-property",
+     "endpoint": "PUT /telephony/config/locations/{locationId}/queues/{queueId}/strandedCalls",
+     "text": "added the new optional request property `triggerPolicyWhenAllAgentsAreUnreachableEnabled`"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /telephony/config/locations/{locationId}/queues/{queueId}/strandedCalls`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Allow admin to view default/configured Stranded Calls ~~settings.~~ **settings, including whether the stranded calls queue policy will be triggered when all agents are unreachable.** Stranded-All agents logoff \u2026 scope of `spark-admin:telephony_config_read`."
+    },
+    {
+     "where": "`PUT /telephony/config/locations/{locationId}/queues/{queueId}/strandedCalls`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Update the designated \u2026 configured Stranded Calls ~~settings.~~ **settings, including whether the stranded calls queue policy will be triggered when all agents are unreachable.** Updating a call \u2026 scope of `spark-admin:telephony_config_write`."
+    },
+    {
+     "where": "schema `GetCallQueueStrandedCallsObject`",
+     "location": "field `triggerPolicyWhenAllAgentsAreUnreachableEnabled` description",
+     "kind": "added",
+     "snippet": "Trigger stranded calls queue policy when all agents are unreachable."
+    },
+    {
+     "where": "schema `ModifyCallQueueStrandedCallsObject`",
+     "location": "field `triggerPolicyWhenAllAgentsAreUnreachableEnabled` description",
+     "kind": "added",
+     "snippet": "Trigger stranded calls queue policy when all agents are unreachable."
+    }
+   ],
+   "descriptions_total": 4,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

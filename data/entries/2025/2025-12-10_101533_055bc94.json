@@ -1,0 +1,50 @@
+{
+ "upstream_commit": "055bc94dfee7013f0afbe3ef14ba06998d07610f",
+ "upstream_date": "2025-12-10T10:15:33Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2025-12-10 10:15:33 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/055bc94dfee7013f0afbe3ef14ba06998d07610f",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `ManagedBy`",
+     "location": "description",
+     "kind": "removed",
+     "snippet": "Entity managing the device configuration."
+    },
+    {
+     "where": "schema `ManagedBy`",
+     "location": "field `id` description",
+     "kind": "added",
+     "snippet": "Entryuuid of the user."
+    },
+    {
+     "where": "schema `ManagedBy`",
+     "location": "field `orgId` description",
+     "kind": "added",
+     "snippet": "The admin's organization ID."
+    },
+    {
+     "where": "schema `ManagedBy`",
+     "location": "field `roles` description",
+     "kind": "added",
+     "snippet": "The roles assigned to the admin for managing the customer group."
+    },
+    {
+     "where": "schema `ManagedBy`",
+     "location": "field `type` description",
+     "kind": "added",
+     "snippet": "Type of administrator."
+    }
+   ],
+   "descriptions_total": 5,
+   "file": "webex-admin.json"
+  }
+ ]
+}

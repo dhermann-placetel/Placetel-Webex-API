@@ -1,0 +1,856 @@
+{
+ "upstream_commit": "2ce7a1ceca7d655f59c45abb4eaad89b991fb7bc",
+ "upstream_date": "2026-05-13T12:35:32Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-05-13 12:35:32 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/2ce7a1ceca7d655f59c45abb4eaad89b991fb7bc",
+ "areas": [
+  {
+   "area": "Webex Messaging",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /hds/nodes/{nodeId}/alarms",
+     "summary": "Get alarms for an HDS node"
+    },
+    {
+     "endpoint": "GET /hds/nodes/{nodeId}/resourceUsage",
+     "summary": "Get resource usage for an HDS node"
+    },
+    {
+     "endpoint": "GET /hds/organizations/{organizationId}/clusters",
+     "summary": "List clusters for an HDS organization"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `clusterDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `clusterDetailsResponseOrgLevel`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `clusterDetailsWithAvailabilitySegments`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `clusterNodeDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `clusterSummary`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `clustersAvailabilityDetailsItems`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `networkTestResults`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `networkTestResultsForCluster`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `networkTestResultsForNode`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `nodeDetails`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `nodeDetailsCluster`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `nodeDetailsItems`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `orgDetailsItems`"
+    },
+    {
+     "level": "info",
+     "id": "api-schema-removed",
+     "endpoint": "",
+     "text": "removed the schema `singleNetworkTestResult`"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "added the optional property `clusterId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "added the optional property `clusterName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "added the optional property `clusterStatus` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "added the optional property `context` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "added the optional property `releaseChannel` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "added the optional property `upgradeSchedule` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /hds/clusters/{clusterId}",
+     "text": "removed the optional property `items` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/availability",
+     "text": "added the optional property `availabilitySegments` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/availability",
+     "text": "added the optional property `context` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/availability",
+     "text": "added the optional property `timeRange` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /hds/clusters/{clusterId}/availability",
+     "text": "removed the optional property `items` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/availabilityDetails` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/context` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/host` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/maintenanceMode` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/nodeId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/ntpSync` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/ovaBuildType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/ovaDeploymentType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/proxyStatus` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/proxyType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "added the optional property `nodes/items/releaseVersion` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /hds/clusters/{clusterId}/nodes",
+     "text": "removed the optional property `nodes/items/items` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `availabilityDetails` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `context` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `host` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `maintenanceMode` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `nodeId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `ntpSync` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `ovaBuildType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `ovaDeploymentType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `proxyStatus` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `proxyType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "added the optional property `releaseVersion` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /hds/nodes/{nodeId}",
+     "text": "removed the optional property `items` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/organizations/{organizationId}",
+     "text": "added the optional property `orgId` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/organizations/{organizationId}",
+     "text": "added the optional property `orgMode` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/organizations/{organizationId}",
+     "text": "added the optional property `orgName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/organizations/{organizationId}",
+     "text": "added the optional property `orgType` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /hds/organizations/{organizationId}",
+     "text": "removed the optional property `items` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/organizations/{organizationId}/tenants",
+     "text": "added the optional property `tenants/items/tenantOrgName` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /hds/organizations/{organizationId}/tenants",
+     "text": "removed the optional property `tenants/items/tenantName` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/testResults/nodes/{nodeId}/networkTest",
+     "text": "added the optional property `context` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hds/testResults/nodes/{nodeId}/networkTest",
+     "text": "added the optional property `testResults` to the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /hds/testResults/nodes/{nodeId}/networkTest",
+     "text": "removed the optional property `items` from the response with the `200` status"
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-removed",
+     "endpoint": "GET /hds/testResults/nodes/{nodeId}/networkTest",
+     "text": "removed the optional property `orgId` from the response with the `200` status"
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /hds/clusters/{clusterId}/availability`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 could not be ~~otherwise~~ processed. An accompanying \u2026 provide more details."
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}/availability`",
+     "location": "response 428 description",
+     "kind": "changed",
+     "snippet": "Precondition Required: The \u2026 and must be ~~force-downloaded.~~ **force downloaded.**"
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 could not be ~~otherwise~~ processed. An accompanying \u2026 provide more details."
+    },
+    {
+     "where": "`GET /hds/clusters/{clusterId}`",
+     "location": "response 428 description",
+     "kind": "changed",
+     "snippet": "Precondition Required: The \u2026 and must be ~~force-downloaded.~~ **force downloaded.**"
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 could not be ~~otherwise~~ processed. An accompanying \u2026 provide more details."
+    },
+    {
+     "where": "`GET /hds/nodes/{nodeId}`",
+     "location": "response 428 description",
+     "kind": "changed",
+     "snippet": "Precondition Required: The \u2026 and must be ~~force-downloaded.~~ **force downloaded.**"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/database`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 could not be ~~otherwise~~ processed. An accompanying \u2026 provide more details."
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/database`",
+     "location": "response 428 description",
+     "kind": "changed",
+     "snippet": "Precondition Required: The \u2026 and must be ~~force-downloaded.~~ **force downloaded.**"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/tenants`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 could not be ~~otherwise~~ processed. An accompanying \u2026 provide more details."
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}/tenants`",
+     "location": "response 428 description",
+     "kind": "changed",
+     "snippet": "Precondition Required: The \u2026 and must be ~~force-downloaded.~~ **force downloaded.**"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "Retrieve details for \u2026 name, type of~~organization, and clusters in the~~ organization. To obtain \u2026 the [Organizations API](</docs/api/v1/organizations/list-organizations>)"
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 could not be ~~otherwise~~ processed. An accompanying \u2026 provide more details."
+    },
+    {
+     "where": "`GET /hds/organizations/{organizationId}`",
+     "location": "response 428 description",
+     "kind": "changed",
+     "snippet": "Precondition Required: The \u2026 and must be ~~force-downloaded.~~ **force downloaded.**"
+    },
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "response 400 description",
+     "kind": "changed",
+     "snippet": "Bad Request: The \u2026 could not be ~~otherwise~~ processed. An accompanying \u2026 provide more details."
+    },
+    {
+     "where": "`GET /hds/testResults/nodes/{nodeId}/networkTest`",
+     "location": "response 428 description",
+     "kind": "changed",
+     "snippet": "Precondition Required: The \u2026 and must be ~~force-downloaded.~~ **force downloaded.**"
+    },
+    {
+     "where": "schema `availabilitySegment`",
+     "location": "field `noOfOfflineNodes` description",
+     "kind": "added",
+     "snippet": "Number of offline nodes in the cluster in the segment."
+    },
+    {
+     "where": "schema `availabilitySegment`",
+     "location": "field `noOfOnlineNodes` description",
+     "kind": "added",
+     "snippet": "Number of online nodes in the cluster in the segment."
+    },
+    {
+     "where": "schema `availabilitySegment`",
+     "location": "field `offlineNodeCount` description",
+     "kind": "removed",
+     "snippet": "Number of offline nodes in the cluster in the segment."
+    },
+    {
+     "where": "schema `availabilitySegment`",
+     "location": "field `onlineNodeCount` description",
+     "kind": "removed",
+     "snippet": "Number of online nodes in the cluster in the segment."
+    },
+    {
+     "where": "schema `availabilitySegment`",
+     "location": "field `totalNodeCount` description",
+     "kind": "removed",
+     "snippet": "Total number of nodes in the cluster in the segment."
+    },
+    {
+     "where": "schema `availabilitySegment`",
+     "location": "field `totalNodes` description",
+     "kind": "added",
+     "snippet": "Total number of nodes in the cluster in the segment."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `clusterId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the cluster."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `clusterName` description",
+     "kind": "added",
+     "snippet": "Name of the cluster."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `clusterStatus` description",
+     "kind": "added",
+     "snippet": "Current status of the cluster."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `context` description",
+     "kind": "added",
+     "snippet": "Metadata information about the organization for which the cluster details are being retrieved."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `context.orgId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the organization."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `items` description",
+     "kind": "removed",
+     "snippet": "Response for cluster details API"
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `releaseChannel` description",
+     "kind": "added",
+     "snippet": "Release channel of the cluster."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `upgradeSchedule` description",
+     "kind": "added",
+     "snippet": "Upgrade schedule details of the cluster."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `upgradeSchedule.nextUpgradeTime` description",
+     "kind": "added",
+     "snippet": "Next scheduled upgrade time."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `upgradeSchedule.scheduleDays` description",
+     "kind": "added",
+     "snippet": "Days of the week when upgrades are scheduled."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `upgradeSchedule.scheduleTime` description",
+     "kind": "added",
+     "snippet": "Time of the day when upgrades are scheduled."
+    },
+    {
+     "where": "schema `clusterDetailsResponse`",
+     "location": "field `upgradeSchedule.scheduleTimeZone` description",
+     "kind": "added",
+     "snippet": "Time zone for the scheduled upgrade time."
+    },
+    {
+     "where": "schema `clustersAvailabilityDetailsResponse`",
+     "location": "field `availabilitySegments` description",
+     "kind": "added",
+     "snippet": "List of availability segments for the cluster."
+    },
+    {
+     "where": "schema `clustersAvailabilityDetailsResponse`",
+     "location": "field `context` description",
+     "kind": "added",
+     "snippet": "Metadata information about the cluster for which availability details are being retrieved."
+    },
+    {
+     "where": "schema `clustersAvailabilityDetailsResponse`",
+     "location": "field `context.clusterId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the cluster."
+    },
+    {
+     "where": "schema `clustersAvailabilityDetailsResponse`",
+     "location": "field `context.clusterName` description",
+     "kind": "added",
+     "snippet": "Name of the cluster."
+    },
+    {
+     "where": "schema `clustersAvailabilityDetailsResponse`",
+     "location": "field `context.orgId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the organization."
+    },
+    {
+     "where": "schema `clustersAvailabilityDetailsResponse`",
+     "location": "field `items` description",
+     "kind": "removed",
+     "snippet": "Response for clusters availability details API"
+    },
+    {
+     "where": "schema `clustersAvailabilityDetailsResponse`",
+     "location": "field `timeRange` description",
+     "kind": "added",
+     "snippet": "The time range for the availability data."
+    },
+    {
+     "where": "schema `clustersAvailabilityDetailsResponse`",
+     "location": "field `timeRange.from` description",
+     "kind": "added",
+     "snippet": "Start time of the requested data range."
+    },
+    {
+     "where": "schema `clustersAvailabilityDetailsResponse`",
+     "location": "field `timeRange.to` description",
+     "kind": "added",
+     "snippet": "End time of the requested data range."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `context` description",
+     "kind": "added",
+     "snippet": "Metadata information about the node for which network test results are being retrieved."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `context.clusterId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the cluster."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `context.clusterName` description",
+     "kind": "added",
+     "snippet": "Name of the cluster."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `context.hostIP` description",
+     "kind": "added",
+     "snippet": "IP address of the HDS node."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `context.hostName` description",
+     "kind": "added",
+     "snippet": "Hostname of the HDS node."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `context.nodeId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the node."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `context.orgId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the organization."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `items` description",
+     "kind": "removed",
+     "snippet": "List of network test results for clusters."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `orgId` description",
+     "kind": "removed",
+     "snippet": "Unique ID of the organization."
+    },
+    {
+     "where": "schema `networkTestsResultsResponse`",
+     "location": "field `testResults` description",
+     "kind": "added",
+     "snippet": "List of network test results."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `availabilityDetails` description",
+     "kind": "added",
+     "snippet": "Availability and health details of the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `availabilityDetails.hdsHealthStatus` description",
+     "kind": "added",
+     "snippet": "Health status of the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `availabilityDetails.hdsUnhealthyReasons` description",
+     "kind": "added",
+     "snippet": "List of reasons for unhealthy status of the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `availabilityDetails.nodeAvailability` description",
+     "kind": "added",
+     "snippet": "Current availability of the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `context` description",
+     "kind": "added",
+     "snippet": "Metadata information about the cluster to which the node belongs."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `context.clusterId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the cluster."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `context.clusterName` description",
+     "kind": "added",
+     "snippet": "Name of the cluster."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `context.orgId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the organization."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `host` description",
+     "kind": "added",
+     "snippet": "Host Name or Host IP of the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `items` description",
+     "kind": "removed",
+     "snippet": "Response for node details API"
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `maintenanceMode` description",
+     "kind": "added",
+     "snippet": "On indicates that the node is in maintenance mode, and Off indicates that the node is not in maintenance mode."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `nodeId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the connector/node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `ntpSync` description",
+     "kind": "added",
+     "snippet": "NTP sync status of the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `ovaBuildType` description",
+     "kind": "added",
+     "snippet": "Build type of the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `ovaDeploymentType` description",
+     "kind": "added",
+     "snippet": "Deployment type of the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `proxyStatus` description",
+     "kind": "added",
+     "snippet": "Current proxy status of the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `proxyType` description",
+     "kind": "added",
+     "snippet": "Proxy type used by the HDS node."
+    },
+    {
+     "where": "schema `nodeDetailsResponse`",
+     "location": "field `releaseVersion` description",
+     "kind": "added",
+     "snippet": "The release version of the HDS node."
+    },
+    {
+     "where": "schema `orgDetailsResponse`",
+     "location": "field `items` description",
+     "kind": "removed",
+     "snippet": "Response for organization details API"
+    },
+    {
+     "where": "schema `orgDetailsResponse`",
+     "location": "field `orgId` description",
+     "kind": "added",
+     "snippet": "Unique ID of the organization."
+    },
+    {
+     "where": "schema `orgDetailsResponse`",
+     "location": "field `orgMode` description",
+     "kind": "added",
+     "snippet": "Mode of the organization."
+    },
+    {
+     "where": "schema `orgDetailsResponse`",
+     "location": "field `orgName` description",
+     "kind": "added",
+     "snippet": "Name of the organization."
+    },
+    {
+     "where": "schema `orgDetailsResponse`",
+     "location": "field `orgType` description",
+     "kind": "added",
+     "snippet": "Type of the organization."
+    },
+    {
+     "where": "schema `tenantDetails`",
+     "location": "field `tenantName` description",
+     "kind": "removed",
+     "snippet": "Name of the tenant organization."
+    },
+    {
+     "where": "schema `tenantDetails`",
+     "location": "field `tenantOrgName` description",
+     "kind": "added",
+     "snippet": "Name of the tenant organization."
+    }
+   ],
+   "descriptions_total": 77,
+   "file": "webex-messaging.json"
+  }
+ ]
+}

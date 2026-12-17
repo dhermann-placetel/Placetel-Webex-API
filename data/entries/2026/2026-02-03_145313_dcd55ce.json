@@ -1,0 +1,24 @@
+{
+ "upstream_commit": "dcd55cec4b178ef60d83e152f194d9cf4baaeab1",
+ "upstream_date": "2026-02-03T14:53:13Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-02-03 14:53:13 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/dcd55cec4b178ef60d83e152f194d9cf4baaeab1",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "GET /identity/organizations/{orgId}/v1/ArchivedUser/{useruuid}",
+     "summary": "Get Archive User"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-admin.json"
+  }
+ ]
+}

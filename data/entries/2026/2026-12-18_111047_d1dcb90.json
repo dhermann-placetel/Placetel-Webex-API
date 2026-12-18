@@ -1,0 +1,24 @@
+{
+ "upstream_commit": "d1dcb9074afa0c7b6cb759dc10b1af28f936e462",
+ "upstream_date": "2026-12-18T11:10:47Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-12-18 11:10:47 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/d1dcb9074afa0c7b6cb759dc10b1af28f936e462",
+ "areas": [
+  {
+   "area": "Webex Meetings",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /meetingParticipants/closeCaptionControls",
+     "summary": "Control Participant Closed Captions"
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [],
+   "descriptions_total": 0,
+   "file": "webex-meeting.json"
+  }
+ ]
+}

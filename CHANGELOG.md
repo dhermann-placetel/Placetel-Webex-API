@@ -11,6 +11,7 @@ Severity comes from [oasdiff](https://github.com/oasdiff/oasdiff), which is stri
 
 | Day | Summary |
 |---|---|
+| [2026-12-18](changelog/2026-12.md#2026-12-18) | 3 new endpoints, 0 removed, 0 breaking, 5 other changes, 8 doc text changes |
 | [2026-12-17](changelog/2026-12.md#2026-12-17) | 0 new endpoints, 0 removed, 12 breaking, 27 other changes, 20 doc text changes |
 | [2026-12-15](changelog/2026-12.md#2026-12-15) | 4 new endpoints, 0 removed, 1 breaking, 27 other changes, 10 doc text changes |
 | [2026-12-14](changelog/2026-12.md#2026-12-14) | 0 new endpoints, 0 removed, 0 breaking, 1 other changes, 0 doc text changes |
@@ -30,11 +31,10 @@ Severity comes from [oasdiff](https://github.com/oasdiff/oasdiff), which is stri
 | [2026-10-05](changelog/2026-10.md#2026-10-05) | 0 new endpoints, 0 removed, 0 breaking, 8 other changes, 1 doc text changes |
 | [2026-09-29](changelog/2026-09.md#2026-09-29) | 0 new endpoints, 0 removed, 0 breaking, 1 other changes, 1 doc text changes |
 | [2026-09-28](changelog/2026-09.md#2026-09-28) | 9 new endpoints, 0 removed, 0 breaking, 0 other changes, 0 doc text changes |
-| [2026-09-23](changelog/2026-09.md#2026-09-23) | 80 new endpoints, 0 removed, 1 breaking, 7 other changes, 13 doc text changes |
 
 ## Monthly archive
 
-- [2026-12](changelog/2026-12.md) — 6 upstream update(s)
+- [2026-12](changelog/2026-12.md) — 8 upstream update(s)
 - [2026-11](changelog/2026-11.md) — 13 upstream update(s)
 - [2026-10](changelog/2026-10.md) — 6 upstream update(s)
 - [2026-09](changelog/2026-09.md) — 14 upstream update(s)
@@ -54,7 +54,55 @@ Severity comes from [oasdiff](https://github.com/oasdiff/oasdiff), which is stri
 - [2025-07](changelog/2025-07.md) — 11 upstream update(s)
 - [2025-06](changelog/2025-06.md) — 1 upstream update(s)
 
-# Last 30 days (since 2026-11-17)
+# Last 30 days (since 2026-11-18)
+
+## 2026-12-18
+
+### Webex Admin
+
+<details><summary>Documentation text changes (7)</summary>
+
+- schema `HotDesk` — field `bookingEndTime` description: The**session** end time ~~of~~ **in** ~~the~~ **UTC.** ~~booking.~~ **Omitted when unavailable.** _(also in Webex Broadworks Calling, Webex Cloud Calling, Webex Device, Webex Meetings, Webex Messaging, Webex for UCM, Webex Wholesale)_
+- schema `HotDesk` — field `bookingStartTime` description: The**device-reported session** start time ~~of~~ **in UTC. Omitted until** the ~~booking.~~ **device reports a start time.** _(also in Webex Broadworks Calling, Webex Cloud Calling, Webex Device, Webex Meetings, Webex Messaging, Webex for UCM, Webex Wholesale)_
+- ➕ schema `HotDesk` — field `createdTime` description: The UTC session creation time, fixed for the life of the session. _(also in Webex Broadworks Calling, Webex Cloud Calling, Webex Device, Webex Meetings, Webex Messaging, Webex for UCM, Webex Wholesale)_
+- ➕ schema `HotDesk` — field `errorDescription` description: The error description, returned only when `status` is `error`. _(also in Webex Broadworks Calling, Webex Cloud Calling, Webex Device, Webex Meetings, Webex Messaging, Webex for UCM, Webex Wholesale)_
+- schema `HotDesk` — field `personId` description: The ~~id~~ **person** ~~of~~ **signed in to** the ~~person who initiated the hot desk session.~~ **device.** _(also in Webex Broadworks Calling, Webex Cloud Calling, Webex Device, Webex Meetings, Webex Messaging, Webex for UCM, Webex Wholesale)_
+- ➕ schema `HotDesk` — field `status` description: The current state of the hot desk session. _(also in Webex Broadworks Calling, Webex Cloud Calling, Webex Device, Webex Meetings, Webex Messaging, Webex for UCM, Webex Wholesale)_
+- schema `HotDesk` — field `workspaceId` description: The workspace ~~where~~ **associated with** the hot desk ~~session is active.~~ **session.** _(also in Webex Broadworks Calling, Webex Cloud Calling, Webex Device, Webex Meetings, Webex Messaging, Webex for UCM, Webex Wholesale)_
+
+</details>
+
+### Webex Cloud Calling
+
+**New endpoints**
+
+- `POST /hotdesk/sessions` — Create Session _(also in Webex Device)_
+- `GET /hotdesk/sessions/{sessionId}` — Get Session _(also in Webex Device)_
+
+**Other changes**
+
+- `GET /hotdesk/sessions`
+  - added the optional property `items/items/createdTime` to the response with the `200` status _(also in Webex Device)_
+  - added the optional property `items/items/errorDescription` to the response with the `200` status _(also in Webex Device)_
+  - added the optional property `items/items/status` to the response with the `200` status _(also in Webex Device)_
+  - the `items/items/bookingEndTime` response's property `format` was narrowed from `none` to `date-time` for status `200` _(also in Webex Device)_
+  - the `items/items/bookingStartTime` response's property `format` was narrowed from `none` to `date-time` for status `200` _(also in Webex Device)_
+
+<details><summary>Documentation text changes (1)</summary>
+
+- `GET /hotdesk/sessions` — description: List**pending and active** hot desk sessions. … an AND filter. _(also in Webex Device)_
+
+</details>
+
+### Webex Meetings
+
+**New endpoints**
+
+- `POST /meetingParticipants/closeCaptionControls` — Control Participant Closed Captions
+
+<sub>Upstream updates: [d1dcb90](https://github.com/webex/webex-openapi-specs/commit/d1dcb9074afa0c7b6cb759dc10b1af28f936e462) (11:10 UTC), [2fbab35](https://github.com/webex/webex-openapi-specs/commit/2fbab35852b52840422e0024b709208b0afc9036) (11:42 UTC)</sub>
+
+---
 
 ## 2026-12-17
 
@@ -294,48 +342,5 @@ Severity comes from [oasdiff](https://github.com/oasdiff/oasdiff), which is stri
 </details>
 
 <sub>Upstream updates: [4e5e201](https://github.com/webex/webex-openapi-specs/commit/4e5e2016a317c93b84618c4b49902be8789867d1) (06:11 UTC), [7aac62b](https://github.com/webex/webex-openapi-specs/commit/7aac62b35b6c82acb41b7d1d8b0bc656a79936a0) (16:14 UTC)</sub>
-
----
-
-## 2026-11-17
-
-### Webex Cloud Calling
-
-**New endpoints**
-
-- `GET /telephony/config/people/{personId}/executive` — Retrieve Executive Assistant Settings for a Person
-- `PUT /telephony/config/people/{personId}/executive` — Modify Executive Assistant Settings for a Person
-
-**Removed endpoints**
-
-- 🔴 `GET /people/{personId}/features/executiveAssistant` — Retrieve Executive Assistant Settings for a Person _(removed without prior deprecation)_
-- 🔴 `PUT /people/{personId}/features/executiveAssistant` — Modify Executive Assistant Settings for a Person _(removed without prior deprecation)_
-
-### Webex Messaging
-
-**Deprecated endpoints**
-
-- `GET /rooms/{roomId}/meetingInfo` — Get Room Meeting Details
-
-**Breaking changes**
-
-- 🔴 `GET /messages`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_read] \| webex-oauth[spark-compliance:messages_read] \| webex-oauth[spark:all]`
-- 🔴 `POST /messages`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_write] \| webex-oauth[spark:all]`
-- 🔴 `GET /messages/direct`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_read] \| webex-oauth[spark-compliance:messages_read] \| webex-oauth[spark:all]`
-- 🔴 `DELETE /messages/{messageId}`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_write] \| webex-oauth[spark-compliance:messages_write] \| webex-oauth[spark:all]`
-- 🔴 `GET /messages/{messageId}`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_read] \| webex-oauth[spark-compliance:messages_read] \| webex-oauth[spark:all]`
-- 🔴 `PUT /messages/{messageId}`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:messages_write] \| webex-oauth[spark:all]`
-- 🔴 `GET /rooms`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_read] \| webex-oauth[spark:all]`
-- 🔴 `POST /rooms`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_write] \| webex-oauth[spark:all]`
-- 🔴 `DELETE /rooms/{roomId}`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_write] \| webex-oauth[spark:all]`
-- 🔴 `GET /rooms/{roomId}`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_read] \| webex-oauth[spark-compliance:rooms_read] \| webex-oauth[spark:all]`
-- 🔴 `PUT /rooms/{roomId}`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_write] \| webex-oauth[spark-compliance:rooms_write] \| webex-oauth[spark:all]`
-- 🔴 `GET /rooms/{roomId}/meetingInfo`: the endpoint no longer allows anonymous access and now only accepts `webex-oauth[spark:rooms_read] \| webex-oauth[spark:all]`
-
-**Other changes**
-
-- `(spec-wide)`: the component security scheme `webex-oauth` was added
-
-<sub>Upstream updates: [505f12c](https://github.com/webex/webex-openapi-specs/commit/505f12c067b18bc2a0695b521ffe06001c6308fc) (09:39 UTC), [eefaec2](https://github.com/webex/webex-openapi-specs/commit/eefaec2bbe8b83db32226cfca4f50cc560efe5f0) (20:49 UTC)</sub>
 
 ---

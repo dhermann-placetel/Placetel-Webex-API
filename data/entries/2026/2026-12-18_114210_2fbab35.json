@@ -1,0 +1,207 @@
+{
+ "upstream_commit": "2fbab35852b52840422e0024b709208b0afc9036",
+ "upstream_date": "2026-12-18T11:42:10Z",
+ "upstream_message": "chore: update public-specs from webex-api-specs 2026-12-18 11:42:10 UTC",
+ "upstream_url": "https://github.com/webex/webex-openapi-specs/commit/2fbab35852b52840422e0024b709208b0afc9036",
+ "areas": [
+  {
+   "area": "Webex Admin",
+   "status": "modified",
+   "endpoints_added": [],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [],
+   "descriptions": [
+    {
+     "where": "schema `HotDesk`",
+     "location": "field `bookingEndTime` description",
+     "kind": "changed",
+     "snippet": "The**session** end time ~~of~~ **in** ~~the~~ **UTC.** ~~booking.~~ **Omitted when unavailable.**",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `HotDesk`",
+     "location": "field `bookingStartTime` description",
+     "kind": "changed",
+     "snippet": "The**device-reported session** start time ~~of~~ **in UTC. Omitted until** the ~~booking.~~ **device reports a start time.**",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `HotDesk`",
+     "location": "field `createdTime` description",
+     "kind": "added",
+     "snippet": "The UTC session creation time, fixed for the life of the session.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `HotDesk`",
+     "location": "field `errorDescription` description",
+     "kind": "added",
+     "snippet": "The error description, returned only when `status` is `error`.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `HotDesk`",
+     "location": "field `personId` description",
+     "kind": "changed",
+     "snippet": "The ~~id~~ **person** ~~of~~ **signed in to** the ~~person who initiated the hot desk session.~~ **device.**",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `HotDesk`",
+     "location": "field `status` description",
+     "kind": "added",
+     "snippet": "The current state of the hot desk session.",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    },
+    {
+     "where": "schema `HotDesk`",
+     "location": "field `workspaceId` description",
+     "kind": "changed",
+     "snippet": "The workspace ~~where~~ **associated with** the hot desk ~~session is active.~~ **session.**",
+     "also_in": [
+      "Webex Broadworks Calling",
+      "Webex Cloud Calling",
+      "Webex Device",
+      "Webex Meetings",
+      "Webex Messaging",
+      "Webex for UCM",
+      "Webex Wholesale"
+     ]
+    }
+   ],
+   "descriptions_total": 7,
+   "file": "webex-admin.json"
+  },
+  {
+   "area": "Webex Cloud Calling",
+   "status": "modified",
+   "endpoints_added": [
+    {
+     "endpoint": "POST /hotdesk/sessions",
+     "summary": "Create Session",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "endpoint": "GET /hotdesk/sessions/{sessionId}",
+     "summary": "Get Session",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "endpoints_removed": [],
+   "endpoints_deprecated": [],
+   "changes": [
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hotdesk/sessions",
+     "text": "added the optional property `items/items/createdTime` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hotdesk/sessions",
+     "text": "added the optional property `items/items/errorDescription` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-optional-property-added",
+     "endpoint": "GET /hotdesk/sessions",
+     "text": "added the optional property `items/items/status` to the response with the `200` status",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /hotdesk/sessions",
+     "text": "the `items/items/bookingEndTime` response's property `format` was narrowed from `none` to `date-time` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    },
+    {
+     "level": "info",
+     "id": "response-property-type-specialized",
+     "endpoint": "GET /hotdesk/sessions",
+     "text": "the `items/items/bookingStartTime` response's property `format` was narrowed from `none` to `date-time` for status `200`",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions": [
+    {
+     "where": "`GET /hotdesk/sessions`",
+     "location": "description",
+     "kind": "changed",
+     "snippet": "List**pending and active** hot desk sessions. \u2026 an AND filter.",
+     "also_in": [
+      "Webex Device"
+     ]
+    }
+   ],
+   "descriptions_total": 1,
+   "file": "webex-cloud-calling.json"
+  }
+ ]
+}

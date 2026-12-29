@@ -2,6 +2,7 @@
 
 Generated automatically from [webex/webex-openapi-specs](https://github.com/webex/webex-openapi-specs) by `scripts/build_changelog.py`.
 Unofficial and not affiliated with Cisco or Webex. Spec content published by Webex (Cisco), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); excerpts are shortened and shown as diffs.
+Provided as is, without warranty; may be incomplete or wrong. The [official Webex documentation](https://developer.webex.com/docs) is authoritative.
 Covers every Webex API area **except Contact Center and AI Receptionist** (incl. its knowledge base endpoints).
 Dates are when Webex published the spec update to GitHub (UTC), not necessarily when the API changed in production.
 

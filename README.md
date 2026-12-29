@@ -1,6 +1,10 @@
 # Webex API changelog (unofficial)
 
 > **Unofficial.** This project is not affiliated with, endorsed by or supported by Cisco or Webex.
+>
+> Generated automatically and provided as is, without warranty of any kind. It may be incomplete
+> or wrong, and severity labels are automated judgements. The
+> [official Webex documentation](https://developer.webex.com/docs) is authoritative.
 
 Our own changelog of the public Webex APIs. Webex publishes its OpenAPI specs in
 [webex/webex-openapi-specs](https://github.com/webex/webex-openapi-specs), but

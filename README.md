@@ -1,4 +1,4 @@
-# Placetel Webex API changelog
+# Webex API changelog (unofficial)
 
 > **Unofficial.** This project is not affiliated with, endorsed by or supported by Cisco or Webex.
 

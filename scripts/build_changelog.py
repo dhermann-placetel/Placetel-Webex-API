@@ -623,6 +623,7 @@ def day_summary(entries: list[dict]) -> str:
 
 HEADER = """\
 Generated automatically from [webex/webex-openapi-specs]({web}) by `scripts/build_changelog.py`.
+Unofficial and not affiliated with Cisco or Webex. Spec content published by Webex (Cisco), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); excerpts are shortened and shown as diffs.
 Covers every Webex API area **except Contact Center and AI Receptionist** (incl. its knowledge base endpoints).
 Dates are when Webex published the spec update to GitHub (UTC), not necessarily when the API changed in production.
 

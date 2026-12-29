@@ -1,5 +1,7 @@
 # Placetel Webex API changelog
 
+> **Unofficial.** This project is not affiliated with, endorsed by or supported by Cisco or Webex.
+
 Our own changelog of the public Webex APIs. Webex publishes its OpenAPI specs in
 [webex/webex-openapi-specs](https://github.com/webex/webex-openapi-specs), but
 the commit messages there don't say what changed and the official changelog
@@ -60,3 +62,19 @@ after changing `config.json` or the script.
 Note: GitHub pauses scheduled workflows in repositories with no activity for 60
 days. The workflow's own commits count as activity, but if Webex stops
 publishing for two months, re-enable the workflow in the Actions tab.
+
+## Source and license
+
+The changelog is derived from the OpenAPI specifications in
+[webex/webex-openapi-specs](https://github.com/webex/webex-openapi-specs),
+published by Webex (Cisco) under
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Changes made: the specs are not republished as-is. This project compares
+consecutive versions, leaves out Contact Center and AI Receptionist, and
+publishes only the differences, with documentation text shortened to
+excerpts and shown as word diffs. The changelog files (`CHANGELOG.md`,
+`changelog/`, `data/entries/`) are shared under the same CC BY 4.0 license.
+
+Webex and Cisco are trademarks of Cisco Systems, Inc. They are used here
+only to describe what this changelog covers.

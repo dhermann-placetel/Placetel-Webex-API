@@ -14,6 +14,9 @@ the previous one and writes down what changed.
 
 **→ [CHANGELOG.md](CHANGELOG.md)**: the last 30 days, plus links to the monthly archive in [`changelog/`](changelog/).
 
+**→ [webhooks/](webhooks/README.md)**: a structured overview of Webex webhooks: what exists, what it
+requires and delivers, and which GET requests it can replace. Calling is covered in detail so far.
+
 ## What is covered
 
 Every spec in `public-spec/` **except**:

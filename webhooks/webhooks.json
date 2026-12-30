@@ -1,0 +1,547 @@
+{
+  "_about": "Unofficial machine-readable catalogue of Webex webhook resources. Contact Center excluded. See webhooks/README.md for source tags and caveats.",
+  "last_checked": "2026-12-30",
+  "spec_commit": "2fbab35",
+  "sources": [
+    "https://developer.webex.com/docs/webhook-event-reference",
+    "https://developer.webex.com/docs/register-and-manage-webhooks",
+    "https://developer.webex.com/docs/receive-and-verify-webhooks",
+    "https://developer.webex.com/docs/call-control",
+    "https://github.com/webex/webex-openapi-specs"
+  ],
+  "coverage": {
+    "calling": "detailed",
+    "messaging": "summary",
+    "meetings": "summary",
+    "platform": "summary"
+  },
+  "resources": {
+    "telephony_calls": {
+      "area": "calling",
+      "events": [
+        "created",
+        "updated",
+        "deleted"
+      ],
+      "filters": [
+        "personality",
+        "state",
+        "number",
+        "personId",
+        "callType",
+        "actorId",
+        "actorType"
+      ],
+      "scopes": {
+        "user": "spark:calls_read (inferred)",
+        "org": "spark-admin:calls_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "documented",
+      "data_eventType": [
+        "originating",
+        "originated",
+        "received",
+        "answered",
+        "held",
+        "resumed",
+        "recordingStarting",
+        "recordingStarted",
+        "recordingPaused",
+        "recordingResumed",
+        "recordingStopped",
+        "disconnected",
+        "transferred",
+        "bargedIn",
+        "retrieved",
+        "pickedUp",
+        "forwarded",
+        "updated"
+      ],
+      "page": "calling/telephony_calls.md",
+      "notes": [
+        "Delivered for Webex Calling users only",
+        "Events can arrive out of order: order by data.eventTimestamp per data.callId",
+        "actorId/actorType filters listed for created/updated only"
+      ]
+    },
+    "telephony_conference": {
+      "area": "calling",
+      "events": [
+        "created",
+        "updated",
+        "deleted"
+      ],
+      "filters": [],
+      "scopes": {
+        "user": "spark:calls_read (inferred)"
+      },
+      "ownedBy_org": null,
+      "interest_registration": null,
+      "payload": "undocumented",
+      "page": "calling/telephony_conference.md"
+    },
+    "telephony_mwi": {
+      "area": "calling",
+      "events": [
+        "updated"
+      ],
+      "filters": [],
+      "scopes": {
+        "user": "spark:calls_read (inferred)"
+      },
+      "ownedBy_org": null,
+      "interest_registration": null,
+      "payload": "undocumented",
+      "page": "calling/telephony_mwi.md"
+    },
+    "telephony_agent": {
+      "area": "calling",
+      "events": [
+        "updated"
+      ],
+      "filters": [
+        "actorId",
+        "actorType"
+      ],
+      "scopes": {
+        "org": "spark-admin:calls_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": "Agent",
+      "payload": "documented",
+      "data_eventType": [
+        "join",
+        "state",
+        "code"
+      ],
+      "page": "calling/call-queues.md#telephony_agent"
+    },
+    "telephony_agentMonitoring": {
+      "area": "calling",
+      "events": [
+        "updated"
+      ],
+      "filters": [
+        "actorId",
+        "actorType"
+      ],
+      "scopes": {
+        "org": "spark-admin:calls_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": "Agent Monitoring",
+      "payload": "documented",
+      "data_eventType": [
+        "updated"
+      ],
+      "page": "calling/call-queues.md#telephony_agentmonitoring",
+      "notes": [
+        "Also emitted for workspaces and virtual lines"
+      ]
+    },
+    "telephony_queue": {
+      "area": "calling",
+      "events": [
+        "updated"
+      ],
+      "filters": [
+        "actorId"
+      ],
+      "scopes": {
+        "org": "spark-admin:calls_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": "Queue",
+      "payload": "documented",
+      "data_eventType": [
+        "callAbandoned",
+        "callAdded",
+        "callAnsweredByAgent",
+        "callBounced",
+        "callEscaped",
+        "callForwarded",
+        "callForwardedTreatmentCompleted",
+        "callOfferedToAgent",
+        "callOverflowed",
+        "callOverflowedTreatmentCompleted",
+        "callPromoted",
+        "callReleased",
+        "callReordered",
+        "callStranded",
+        "callStrandedTreatmentCompleted",
+        "callStrandedUnavailable",
+        "callStrandedUnavailableTreatmentCompleted",
+        "callTransferred",
+        "callUpdated",
+        "holidayPolicyApplied",
+        "holidayPolicyTreatmentCompleted",
+        "nightPolicyApplied",
+        "nightPolicyTreatmentCompleted",
+        "whisperStarted"
+      ],
+      "page": "calling/call-queues.md#telephony_queue"
+    },
+    "telephony_queueMonitoring": {
+      "area": "calling",
+      "events": [
+        "updated"
+      ],
+      "filters": [
+        "actorId"
+      ],
+      "scopes": {
+        "org": "spark-admin:calls_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": "Queue Monitoring",
+      "payload": "documented",
+      "data_eventType": [
+        "updated"
+      ],
+      "page": "calling/call-queues.md#telephony_queuemonitoring"
+    },
+    "telephony_hookstatus": {
+      "area": "calling",
+      "events": [],
+      "filters": [],
+      "scopes": {},
+      "ownedBy_org": null,
+      "interest_registration": "Hook Status",
+      "payload": "undocumented",
+      "page": "calling/interest-registrations.md#undocumented-resources",
+      "notes": [
+        "Only mentioned as an interest registration target"
+      ]
+    },
+    "telephony_services": {
+      "area": "calling",
+      "events": [],
+      "filters": [],
+      "scopes": {},
+      "ownedBy_org": null,
+      "interest_registration": "Services",
+      "payload": "undocumented",
+      "page": "calling/interest-registrations.md#undocumented-resources",
+      "notes": [
+        "Only mentioned as an interest registration target"
+      ]
+    },
+    "convergedRecordings": {
+      "area": "calling",
+      "events": [
+        "created",
+        "updated",
+        "deleted"
+      ],
+      "filters": [
+        "recordingId",
+        "ownerId",
+        "ownerEmail",
+        "ownerType",
+        "storageRegion",
+        "serviceType",
+        "locationId"
+      ],
+      "scopes": {
+        "user": "spark:recordings_read (inferred)",
+        "org": "spark-admin:recordings_read (inferred)",
+        "compliance": "spark-compliance:recordings_read (inferred)"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "undocumented",
+      "page": "calling/convergedRecordings.md",
+      "notes": [
+        "ownerId/ownerEmail filters require ownedBy=org"
+      ]
+    },
+    "uc_counters": {
+      "area": "calling",
+      "events": [
+        "updated"
+      ],
+      "filters": [
+        "clusterName",
+        "hostName",
+        "nodeType",
+        "agentId"
+      ],
+      "scopes": {
+        "org": "wxc-dedicateduc:admin_perfmon_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "undocumented",
+      "page": "calling/uc_counters.md",
+      "notes": [
+        "Webex Calling Dedicated Instance only; org-wide"
+      ]
+    },
+    "messages": {
+      "area": "messaging",
+      "events": [
+        "created",
+        "deleted"
+      ],
+      "filters": [
+        "roomId",
+        "roomType",
+        "personId",
+        "personEmail",
+        "mentionedPeople",
+        "hasFiles",
+        "hasAttachments"
+      ],
+      "scopes": {
+        "user": "spark:messages_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "thin",
+      "notes": [
+        "Text not included: GET /messages/{id}",
+        "Bots: group messages only when mentioned"
+      ]
+    },
+    "memberships": {
+      "area": "messaging",
+      "events": [
+        "created",
+        "updated",
+        "deleted"
+      ],
+      "filters": [
+        "roomId",
+        "personId",
+        "personEmail",
+        "isModerator"
+      ],
+      "scopes": {
+        "user": "spark:memberships_read"
+      },
+      "ownedBy_org": null,
+      "interest_registration": null,
+      "payload": "documented",
+      "notes": [
+        "deleted only for group rooms"
+      ]
+    },
+    "rooms": {
+      "area": "messaging",
+      "events": [
+        "created",
+        "updated",
+        "migrated"
+      ],
+      "filters": [
+        "type",
+        "isLocked"
+      ],
+      "scopes": {},
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "thin",
+      "notes": [
+        "migrated: roomId changed"
+      ]
+    },
+    "attachmentActions": {
+      "area": "messaging",
+      "events": [
+        "created"
+      ],
+      "filters": [
+        "messageId",
+        "personId",
+        "roomId"
+      ],
+      "scopes": {},
+      "ownedBy_org": null,
+      "interest_registration": null,
+      "payload": "documented"
+    },
+    "meetings": {
+      "area": "meetings",
+      "events": [
+        "created",
+        "updated",
+        "deleted",
+        "started",
+        "ended"
+      ],
+      "filters": [
+        "id",
+        "meetingNumber",
+        "meetingType",
+        "state",
+        "hostEmail",
+        "hostUserId",
+        "siteUrl"
+      ],
+      "scopes": {
+        "user": "meeting:schedules_read",
+        "org": "meeting:admin_schedule_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "documented",
+      "notes": [
+        "hostEmail/hostUserId filters require ownedBy=org"
+      ]
+    },
+    "meetingParticipants": {
+      "area": "meetings",
+      "events": [
+        "joined",
+        "left"
+      ],
+      "filters": [
+        "id",
+        "meetingId",
+        "state",
+        "hostEmail",
+        "hostPersonId",
+        "siteUrl"
+      ],
+      "scopes": {
+        "user": "meeting:participants_read",
+        "org": "meeting:admin_participants_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "documented"
+    },
+    "recordings": {
+      "area": "meetings",
+      "events": [
+        "created",
+        "updated",
+        "deleted"
+      ],
+      "filters": [
+        "id",
+        "meetingId",
+        "scheduledMeetingId",
+        "meetingSeriesId",
+        "hostEmail",
+        "hostUserId",
+        "siteUrl"
+      ],
+      "scopes": {
+        "user": "meeting:recordings_read",
+        "org": "meeting:admin_recordings_read",
+        "compliance": "spark-compliance:meetings_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "documented",
+      "notes": [
+        "No event when moved to trash"
+      ]
+    },
+    "meetingTranscripts": {
+      "area": "meetings",
+      "events": [
+        "created"
+      ],
+      "filters": [
+        "id",
+        "meetingId",
+        "scheduledMeetingId",
+        "meetingSeriesId",
+        "hostEmail",
+        "hostUserId",
+        "siteUrl"
+      ],
+      "scopes": {
+        "user": "meeting:transcripts_read",
+        "org": "meeting:admin_transcripts_read",
+        "compliance": "spark-compliance:meetings_read"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "documented"
+    },
+    "dataSources": {
+      "area": "platform",
+      "events": [
+        "created",
+        "updated",
+        "deleted"
+      ],
+      "filters": [
+        "id",
+        "schemaId",
+        "appId",
+        "orgId"
+      ],
+      "scopes": {
+        "user": "byods:datasource_read | spark-admin:datasource_read | spark:all",
+        "org": "byods:datasource_read | spark-admin:datasource_read (Full admin)"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "documented"
+    },
+    "serviceApp": {
+      "area": "platform",
+      "events": [
+        "authorized",
+        "deauthorized"
+      ],
+      "filters": [
+        "id",
+        "friendlyId",
+        "trainSiteNames",
+        "adminTrainSiteNames"
+      ],
+      "scopes": {
+        "user": "spark:applications_webhook_write | application:webhooks_write | spark:all"
+      },
+      "ownedBy_org": false,
+      "interest_registration": null,
+      "payload": "documented",
+      "notes": [
+        "data.authorizerOrgId = authorizing customer org"
+      ]
+    },
+    "applications": {
+      "area": "platform",
+      "events": [
+        "created",
+        "updated",
+        "deleted"
+      ],
+      "filters": [],
+      "scopes": {
+        "org": "spark:applications_webhook_write | application:webhooks_write (Full admin)"
+      },
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "documented",
+      "notes": [
+        "Org-level only",
+        "May need enablement for the org",
+        "Not in the spec's resource enum"
+      ]
+    },
+    "adminBatchJobs": {
+      "area": "platform",
+      "events": [
+        "statusChanged"
+      ],
+      "filters": [
+        "jobType"
+      ],
+      "scopes": {},
+      "ownedBy_org": true,
+      "interest_registration": null,
+      "payload": "undocumented",
+      "notes": [
+        "Without jobType filter you may receive more than you scheduled"
+      ]
+    }
+  }
+}

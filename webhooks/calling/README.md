@@ -1,5 +1,7 @@
 # Webex Calling webhooks
 
+**Start here → [What you can learn from Calling webhooks](payload-insights.md)**: an information map plus per-webhook payload details, derived metrics and limits. It also covers the fact that there are **no webhooks for settings changes**.
+
 > Unofficial summary, last checked 2026-12-30. See the [overview](../README.md) for
 > registration, signatures, delivery behaviour and source tags.
 > Official sources: [Webhook event reference](https://developer.webex.com/docs/webhook-event-reference),
